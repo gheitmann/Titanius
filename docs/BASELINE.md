@@ -31,6 +31,13 @@ punktuell, aber eindeutig messbar.
 | `MyMusicPlayingNow.xml` | 30, 31, 112, 998, 999 | 10 |
 | `stdKeyboard.xml` | 2 | 2 |
 
+**Einordnung (Referenzmessung):** Derselbe Lauf mit dem gebündelten **Titan
+1.39** erzeugt 54 dieser Warnungen (videoOverlay 18, musicOverlay 26,
+MyMusicPlayingNow 8, stdKeyboard 2) und **null** Typfehler
+(`docs/logs/reference-titan-1.39.log`). Die fehlenden IDs sind also
+Engine-Erwartungen, die der Referenzskin ebenfalls nicht erfüllt — kein
+Titanius-Defekt. Nur DefaultWideHD implementiert sie vollständig.
+
 MediaPortal erwartet diese IDs (Fenster-Properties `_videoRectangle`,
 `_videoWindow`, `_labelPlayTime`, …). Fehlen sie, bleiben OSD/Overlay-Bereiche
 leer bzw. ohne Fortschritt/Zeit — der Skin „läuft“, ist aber nicht vollständig.
@@ -39,8 +46,9 @@ leer bzw. ohne Fortschritt/Zeit — der Skin „läuft“, ist aber nicht vollst
 
 - `GUIWindow:OnWindowLoaded … MyMusicPlayingNow.xml control id:1 ex: GUIImage
   kann nicht in GUILabelControl konvertiert werden` (2×) — der Skin liefert an
-  ID 1 ein Bild, das Fenster erwartet dort ein Label. Kein Absturz, aber das
-  Control bleibt unbrauchbar.
+  ID 1 ein Bild, das Fenster erwartet dort ein Label. Ursache: doppelte ID 1 in
+  `myMusicPlayingNow.hiddenmenu.xml` (Tab-Bild + Menü-Label). **Behoben**
+  (Bild auf 9001, Pause-Icon auf 1901); Nachlauf: 0 Typfehler.
 - `GUIWindowManager: Could not find window 87950` (2×) — Plugin-Fenster ohne
   Skin-Datei (LatestMediaHandler-Kontext).
 - `GUIFontManager: Font with the name '-' does not exist` (4×) — Skin nutzt `-`

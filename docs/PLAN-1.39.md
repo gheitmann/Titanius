@@ -88,27 +88,31 @@ liefert dieselben Zahlen.
    Versionsvarianten (`settingsScreen` vs. `settings_GUI_*`). Zu trennen sind
    echte Kollisionen (2012, 3004). Ergebnis dokumentieren.
 
-**Gate:** `skin_report.py` meldet 0 ID-Mismatches gegen 1.39; jede der 11
-Titan-1.39-Dateien ist entweder vorhanden oder begründet ausgeschlossen.
+**Gate:** `skin_report.py` meldet 0 ID-Mismatches gegen 1.39; jede fehlende
+Titan-1.39-Datei ist vorhanden oder begründet ausgeschlossen (aktuell 7:
+`basichome.blank`, `mp1studiosettings`, `myweather`, `pandora`,
+`powercontrol`, `shoutcast`, `tvgemist` — Plugins bzw. Legacy).
 
-### Phase 2 — OSD, Overlays und Dialog-Controls (1 Tag)
+### Phase 2 — OSD, Overlays und Dialog-Controls (0,5–1 Tag)
 
-Aus der Baseline: vier Fenster mit fehlenden Pflicht-IDs.
+**Korrektur nach der Referenzmessung:** Die fehlenden Control-IDs in
+`videoOverlay`, `musicOverlay`, `MyMusicPlayingNow` und `stdKeyboard` sind
+keine Titanius-Lücke — der gebündelte Titan 1.39 erzeugt dieselben Warnungen.
+Verpflichtend ist deshalb nur, was Titanius schlechter macht als Titan:
 
-- `videoOverlay.xml`: IDs 0–8 (`_videoRectangle`, `_videoWindow`,
-  `_labelPlayTime`, `_imagePlayLogo`, `_imagePauseLogo`, `_labelInfo`,
-  `_labelBigPlayTime`, `_imageFastForward`, `_imageRewind`).
-- `musicOverlay.xml`: IDs 0–12.
-- `MyMusicPlayingNow.xml`: 30, 31, 112, 998, 999; ID 1 liefert ein Bild,
-  erwartet wird ein Label (`GUIImage` → `GUILabelControl`), Typ korrigieren.
-- `stdKeyboard.xml`: ID 2.
-- Zusätzlich die 1.39-OSD-Änderungen aus Titan übernehmen:
-  Geschwindigkeitsanzeigen 2x/4x/8x/16x/32x, `osd_pause_bg2.png`,
-  `keepaspectratio`/`centered` in Aufnahme-Listen, Untertitel-/Teletext-
-  Sichtbarkeit bei schnellem Vor-/Rückspulen.
+- **Erledigt:** doppelte ID 1 in `myMusicPlayingNow.hiddenmenu.xml`
+  (Tab-Bild + Menü-Label) → Bild auf 9001; Pause-Icon in
+  `MyMusicPlayingNow.xml` von ID 1 auf 1901. Log danach: 0 Typfehler.
+- **Optional (Politur, aus DefaultWideHD):** die vom Engine erwarteten
+  Overlay-Controls (Video 0–8, Musik 0–12, MyMusic 30/31/112/998/999,
+  stdKeyboard 2) ergänzen, damit die Mini-OSDs vollständig sind. Nur machen,
+  wenn die Optik darunter nicht leidet; DefaultWideHD ist die Vorlage.
+- **Pflicht (aus Titan 1.39 übernehmen):** Geschwindigkeitsanzeigen
+  2x/4x/8x/16x/32x, `osd_pause_bg2.png`, `keepaspectratio`/`centered` in
+  Aufnahme-Listen, Untertitel-/Teletext-Sichtbarkeit beim Spulen.
 
-**Gate:** Ein Client-Lauf mit diesen Fenstern erzeugt **keine**
-`missing control id`-Zeile mehr.
+**Gate:** 0 Typfehler; OSD-Speed-Anzeigen im Client sichtbar; keine neuen
+Warnungen gegenüber dem Titan-Referenzlauf.
 
 ### Phase 3 — 1.39-Verhalten (1 Tag)
 
