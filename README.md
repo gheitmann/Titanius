@@ -35,8 +35,9 @@ Die einzige Binärdatei ist `base/plugins/process/SkinTranslations.dll`:
   → effektiv **AnyCPU**, lädt im 32- und im 64-Bit-Client.
 - Im x64-Testclient belegt: `SkinTranslationsPlugin: Starting plugin` …
   `Translating skin`.
-- x86-Gegenprobe steht noch aus (Phase 7), Testclient:
-  `…\Testmedien\MediaPortal\runtime-test-x86`.
+- x86-Gegenprobe erledigt: derselbe Skin startet im 32-Bit-Client, die
+  `SkinTranslations.dll` lädt ohne `BadImageFormatException`
+  (`docs/logs/baseline-2026-12-11-x86.log`).
 
 Das MPEI-Paket bleibt **ein** Paket für beide Architekturen (MPE löst
 `%Base%`, `%Skin%`, `%Fonts%` je Installation auf). Es werden keine

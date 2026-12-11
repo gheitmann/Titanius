@@ -37,6 +37,10 @@ leer bzw. ohne Fortschritt/Zeit — der Skin „läuft“, ist aber nicht vollst
 
 ### Weitere Logbefunde
 
+- `GUIWindow:OnWindowLoaded … MyMusicPlayingNow.xml control id:1 ex: GUIImage
+  kann nicht in GUILabelControl konvertiert werden` (2×) — der Skin liefert an
+  ID 1 ein Bild, das Fenster erwartet dort ein Label. Kein Absturz, aber das
+  Control bleibt unbrauchbar.
 - `GUIWindowManager: Could not find window 87950` (2×) — Plugin-Fenster ohne
   Skin-Datei (LatestMediaHandler-Kontext).
 - `GUIFontManager: Font with the name '-' does not exist` (4×) — Skin nutzt `-`
@@ -54,3 +58,20 @@ statisch bewertet (siehe `PLAN-1.39.md`, Testmatrix). Der Lauf ist die
 Referenz, gegen die der Port geprüft wird: Nach dem Port darf keine
 `missing control id`-Zeile und kein `Could not find window` für Core-Fenster
 mehr auftreten.
+
+## x86-Gegenprobe (gleicher Tag)
+
+Derselbe Skin im 32-Bit-Client `runtime-test-x86` (eigene `data`-Struktur,
+`SkinTranslations.dll` in `plugins/process` vorhanden und aktiv):
+
+- Start erfolgreich: `Main: Skin is TITANIUS using theme Skin default`,
+  Fenstertitel „MediaPortal - Startbildschirm“.
+- **Dieselben** fehlenden Pflicht-IDs wie x64: 18× `videoOverlay`,
+  26× `musicOverlay`, 10× `MyMusicPlayingNow`, 2× `stdKeyboard`.
+- Zusätzlich derselbe Typfehler in `MyMusicPlayingNow.xml` (ID 1, Bild statt
+  Label) — also architekturunabhängig.
+- `SkinTranslationsPlugin` wird geladen, kein `BadImageFormatException`.
+
+Log: `docs/logs/baseline-2026-12-11-x86.log`. Damit ist der Skin-Start auf
+**x86 und x64** belegt; die verbleibenden Fehler sind Skin-Inhalt, nicht
+Bitness.

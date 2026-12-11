@@ -99,7 +99,8 @@ Aus der Baseline: vier Fenster mit fehlenden Pflicht-IDs.
   `_labelPlayTime`, `_imagePlayLogo`, `_imagePauseLogo`, `_labelInfo`,
   `_labelBigPlayTime`, `_imageFastForward`, `_imageRewind`).
 - `musicOverlay.xml`: IDs 0–12.
-- `MyMusicPlayingNow.xml`: 30, 31, 112, 998, 999.
+- `MyMusicPlayingNow.xml`: 30, 31, 112, 998, 999; ID 1 liefert ein Bild,
+  erwartet wird ein Label (`GUIImage` → `GUILabelControl`), Typ korrigieren.
 - `stdKeyboard.xml`: ID 2.
 - Zusätzlich die 1.39-OSD-Änderungen aus Titan übernehmen:
   Geschwindigkeitsanzeigen 2x/4x/8x/16x/32x, `osd_pause_bg2.png`,
