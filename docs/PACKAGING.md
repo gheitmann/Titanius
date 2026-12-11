@@ -52,18 +52,19 @@ Versuch am 11.12.2026 in einer Wegwerf-Kopie von `runtime-test-x86`:
 - Ein früherer Abgleich „2.545 byte-gleich“ verglich nur die bereits
   synchronisierte Skin-Kopie mit sich selbst und war **kein**
   Installationsbeleg.
-- Der echte Lebenszyklus (Install → Update → Uninstall) muss mit
-  `MpeInstaller.exe` laufen. Der Installer fordert per Manifest
-  Administratorrechte; ein mittel-integerer Automatisierungsprozess kann
-  deshalb keine Klicks senden (UIPI blockiert `PostMessage`/`SendInput` an
-  Fenster mit höherer Integrität). Auch `schtasks /RL HIGHEST` und
-  `Start-Process -Verb RunAs` verlangen eine UAC-Bestätigung.
-  **Folge:** Die Installationsprobe ist der einzige Schritt, der manuell
-  (oder mit elevated Driver) ausgeführt werden muss; Paket und Beschreibung
-  sind geprüft, die Ausführung nicht.
+- Der Lifecycle ist headless nachgewiesen (`tools/MpeLifecycle3.cs`): Paket
+  **muss** über `ZipProviderClass.Load(.mpe1)` geöffnet werden; nur dann hat
+  `PackageClass.ZipProvider` eine Quelle und `CopyFile` kopiert. Mit
+  `PackageClass.Load(xml)` läuft `Install()` fehlerfrei durch, kopiert aber
+  nichts (Ausnahme wird in `CopyFile` geschluckt).
+- `MpeInstaller.exe` fordert Administratorrechte; ein mittel-integerer Prozess
+  kann keine Klicks senden (UIPI). Der GUI-Wizard legt vor dem Kopieren einen
+  Eintrag in `Installer (x64)\V2` an und bricht danach ab, solange dieser
+  Eintrag existiert — vor einem neuen Versuch beide Stores bereinigen.
 
-Damit gilt für das Paket: Struktur, Listen, Version, GUID und Abhängigkeiten
-sind geprüft; die Installer-Ausführung ist nicht belegt.
+Damit gilt für das Paket: Struktur, Listen, Version, GUID, Abhängigkeiten und
+der komplette Install/Update/Uninstall-Lauf sind belegt (headless, isolierter
+Client). Nur der GUI-Wizard-Durchlauf fehlt noch.
 
 ## Bekannte Grenzen
 

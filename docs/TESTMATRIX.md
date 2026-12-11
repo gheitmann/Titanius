@@ -45,13 +45,21 @@ der Client neu. Alle fünf Themes laden und rendern, jeweils ohne Typfehler:
 
 - 2.592 Dateien, `UniqueFileList` = Gruppenliste, ZIP = 2.593 Einträge.
 - GUID und Skin-Version unverändert, `PlatformCompatibility = AnyCPU`.
-- Der echte Installer-Lebenszyklus (Install/Update/Uninstall über
-  `MpeInstaller.exe`) wurde **nicht** ausgeführt: Der Installer läuft elevated,
-  UIPI blockiert automatisierte Klicks, und UAC-Aktionen (RunAs, geplante
-  Aufgabe mit `/RL HIGHEST`) verlangen eine Bestätigung durch den Nutzer.
-  Ein früherer MpeCore-Versuch hat nur einen leeren Eintrag in
-  `KnownExtensions.xml` hinterlassen; der wurde samt Ordner
-  `Installer\V2\57c02e19-…` entfernt (Backups neben den XML-Dateien).
+- Der Lifecycle ist headless über `ZipProviderClass.Load(.mpe1)` +
+  `PackageClass.Install()/UnInstall()` nachgewiesen (isolierter Client
+  `_lc/mp`, `tools/MpeLifecycle3.cs`): 1.7 → 2.459 Dateien, Update auf 1.8 →
+  2.548 Dateien (alle 2.548 Skin-Ziele), `DialogUserRating.xml` vorhanden,
+  `SkinSettings.xml` mit Nutzermarke erhalten, 3 Avalon-TTFs und
+  `plugins/process/SkinTranslations.dll` kopiert, Uninstall entfernt die
+  1.8-Dateien wieder (zurück auf 2.459).
+- Wichtig: `PackageClass.Install()` kopiert **nichts**, wenn das Paket per
+  `PackageClass.Load(xml)` geladen wurde — `ZipProvider` bleibt dann ohne
+  Quelle und `CopyFile` schluckt die Ausnahme. Nur der Weg über
+  `ZipProvider.Load(.mpe1)` funktioniert.
+- Der GUI-Wizard (`MpeInstaller.exe`) bricht nach der Versionsabfrage ab,
+  solange ein Registrierungseintrag der GUID existiert; der Eintrag wird bei
+  jedem Versuch neu angelegt (`Installer (x64)\V2\<guid>` + `InstalledExtensions.xml`).
+  Beide Stores wurden bereinigt (Backups `.bak-titanius*`).
 
 ## Grenzen
 
