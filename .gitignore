@@ -1,6 +1,6 @@
-# Upstream-Paket (139 MB, GitHub-Dateigrenze) und Arbeitskopien
+# Upstream-Paket (139 MB, GitHub-Dateigrenze) und Arbeitskopie am Repo-Root
 _incoming/
-source/
+/source/
 *.mpe1
 
 # Python
