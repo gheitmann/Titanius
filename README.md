@@ -13,9 +13,14 @@ führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
   (+Facade/Hiddenmenu/Include), `settings_Extras` und die
   `common.default.background`-Includes ergänzt. Statisch: 0 ID-Mismatches,
   7 verbleibende Titan-Dateien sind Plugins/Legacy und dokumentiert.
-- **Phase 2 begonnen:** doppelte Control-ID 1 in
+- **Phase 2 teilweise erledigt:** doppelte Control-ID 1 in
   `myMusicPlayingNow.hiddenmenu.xml` und Pause-Icon-ID behoben — 0 Typfehler
-  im Client. OSD-Deltas aus Titan 1.39 stehen noch aus.
+  im Client. Die fehlenden Overlay-IDs sind auch im Referenzskin Titan offen;
+  OSD-Speed-Anzeigen aus 1.39 stehen noch aus.
+- **Phase 4 teilweise erledigt:** 21 Fontnamen definiert, `titan.version.xml`
+  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 30 Texturen aus den
+  1.39-Referenzskins übernommen. Offen: 45 Grafik-Lücken (Phase 4b) und
+  40 plugin-provided Assets (Baseline).
 - Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
 - Port-Plan: `docs/PLAN-1.39.md`.
 

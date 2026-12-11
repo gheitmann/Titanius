@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 <id>7970</id>
 <defaultcontrol>50</defaultcontrol>
@@ -6,7 +6,6 @@
 <define>#header.hover:header_mailtip.png</define>
 <define>#header.label:E-Mail</define>
 <import>common.window.xml</import>
-<import>common.overlays.xml</import>
 <controls>
 <!--            :: BACKGROUNDS ::           	 -->
 <control>

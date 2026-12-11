@@ -155,6 +155,34 @@ Screenshots abgelegt.
 **Gate:** `skin_report.py` läuft ohne unerwartete Referenz; jede Ausnahme steht
 mit Grund in `report/reference-baseline.json`.
 
+**Stand (11.12.2026):** 21 Fontnamen in `fonts.xml` definiert (Avalon-Familie,
+Segoe UI Light für die drei Legacy-Namen), `titan.version.xml` ergänzt,
+`common.overlays.xml`-Importe aus MailTip/mvCentral entfernt; 30 Texturen aus
+Titan/DefaultWideHD übernommen. Verbleiben 85 Referenzen in der Baseline:
+40 plugin-provided (kommen mit dem Plugin-Paket) und **45 core-art-gap**.
+
+**Phase 4b — Grafik-Pass (1 Tag, offen):** 45 Texturen fehlen im 2015er-Paket
+und in beiden 1.39-Referenzskins. Gruppen:
+
+- Fokus-/Button-Grafiken (topbar: `Basic_*`, `button_close_*`,
+  `button_tvdesktop_*`; Dialoge: `dialogue_ok_*`, `small_button_*`).
+- Icons/Status (`folder_focus`, `menu_list_focus`, `icon-folder`, `info`,
+  `empty`, `black.bmp`, `starwhite_rating`, `television_logo`,
+  `tv_is_recording.gif`).
+- Hintergründe/Panels (`settings_main_panel`, `settings_separator`,
+  `background_volume`, `album_background_*`, `recording_background_*`,
+  `playback_background`, `movies_count_bg_filmstrip`).
+- Viewports/Masken (`viewport_long`, `viewport_thumbs`,
+  `viewport_tv_guide_10rows`, `filmstrip_fanart_overlay`,
+  `video_filmstrip_fanart_mask`).
+- Visualisierung (`logo_gap`, `logo_gapless`, `logo_crossfade`,
+  `VisualizationTrackInfo`, `amazonlogo`, `coverart_logo`).
+
+Vorgehen: zuerst auf vorhandene Titanius-Äquivalente umbiegen
+(`black.png`, `button-focus.png`, `defaultFolder.png`, `greystar.png`,
+`dialog_yesno_*`), nur den Rest neu zeichnen. Jede Umbiegung ersetzt den
+Eintrag in der Baseline.
+
 ### Phase 5 — Themes, Community-Dateien, Übersetzungen (0,5–1 Tag)
 
 - 5 Themes (`As blue as blue can be`, `Blue for boys pink for girls`,

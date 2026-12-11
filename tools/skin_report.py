@@ -67,6 +67,10 @@ def win_ids(base):
 
 def main():
     report = {"skin": SKIN}
+    baseline_path = os.path.join(ROOT, "report", "reference-baseline.json")
+    baseline = {}
+    if os.path.isfile(baseline_path):
+        baseline = json.load(open(baseline_path, encoding="utf-8")).get("unresolved_textures", {})
     index = media_index()
     fonts = defined_fonts()
 
@@ -137,6 +141,8 @@ def main():
     report.update({
         "xml_count": len(xmls),
         "unresolved_textures": {k: sorted(v) for k, v in sorted(unresolved.items())},
+        "baseline_textures": {k: baseline[k] for k in sorted(unresolved) if k in baseline},
+        "unexpected_textures": {k: sorted(unresolved[k]) for k in sorted(unresolved) if k not in baseline},
         "unknown_fonts": {k: sorted(v) for k, v in sorted(unknown_fonts.items())},
         "missing_imports": {k: sorted(v) for k, v in sorted(missing_imports.items())},
         "id_mismatch": id_mismatch,
@@ -150,7 +156,7 @@ def main():
 
     print(f"XML files: {len(xmls)}")
     print(f"parse errors: {len(report.get('parse_errors', []))}")
-    print(f"unresolved textures: {len(unresolved)}")
+    print(f"unresolved textures: {len(unresolved)} (baseline {len(report['baseline_textures'])}, unexpected {len(report['unexpected_textures'])})")
     print(f"unknown fonts: {len(unknown_fonts)}")
     print(f"missing imports: {len(missing_imports)}")
     print(f"window ID mismatches vs 1.39: {len(id_mismatch)}")
