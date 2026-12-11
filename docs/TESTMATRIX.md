@@ -153,3 +153,19 @@ Titanius definiert **263** Fenster-IDs, Titan 167. Nur in Titan vorhanden sind
 6 Plugin-Fenster (Shoutcast 2345, myweather 2600, tvgemist 6799,
 PowerControl 7983, MP1StudioSettings 8917, Pandora 82341) — Plugins sind nicht
 Teil des Skins.
+
+### Deinstallation (11.12.2026)
+
+Der Wizard-Uninstall über MPE braucht Adminrechte; ohne Elevation wurde
+manuell aufgeräumt:
+
+| Element | Ergebnis |
+|---|---|
+| `skin\TITANIUS` | entfernt (2.548 Dateien) |
+| `Installer (x64)\V2\57c02e19-…` | entfernt (UninstallInfo 834 KB, BackUp-Baum) |
+| `InstalledExtensions.xml` / `KnownExtensions.xml` | GUID-Einträge entfernt (Backups `.bak-titanius7-*`) |
+| `plugins\process\SkinTranslations.dll` | unverändert: SHA-256 identisch mit dem Backup vor der Installation (`ea1123a8…`) |
+| Avalon-Fonts | **3 Dateien bleiben**: `AvalonType.ttf`, `AvalonTypeBold_0.ttf`, `AvalonTypeLight_0.ttf` (Schreibrechte auf `C:\Windows\Fonts` fehlen) |
+
+Der MPE-eigene Uninstall-Weg (`UnInstallInfoCollection.Load()`) wurde
+vorbereitet (`tools/MpeUninstall.cs`), scheiterte aber an der Rechteabfrage.

@@ -1,0 +1,5 @@
+package=TITANIUS 1.8 (MP 1.39) 1.8.0.2
+uninstall items=0
+skin files before=2548
+skin files after=2548 fonts=3 plugin=True
+registration removed
