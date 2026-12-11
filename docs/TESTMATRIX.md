@@ -165,7 +165,7 @@ manuell aufgeräumt:
 | `Installer (x64)\V2\57c02e19-…` | entfernt (UninstallInfo 834 KB, BackUp-Baum) |
 | `InstalledExtensions.xml` / `KnownExtensions.xml` | GUID-Einträge entfernt (Backups `.bak-titanius7-*`) |
 | `plugins\process\SkinTranslations.dll` | unverändert: SHA-256 identisch mit dem Backup vor der Installation (`ea1123a8…`) |
-| Avalon-Fonts | **3 Dateien bleiben**: `AvalonType.ttf`, `AvalonTypeBold_0.ttf`, `AvalonTypeLight_0.ttf` (Schreibrechte auf `C:\Windows\Fonts` fehlen) |
+| Avalon-Fonts | entfernt: `AvalonType.ttf`, `AvalonTypeBold_0.ttf`, `AvalonTypeLight_0.ttf` (elevated, keine Registry-Einträge mehr) |
 
 Der MPE-eigene Uninstall-Weg (`UnInstallInfoCollection.Load()`) wurde
 vorbereitet (`tools/MpeUninstall.cs`), scheiterte aber an der Rechteabfrage.
