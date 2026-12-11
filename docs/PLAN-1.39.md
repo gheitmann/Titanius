@@ -202,6 +202,19 @@ entfernen; jede Erledigung streicht den Baseline-Eintrag.
 
 ### Phase 6 — Paketierung (0,5 Tag)
 
+**Stand (11.12.2026): erledigt, Paket gebaut.**
+- Pipeline: `tools/build_template.py` → `tools/MpeIndex` (MpeCore regeneriert
+  die `UniqueFileList`) → `tools/package.py`; dokumentiert in
+  `docs/PACKAGING.md`.
+- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.257.081 Bytes,
+  SHA-256 `d654fd42…42ef5ef`, 2.584 Dateien + Beschreibung = 2.585 ZIP-Einträge.
+- GUID `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` unverändert, Version 1.8.0.0,
+  `PlatformCompatibility = AnyCPU`, Abhängigkeiten 1.4.0.0–1.999.999.999
+  (WarnOnly) plus Skin 1.4.0.0.
+- Installationsprobe in einer Wegwerf-Kopie: 2.545/2.584 Ziele byte-gleich,
+  Skin und Prozess-Plugin korrekt; die 39 `%Config%`/`%Fonts%`-Dateien
+  schreibt erst der echte MpeInstaller (Phase 7).
+
 - Neues MPEI mit MPE Maker/MpeCore bauen: gleiche Extension-GUID,
   Version **1.8.0.0** (neue Fenster, neues Verhalten), Min-Version 1.39.0.0.
 - Dateien: Skin, Themes, Fonts, `translations`; **keine** MP-Assemblies.

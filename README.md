@@ -25,6 +25,10 @@ führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
   ergänzt, defekte `common.overlays.xml`-Importe entfernt, 34 fehlende
   Texturen auf vorhandene Titanius-Assets umgebogen. Offen: 8 echte
   Grafik-Lücken und 40 plugin-provided Assets (Baseline).
+- **Phase 6 erledigt:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` gebaut
+  (2.584 Dateien, 141 MB, SHA-256 `d654fd42…42ef5ef`), GUID und Skin-Version
+  unverändert, AnyCPU, MP-1.39-Abhängigkeit gesetzt. Pipeline und Prüfungen in
+  `docs/PACKAGING.md`.
 - Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
 - Port-Plan: `docs/PLAN-1.39.md`.
 

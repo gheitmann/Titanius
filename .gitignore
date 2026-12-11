@@ -13,3 +13,6 @@ report/*.tmp
 report/*.log
 *.bak
 *.bak-*
+
+# Isolierter MPEI-Installtest
+_test/
