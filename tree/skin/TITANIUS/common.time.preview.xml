@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>Time</description>
+<id>0</id>
+<type>label</type>
+<posX>1402</posX>
+<posY>339</posY>
+<width>270</width>
+<font>TitanLight10</font>
+<textcolor>ffffff</textcolor>
+<label>#time</label>
+<align>right</align>
+<visible>![plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Date</description>
+<id>0</id>
+<type>label</type>
+<posX>1402</posX>
+<posY>369</posY>
+<font>font8</font>
+<textcolor>ffffff</textcolor>
+<label>#date</label>
+<align>right</align>
+<visible>![plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Time / Weather</description>
+<id>0</id>
+<type>label</type>
+<posX>1345</posX>
+<posY>339</posY>
+<width>555</width>
+<font>TitanLight10</font>
+<textcolor>ffffff</textcolor>
+<label>#time</label>
+<align>right</align>
+<visible>[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Date / Weather</description>
+<id>0</id>
+<type>fadelabel</type>
+<posX>1345</posX>
+<posY>369</posY>
+<width>270</width>
+<font>font8</font>
+<textcolor>ffffff</textcolor>
+<label>#date / #WorldWeather.TodayTemperature</label>
+<visible>[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+<align>right</align>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Current Weather icon</description>
+<type>image</type>
+<id>0</id>
+<posX>1350</posX>
+<posY>332</posY>
+<width>64</width>
+<height>64</height>
+<align>center</align>
+<valign>middle</valign>
+<zoom>true</zoom>
+<texture>#WorldWeather.TodayIconImage</texture>
+<visible>[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</controls>
+</window>

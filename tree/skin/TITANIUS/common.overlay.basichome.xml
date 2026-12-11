@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<!-- TV/Video -->
+<control>
+<description>now playing background up</description>
+<type>image</type>
+<id>1</id>
+<posX>675</posX>
+<posY>0</posY>
+<width>570</width>
+<height>108</height>
+<texture>Basichome_now_playing_up.png</texture>
+<visible>[player.hasaudio | player.hasvideo]</visible>
+</control>
+<control>
+<description>now playing background down</description>
+<type>image</type>
+<id>1</id>
+<posX>675</posX>
+<posY>368</posY>
+<width>570</width>
+<height>108</height>
+<texture>Basichome_now_playing_down.png</texture>
+<visible>[player.hasaudio | player.hasvideo]</visible>
+</control>
+<control>
+<description>video preview window</description>
+<type>videowindow</type>
+<id>99</id>
+<posX>729</posX>
+<posY>108</posY>
+<width>462</width>
+<height>260</height>
+<visible>player.hasvideo+!control.isvisible(3337)</visible>
+</control>
+<control>
+<description>Video overlay wing left</description>
+<type>image</type>
+<id>0</id>
+<posX>434</posX>
+<posY>71</posY>
+<height>332</height>
+<texture>basichome_overlay_wing_left.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>player.hasvideo + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Video overlay wing right</description>
+<type>image</type>
+<id>0</id>
+<posX>1190</posX>
+<posY>71</posY>
+<height>332</height>
+<texture>basichome_overlay_wing_right.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>player.hasvideo + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="-300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Video Plot</description>
+<type>textboxscrollup</type>
+<id>77</id>
+<posX>1190</posX>
+<posY>130</posY>
+<width>240</width>
+<height>215</height>
+<font>TitanLight10</font>
+<label>#Play.Current.Plot</label>
+<textalign>center</textalign>
+<visible>player.hasvideo + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="-300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>TV program description</description>
+<type>textboxscrollup</type>
+<id>76</id>
+<posX>1190</posX>
+<posY>130</posY>
+<width>240</width>
+<height>215</height>
+<font>TitanLight10</font>
+<label>#TV.View.description</label>
+<textalign>center</textalign>
+<visible>player.hasvideo + !control.hastext(77) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="-300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Online Videos Site Thumb</description>
+<type>image</type>
+<id>89</id>
+<posX>510</posX>
+<posY>150</posY>
+<width>180</width>
+<height>180</height>
+<texture>#Play.Current.OnlineVideos.SiteIcon</texture>
+<visible>player.hasvideo + string.contains(#Play.Current.Thumb,onlinevideos) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Series Clearlogo Thumb</description>
+<type>image</type>
+<id>79</id>
+<posX>485</posX>
+<posY>135</posY>
+<width>230</width>
+<height>210</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+<visible>player.hasvideo + string.contains(#Play.Current.Thumb,TVSeries) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Series ClearArt Thumb</description>
+<type>image</type>
+<id>80</id>
+<posX>485</posX>
+<posY>135</posY>
+<width>230</width>
+<height>210</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture>..\..\..\Thumbs\ClearArt\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+<visible>player.hasvideo +  string.contains(#Play.Current.Thumb,TVSeries) + !control.hasthumb(79) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Movie Clearlogo Thumb</description>
+<type>image</type>
+<id>81</id>
+<posX>485</posX>
+<posY>135</posY>
+<width>230</width>
+<height>210</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<visible>player.hasvideo + !string.equals(#Play.Current.IMDBNumber,) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Movie ClearArt Thumb</description>
+<type>image</type>
+<id>82</id>
+<posX>485</posX>
+<posY>135</posY>
+<width>230</width>
+<height>210</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<visible>player.hasvideo + !string.equals(#Play.Current.IMDBNumber,) + !control.hasthumb(81) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Video Thumb</description>
+<type>image</type>
+<id>78</id>
+<posX>528</posX>
+<posY>128</posY>
+<height>220</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture mask="OSD_thumb_mask.png">#Play.Current.Thumb</texture>
+<visible>player.hasvideo + ![control.hasthumb(79) | control.hasthumb(80) | control.hasthumb(81) | control.hasthumb(82)] + !control.isvisible(89)] + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>Series Thumb</description>
+<type>image</type>
+<id>84</id>
+<posX>528</posX>
+<posY>128</posY>
+<height>220</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture mask="OSD_thumb_mask.png">#TVSeries.SeasonPoster</texture>
+<visible>player.hasvideo + ![control.hasthumb(79) | control.hasthumb(80) | control.hasthumb(81) | control.hasthumb(82)] + !string.equals(#TVSeries.Episode.SeriesName,) + string.contains(#Play.Current.Thumb,TVSeries) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<valign>middle</valign>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>TV Channel Thumb</description>
+<type>image</type>
+<id>83</id>
+<posX>510</posX>
+<posY>150</posY>
+<width>180</width>
+<height>180</height>
+<texture mask="latest_icon_mask.png">#TV.View.thumb</texture>
+<visible>player.hasvideo + !control.hasthumb(78) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+ <animation effect="slide" start="300" end="0" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation effect="fade" start="0" end="100" time="1000" reversible="true" delay="2000">WindowOpen</animation>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+</control>
+<control>
+<description>nowplaying text</description>
+<type>label</type>
+<id>0</id>
+<posX>806</posX>
+<posY>395</posY>
+<width>308</width>
+<label>#currentplaytime</label>
+<font>TitanLight11</font>
+<textcolor>393939</textcolor>
+<visible>player.hasmedia + !control.isvisible(76)</visible>
+</control>
+<control>
+<description>nowplaying text</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>395</posY>
+<width>308</width>
+<label>#duration</label>
+<align>right</align>
+<font>TitanLight11</font>
+<textcolor>393939</textcolor>
+<visible>player.hasmedia + !control.isvisible(76)</visible>
+</control>
+<control>
+<description>nowplaying text</description>
+<type>label</type>
+<id>0</id>
+<posX>806</posX>
+<posY>395</posY>
+<width>308</width>
+<label>#TV.View.start</label>
+<font>TitanLight11</font>
+<textcolor>393939</textcolor>
+<visible>player.hasvideo + control.isvisible(76)</visible>
+</control>
+<control>
+<description>nowplaying text</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>395</posY>
+<width>308</width>
+<label>#TV.Next.start</label>
+<align>right</align>
+<font>TitanLight11</font>
+<textcolor>393939</textcolor>
+<visible>player.hasvideo + control.isvisible(76)</visible>
+</control>
+<!--Video-->
+<control>
+<description>Title label</description>
+<type>fadelabel</type>
+<id>1</id>
+<width>465</width>
+<posX>729</posX>
+<posY>65</posY>
+<font>fontB12</font>
+<align>center</align>
+<label>#Play.Current.Title</label>
+<textcolor>393939</textcolor>
+<visible>player.hasmedia</visible>
+</control>
+<control>
+<description>Genre label</description>
+<type>fadelabel</type>
+<id>1</id>
+<width>465</width>
+<posX>729</posX>
+<posY>90</posY>
+<font>TitanLight11</font>
+<align>center</align>
+<label>#Play.Current.Year - #Play.Current.Genre</label>
+<textcolor>393939</textcolor>
+<visible>player.hasmedia</visible>
+</control>
+<control>
+<description>progress bar background</description>
+<type>image</type>
+<id>0</id>
+<posX>806</posX>
+<posY>384</posY>
+<width>308</width>
+<height>10</height>
+<texture>common_osd_progress_bg.png</texture>
+<visible>player.hasmedia</visible>
+</control>
+<control>
+<description>TV Progress Bar</description>
+<type>tvprogress</type>
+<id>1</id>
+<posX>808</posX>
+<posY>384</posY>
+<width>308</width>
+<height>8</height>
+<toptexture>-</toptexture>
+<TextureOffsetY>0</TextureOffsetY>
+<bottomtexture>-</bottomtexture>
+<texturetick>-</texturetick>
+<lefttexture>now_playing_progress_left.png</lefttexture>
+<midtexture>-</midtexture>
+<righttexture>-</righttexture>
+<logotexture>-</logotexture>
+<fillbackgroundtexture>-</fillbackgroundtexture>
+<fillbgxoff>-3</fillbgxoff>
+<fillbgyoff>0</fillbgyoff>
+<filltexture1>now_playing_progress_mid.png</filltexture1>
+<filltexture2>now_playing_progress_mid.png</filltexture2>
+<filltexture3>osd_progress_mid_orange.png</filltexture3>
+<markertexture>osd_progress_comskip_marker.png</markertexture>
+<fillheight>8</fillheight>
+<label>#TV.Record.percent1</label>
+<label1>#TV.Record.percent2</label1>
+<label2>#TV.Record.percent3</label2>
+<labelmarkerstarts>#jumppoints</labelmarkerstarts>
+<labelmarkerends>#chapters</labelmarkerends>
+<startlabel/>
+<endlabel/>
+<toplabel/>
+<font>font10</font>
+<textcolor>ffffffff</textcolor>
+<visible>player.hasvideo + control.isvisible(76)</visible>
+</control>
+<control>
+<description>progress bar</description>
+<type>progress</type>
+<id>1</id>
+<posX>796</posX>
+<posY>384</posY>
+<width>308</width>
+<height>8</height>
+<texturebg>-</texturebg>
+<lefttexture>now_playing_progress_left.png</lefttexture>
+<midtexture>now_playing_progress_mid.png</midtexture>
+<righttexture>now_playing_progress_right.png</righttexture>
+<label>#percentage</label>
+<visible>player.hasmedia + !control.isvisible(76)</visible>
+</control>
+<control>
+<description>play icon</description>
+<type>image</type>
+<id>1</id>
+<posX>952</posX>
+<posY>403</posY>
+<width>16</width>
+<height>19</height>
+<texture>now_playing_play.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>!player.paused + player.hasmedia</visible>
+<animation effect="fade" time="250">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<!--Buttons page 1-->
+<control>
+<description>Fullscreen  button Video</description>
+<type>button</type>
+<id>222</id>
+<posX>745</posX>
+<posY>383</posY>
+<width>44</width>
+<height>44</height>
+<textureFocus>top_full_screen_enabled.png</textureFocus>
+<textureNoFocus>top_full_screen_disabled.png</textureNoFocus>
+<onup>223</onup>
+<ondown>4</ondown>
+<onright>227</onright>
+<onleft>2</onleft>
+<action>18</action>
+<visible>[player.hasaudio | player.hasvideo] + ![control.IsVisible(200) | control.IsVisible(300) | control.IsVisible(400) | control.IsVisible(500) | control.IsVisible(600) | control.IsVisible(700)]</visible>
+</control>
+<control>
+<description>Pausebutton</description>
+<type>button</type>
+<id>227</id>
+<posX>1132</posX>
+<posY>383</posY>
+<width>44</width>
+<height>44</height>
+<textureFocus>top_play_enabled.png</textureFocus>
+<textureNoFocus>top_play_disabled.png</textureNoFocus>
+<onup>223</onup>
+<ondown>4</ondown>
+<onright>6</onright>
+<onleft>222</onleft>
+<action>12</action>
+<visible>player.hasmedia + ![control.IsVisible(200) | control.IsVisible(300) | control.IsVisible(400) | control.IsVisible(500) | control.IsVisible(600) | control.IsVisible(700)]</visible>
+</control>
+<!--Buttons page 2-->
+<control>
+<description>Fullscreen  button Video</description>
+<type>button</type>
+<id>224</id>
+<posX>745</posX>
+<posY>383</posY>
+<width>44</width>
+<height>44</height>
+<textureFocus>top_full_screen_enabled.png</textureFocus>
+<textureNoFocus>top_full_screen_disabled.png</textureNoFocus>
+<onup>225</onup>
+<ondown>500</ondown>
+<onright>229</onright>
+<onleft>400</onleft>
+<action>18</action>
+<visible>player.hasmedia + [control.IsVisible(200) | control.IsVisible(300) | control.IsVisible(400) | control.IsVisible(500) | control.IsVisible(600) | control.IsVisible(700)]</visible>
+</control>
+<control>
+<description>Pausebutton</description>
+<type>button</type>
+<id>229</id>
+<posX>1132</posX>
+<posY>383</posY>
+<width>44</width>
+<height>44</height>
+<textureFocus>top_play_enabled.png</textureFocus>
+<textureNoFocus>top_play_disabled.png</textureNoFocus>
+<onup>225</onup>
+<ondown>500</ondown>
+<onright>200</onright>
+<onleft>224</onleft>
+<action>12</action>
+<visible>player.hasmedia + [control.IsVisible(200) | control.IsVisible(300) | control.IsVisible(400) | control.IsVisible(500) | control.IsVisible(600) | control.IsVisible(700)]</visible>
+</control>
+<!--Audio-->
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>729</posX>
+<posY>108</posY>
+<width>461</width>
+<height>260</height>
+<texture>hover_my music.png</texture>
+<visible>player.hasaudio</visible>
+</control>
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>729</posX>
+<posY>108</posY>
+<width>461</width>
+<height>260</height>
+<texture>#fanarthandler.music.backdrop1.play</texture>
+<visible>player.hasaudio</visible>
+</control>
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>729</posX>
+<posY>108</posY>
+<width>462</width>
+<height>260</height>
+<texture>#fanarthandler.music.backdrop2.play</texture>
+<visible>player.hasaudio</visible>
+</control>
+<!-- CDArt -->
+<control>
+<id>0</id>
+<description>Empty CD Image</description>
+<type>image</type>
+<posX>761</posX>
+<posY>235</posY>
+<width>130</width>
+<height>130</height>
+<texture>..\..\..\Thumbs\CDArt\Music\CD.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>player.hasaudio + string.equals(#skin.enable.CD Art,True)</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-27,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+</control>
+<control>
+<id>55555</id>
+<description>CD Image</description>
+<type>image</type>
+<posX>760</posX>
+<posY>234</posY>
+<width>132</width>
+<height>132</height>
+<texture>..\..\..\Thumbs\CDArt\Music\#Play.Current.AlbumArtist - #Play.Current.Album.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>player.hasaudio + string.equals(#skin.enable.CD Art,True)</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-27,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+</control>
+<control>
+<description>no album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>729</posX>
+<posY>234</posY>
+<width>136</width>
+<height>133</height>
+<texture>audio_nothumb.png</texture>
+<visible>player.hasaudio</visible>
+</control>
+<control>
+<description>album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>729</posX>
+<posY>233</posY>
+<width>138</width>
+<height>135</height>
+<texture>#Play.Current.Thumb</texture>
+<visible>player.hasaudio</visible>
+</control>
+<control>
+<description>Pause icon</description>
+<type>image</type>
+<id>1</id>
+<posX>855</posX>
+<posY>125</posY>
+<width>209</width>
+<height>221</height>
+<texture>osd_pause.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>player.paused</visible>
+<animation effect="fade" time="250">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+</controls>
+</window>

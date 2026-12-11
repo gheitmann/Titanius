@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>GROUP: RecentlyAdded Movie</description>
+<type>group</type>
+<dimColor>0xffffffff</dimColor>
+<visible>control.isvisible(19000)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>latestMedia Movie Label</description>
+<type>label</type>
+<id>1</id>
+<posX>878</posX>
+<posY>540</posY>
+<width>353</width>
+<align>center</align>
+<font>TitanLight16</font>
+<label>#SkinTranslation.Translations.recently.movies.Label</label>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Selected Movie Name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>598</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.myfilms.selected.title</label>
+<font>fontB14</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Selected Movie Year</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>638</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.myfilms.selected.year</label>
+<font>fontB12</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Selected Movie Genre</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>680</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.myfilms.selected.genre</label>
+<font>TitanLight10</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(19000)</visible>
+</control>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>75</posX>
+<posY>500</posY>
+<width>210</width>
+<height>210</height>
+<texture mask="latest_icon_mask.png">Latest_icon.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Icon</description>
+<type>image</type>
+<id>0</id>
+<posX>146</posX>
+<posY>550</posY>
+<width>68</width>
+<height>60</height>
+<texture>icon_movies.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<shouldCache>true</shouldCache>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.myfilms.latest1.fanart</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<shouldCache>true</shouldCache>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.myfilms.selected.fanart1</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<shouldCache>true</shouldCache>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.myfilms.selected.fanart2</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<shouldCache>true</shouldCache>
+<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(19000)</visible>
+</control>
+<control>
+<type>imagelist</type>
+<id>0</id>
+<posX>110</posX>
+<posY>645</posY>
+<width>185</width>
+<height>29</height>
+<textureWidth>28</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblue.png</subitem>
+<subitem>starwhite.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>5</imagesToDraw>
+<percentage>#latestMediaHandler.movingpicture.selected.roundedRating</percentage>
+<visible>control.isvisible(19000)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

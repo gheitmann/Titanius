@@ -1,0 +1,76 @@
+# TITANIUS für MediaPortal 1.39
+
+Inoffizieller Kompatibilitäts-Port des Community-Skins **TITANIUS** auf
+MediaPortal 1.39 (x86 und x64). Kein Autoren-Update: der Skin stammt von
+**powermarcel10**, letzte Fassung 1.7.0.0 vom 18.07.2015. Dieses Repository
+führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
+
+## Stand
+
+- Upstream-Quelle vollständig importiert (`tree/`, Tag `v1.7.0.0-upstream`).
+- Statischer Befund und Runtime-Baseline liegen in `docs/` und `report/`.
+- Port-Plan: `docs/PLAN-1.39.md`.
+- Die Migration (Phasen 1–7) ist noch nicht begonnen.
+
+## Quelle
+
+| | |
+|---|---|
+| Paket | `TITANIUS.mpe1` 1.7.0.0 (18.07.2015) |
+| Größe | 139.068.420 Bytes |
+| SHA-256 | `adfd6a1866d0dbd2ea0ca5daecc2de044e66c53e46307759380400e113dee8fc` |
+| Extension-GUID | `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` |
+| Ablage | Forum/Extensions-Repository; das MPE1 selbst wird wegen der GitHub-Dateigrenze (100 MB) nicht eingecheckt |
+| Herkunft | `https://www.team-mediaportal.com/de/erweiterungen/skins/widescreen/titanius` |
+
+Bestand: 2.504 Dateien — 525 XML, 1.870 PNG, 5 Themes, 8 Sprachdateien,
+3 TTF, `SkinTranslations.dll`.
+
+## Kompatibilität x86 / x64
+
+Der Skin selbst ist architekturneutral: nur XML, PNG/JPG, WAV, TTF und DB.
+Die einzige Binärdatei ist `base/plugins/process/SkinTranslations.dll`:
+
+- PE32, Machine `0x014c`, **CorFlags `ILONLY = 1`, `32BITREQUIRED = 0`**
+  → effektiv **AnyCPU**, lädt im 32- und im 64-Bit-Client.
+- Im x64-Testclient belegt: `SkinTranslationsPlugin: Starting plugin` …
+  `Translating skin`.
+- x86-Gegenprobe steht noch aus (Phase 7), Testclient:
+  `…\Testmedien\MediaPortal\runtime-test-x86`.
+
+Das MPEI-Paket bleibt **ein** Paket für beide Architekturen (MPE löst
+`%Base%`, `%Skin%`, `%Fonts%` je Installation auf). Es werden keine
+MP-Assemblies und keine architekturspezifischen Dateien mitgeliefert.
+Prüfwerkzeug: `python tools/check_binary_arch.py`.
+
+## Struktur
+
+```
+tree/skin/TITANIUS/     Skin-Quelle (525 XML, Media, Sounds, Translations, 5 Themes)
+tree/fonts/             Avalon-Type-TTFs
+tree/data/thumbs/       FanArt, LogoManager, CDArt, OnlineVideos-Sprachflags
+tree/base/plugins/      SkinTranslations.dll (AnyCPU, 2011)
+community/              Forum-Beiträge: Mods, Themes, ru.xml, Button-Grafiken
+docs/                   SOURCES, BASELINE, PLAN-1.39, Baseline-Log
+packaging/              MediaPortalExtension.xml der 1.7.0.0
+report/                 skin-report.json (statischer Befund)
+tools/                  skin_report.py, check_binary_arch.py, mp139-window-ids.json
+```
+
+## Prüfen
+
+```powershell
+python tools\skin_report.py          # Texturen, Fonts, Imports, Window-IDs
+python tools\check_binary_arch.py    # Binärdateien auf x86/x64-Tauglichkeit
+```
+
+Der Report schreibt `report/skin-report.json`. Referenzskin-Pfad über
+`MP_SKIN_DIR` überschreibbar (Standard:
+`C:\ProgramData\Team MediaPortal\MediaPortal\skin`).
+
+## Rechte
+
+TITANIUS, alle Grafiken und Texte: **powermarcel10**. Dieses Repository ist
+privat, dient der technischen Weiterentwicklung und veröffentlicht keine
+fremden Binärpakete. Bei einer Weitergabe außerhalb dieses Repos ist die
+Zustimmung des Autors einzuholen.

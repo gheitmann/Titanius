@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+<id>5678</id>
+<defaultcontrol>208</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<disabletopbar>no</disabletopbar>
+<define>#header.label:My Torrents</define>
+<controls>
+<control>
+<description>BG</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>hover_mytorrents.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>VIEWPORT</description>
+<type>image</type>
+<id>0</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_list_noinfo.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<visible>string.equals(#MyTorrents.FolderBrowser.Visible,no)+string.equals(#MyTorrents.TorrentDetails.Visible,no)+string.equals(#MyTorrents.SeriesInfo,no)</visible>
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>66</posX>
+<posY>34</posY>
+<width>61</width>
+<height>60</height>
+<texture>icon_plugin.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<import>common.time.xml</import>
+<import>common.overlay.xml</import>
+<control>
+<id>1</id>
+<type>image</type>
+<posX>0</posX>
+<posY>440</posY>
+<width>64</width>
+<height>199</height>
+<texture>hiddenmenu_tab.png</texture>
+<visible>Control.HasFocus(208)</visible>
+<animation effect="slide" start="-60,0" time="250" delay="400">WindowOpen</animation>
+<animation effect="slide" start="0,0" end="-60,0" time="250" delay="100">WindowClose</animation>
+</control>
+<control>
+<id>1</id>
+<type>label</type>
+<posX>96</posX>
+<posY>998</posY>
+<align>left</align>
+<font>TitanLight12</font>
+<textcolor>000000</textcolor>
+<label>#MyTorrents.Count Torrents</label>
+<animation effect="Fade" time="250">WindowOpen</animation>
+<animation effect="Fade" time="250">WindowClose</animation>
+<visible>string.equals(#MyTorrents.FolderBrowser.Visible,no)+string.equals(#MyTorrents.TorrentDetails.Visible,no)</visible>
+</control>
+<control>
+<description>List Lines</description>
+<type>image</type>
+<id>1</id>
+<posX>650</posX>
+<posY>385</posY>
+<width>1029</width>
+<height>506</height>
+<texture>list_lines_wide.png</texture>
+<visible>control.isvisible(208)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>Torrents List</description>
+<type>listcontrol</type>
+<id>208</id>
+<scrollOffset>1</scrollOffset>
+<posX>595</posX>
+<posY>331</posY>
+<height>700</height>
+<width>1198</width>
+<textXOff>50</textXOff>
+<dimColor>ffffffff</dimColor>
+<textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<spinPosX>1828</spinPosX>
+<spinPosY>1000</spinPosY>
+<PinIconXOff>30</PinIconXOff>
+<PinIconYOff>20</PinIconYOff>
+<textXOff3>1100</textXOff3>
+<onup>208</onup>
+<ondown>208</ondown>
+<onleft>202</onleft>
+<onright>202</onright>
+<visible>string.equals(#MyTorrents.FolderBrowser.Visible,no)+string.equals(#MyTorrents.TorrentDetails.Visible,no)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>180</posX>
+<posY>331</posY>
+<label>DOWN #MyTorrents.CombinedDownloadSpeed.</label>
+<align>left</align>
+<visible>Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>180</posX>
+<posY>391</posY>
+<label>UP #MyTorrents.CombinedUploadSpeed.</label>
+<align>left</align>
+<visible>Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>connected status</description>
+<type>image</type>
+<id>0</id>
+<posX>180</posX>
+<posY>471</posY>
+<width>32</width>
+<height>32</height>
+<texture>status_red.png</texture>
+<visible>!Player.HasMedia+!string.equals(#MyTorrents.IsConnected,true)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>disconnected status</description>
+<type>image</type>
+<id>0</id>
+<posX>630</posX>
+<posY>664</posY>
+<width>32</width>
+<height>32</height>
+<texture>status_green.png</texture>
+<visible>!Player.HasMedia+string.equals(#MyTorrents.IsConnected,true)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>180</posX>
+<posY>471</posY>
+<label>DOWNLOADING #MyTorrents.Downloads.Count</label>
+<align>left</align>
+<visible>Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>180</posX>
+<posY>561</posY>
+<label> SEEDING #MyTorrents.Uploads.Count</label>
+<align>left</align>
+<visible>Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<!--            :: Selected Item ::            -->
+<control Style="smallTitle">
+<description>Selected item Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>660</posX>
+<posY>1015</posY>
+<label>#selecteditem</label>
+<visible>Control.HasFocus(208)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+</control>
+<import>MP-MyTorrents_TorrentDetails.xml</import>
+<import>MP-MyTorrents.HiddenMenu.xml</import>
+<import>MP-MyTorrents.SeriesInfo.xml</import>
+<import>MP-MyTorrents_FolderBrowser.xml</import>
+</controls>
+</window>
+<!--Checksum:5e07f09b7dd8095e1d56dd227d3fd170-->

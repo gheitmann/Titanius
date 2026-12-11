@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>1021</id>
+<defaultcontrol>100</defaultcontrol>
+<define>#header.label:897</define>
+<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+<controls>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>panel</description>
+<type>image</type>
+<id>0</id>
+<posX>5</posX>
+<posY>140</posY>
+<width>618</width>
+<height>940</height>
+<texture>panel_settings_left.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>panel</description>
+<type>image</type>
+<id>0</id>
+<posX>546</posX>
+<posY>140</posY>
+<width>1372</width>
+<height>940</height>
+<texture>panel_settings_main.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>68</posX>
+<posY>36</posY>
+<width>58</width>
+<height>58</height>
+<texture>icon_settings.png</texture>
+<animation time="150" effect="fade" reversible="false">WindowOpen</animation>
+<animation time="150" effect="fade" reversible="false">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<posX>152</posX>
+<posY>225</posY>
+<width>500</width>
+<label>101021</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+</control>
+<control>
+<description>buttons</description>
+<type>group</type>
+<posX>122</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<control Style="SettingsButton">
+<description>Skin</description>
+<type>button</type>
+<id>100</id>
+<label>300120</label>
+<onup>18</onup>
+<hyperlink>705</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>General</description>
+<type>button</type>
+<id>200</id>
+<label>101016</label>
+<hyperlink>1022</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>Screen</description>
+<type>button</type>
+<id>300</id>
+<label>131</label>
+<hyperlink>9</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>Screensaver</description>
+<type>button</type>
+<id>400</id>
+<label>102900</label>
+<hyperlink>1020</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>Thumbnails</description>
+<type>button</type>
+<id>500</id>
+<label>101005</label>
+<hyperlink>1005</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>OnScreenDisplay</description>
+<type>button</type>
+<id>600</id>
+<label>300121</label>
+<hyperlink>1006</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>Skip steps</description>
+<type>button</type>
+<id>700</id>
+<label>6024</label>
+<hyperlink>708</hyperlink>
+</control>
+<control Style="SettingsButton">
+<description>File Menu</description>
+<type>checkbutton</type>
+<id>16</id>
+<posX>99</posX>
+<posY>368</posY>
+<label>500</label>
+</control>
+<control Style="SettingsButton">
+<description>File menu pin button</description>
+<type>button</type>
+<id>18</id>
+<label>300059</label>
+<ondown>100</ondown>
+</control>
+</control>
+<!--            :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: Titanius config ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::            	 -->
+<control>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>225</posY>
+<width>500</width>
+<label>#SkinTranslation.Translations.recently.added.Label</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+<visible>string.equals(#skin.setting.focus,recently.added)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>225</posY>
+<width>500</width>
+<label>#MovingPictures.Settings.HomeScreenName</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+<visible>string.equals(#skin.setting.focus,movingpictures)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>225</posY>
+<width>500</width>
+<label>#(L(1300))</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+<visible>string.equals(#skin.setting.focus,tvseries)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>225</posY>
+<width>500</width>
+<label>ClearArt</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>225</posY>
+<width>500</width>
+<label>#SkinTranslation.Translations.plugin.options.Label</label>
+<textcolor>00b7ff</textcolor>
+<font>TitanLight20</font>
+<visible>string.equals(#skin.setting.focus,rounded edges)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Buttons</description>
+<type>group</type>
+<posX>660</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<control Style="SettingsButton">
+<description>Skin settings</description>
+<type>button</type>
+<id>6000</id>
+<label>#SkinTranslation.Translations.recently.added.Label</label>
+<onright>30</onright>
+<onup>10000</onup>
+<onfocus>#(skin.setstring('#skin.setting.focus','recently.added'))</onfocus>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>MovingPictures settings</description>
+<type>button</type>
+<id>7000</id>
+<onright>5101</onright>
+<label>#MovingPictures.Settings.HomeScreenName</label>
+<onfocus>#(skin.setstring('#skin.setting.focus','movingpictures'))</onfocus>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Moving Pictures)</visible>
+</control>
+<control Style="SettingsButton">
+<description>Series settings</description>
+<type>button</type>
+<id>8000</id>
+<label>1300</label>
+<onright>6101</onright>
+<ondown>9000</ondown>
+<onfocus>#(skin.setstring('#skin.setting.focus','tvseries'))</onfocus>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control Style="SettingsButton">
+<description>ClearArt settings</description>
+<type>button</type>
+<id>9000</id>
+<label>ClearArt</label>
+<onright>9001</onright>
+<ondown>10000</ondown>
+<onfocus>#(skin.setstring('#skin.setting.focus','clearart'))</onfocus>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>Plugins</description>
+<type>button</type>
+<id>10000</id>
+<label>#SkinTranslation.Translations.plugin.options.Label</label>
+<onright>10001</onright>
+<ondown>6000</ondown>
+<onfocus>#(skin.setstring('#skin.setting.focus','rounded edges'))</onfocus>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</control>
+<!--            :: Recently Added ::           	 -->
+<control>
+<description>group element</description>
+<type>group</type>
+<posX>1100</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<dimColor>0xffffffff</dimColor>
+<visible>string.equals(#skin.setting.focus,recently.added)</visible>
+<control Style="SettingsCheckButton">
+<description>Enable latest Music</description>
+<type>checkbutton</type>
+<id>30</id>
+<label>2</label>
+<selected>#(skin.hassetting('#skin.enable.latest.Music'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.Music'))</onclick>
+<onup>32</onup>
+<ondown>27</ondown>
+<onright>30</onright>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,recently.added)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest myVideo</description>
+<type>checkbutton</type>
+<id>27</id>
+<label>3</label>
+<selected>#(skin.hassetting('#skin.enable.latest.myVideo'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.myVideo'))</onclick>
+<onup>30</onup>
+<ondown>28</ondown>
+<onright>27</onright>
+<visible>string.equals(#skin.setting.focus,recently.added)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,recently.added) + string.equals(#latestMediaHandler.myvideo.latest.enabled,true)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest MovingPictures</description>
+<type>checkbutton</type>
+<id>28</id>
+<label>#MovingPictures.Settings.HomeScreenName</label>
+<selected>#(skin.hassetting('#skin.enable.latest.MovingPictures'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.MovingPictures'))</onclick>
+<onup>27</onup>
+<ondown>29</ondown>
+<onright>28</onright>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,recently.added) + string.equals(#latestMediaHandler.movingpicture.latest.enabled,true) + plugin.isenabled(Moving Pictures)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest Series</description>
+<type>checkbutton</type>
+<id>29</id>
+<label>3019</label>
+<selected>#(skin.hassetting('#skin.enable.latest.Series'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.Series'))</onclick>
+<onup>28</onup>
+<ondown>33</ondown>
+<onright>29</onright>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,recently.added) + string.equals(#latestMediaHandler.tvseries.latest.enabled,true) + plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest Pictures</description>
+<type>checkbutton</type>
+<id>33</id>
+<label>1</label>
+<selected>#(skin.hassetting('#skin.enable.latest.Pictures'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.Pictures'))</onclick>
+<onup>29</onup>
+<ondown>32</ondown>
+<onright>33</onright>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,recently.added) + string.equals(#latestMediaHandler.picture.latest.enabled,true)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest films</description>
+<type>checkbutton</type>
+<id>32</id>
+<label>MyFilms</label>
+<selected>#(skin.hassetting('#skin.enable.latest.MyFilms'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.MyFilms'))</onclick>
+<onup>33</onup>
+<ondown>30</ondown>
+<onright>32</onright>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(MyFilms) + string.equals(#skin.setting.focus,recently.added)</visible>
+</control>
+</control>
+<!--            :: Moving Pictures ::           	 -->
+<control>
+<description>group element</description>
+<type>group</type>
+<posX>1100</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.setting.focus,movingpictures)</visible>
+<control Style="SettingsButton">
+<description>Detailview layout</description>
+<type>menubutton</type>
+<id>5101</id>
+<posX>1100</posX>
+<posY>321</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#SkinTranslation.Translations.choose.details.layout.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>#SkinTranslation.Translations.movie.detail.layout.Label</valuePrefixText>
+<onclick>#(skin.setstring('#skin.layout.movingpictures.details',#selectedlabel5101))</onclick>
+<binding>#skin.layout.movingpictures.details</binding>
+<subitems>
+<subitem>default</subitem>
+<subitem>lite</subitem>
+</subitems>
+<onleft>5000</onleft>
+<onright>5101</onright>
+<onup>5105</onup>
+<ondown>5102</ondown>
+</control>
+<control Style="SettingsButton">
+<description>Thumbview layout</description>
+<type>menubutton</type>
+<id>5102</id>
+<posX>1100</posX>
+<posY>386</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#SkinTranslation.Translations.choose.thumbs.layout.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>#SkinTranslation.Translations.thumbview.layout.Label</valuePrefixText>
+<onclick>#(skin.setstring('#skin.layout.movingpictures.thumbview',#selectedlabel5102))</onclick>
+<binding>#skin.layout.movingpictures.thumbview</binding>
+<subitems>
+<subitem>default</subitem>
+<subitem>without info</subitem>
+<subitem>XL</subitem>
+</subitems>
+<onleft>5000</onleft>
+<onright>5102</onright>
+<onup>5101</onup>
+<ondown>5104</ondown>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable Moving Pictures category images</description>
+<type>checkbutton</type>
+<id>5104</id>
+<posX>1100</posX>
+<posY>451</posY>
+<label>#SkinTranslation.Translations.moving.pictures.category.Label</label>
+<selected>#(skin.hassetting('#skin.enable.MovingPictures.category.images'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.MovingPictures.category.images'))</onclick>
+<onleft>5000</onleft>
+<onright>5104</onright>
+<onup>5102</onup>
+<ondown>5105</ondown>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable Play Icon</description>
+<type>checkbutton</type>
+<id>5105</id>
+<posX>1100</posX>
+<posY>516</posY>
+<label>#SkinTranslation.Translations.show.play.icon.Label</label>
+<selected>#(skin.hassetting('#skin.enable.Play.Icon'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.Play.Icon'))</onclick>
+<onleft>5000</onleft>
+<onright>5105</onright>
+<onup>5104</onup>
+<ondown>5101</ondown>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</control>
+<!--            :: TV Series ::           	 -->
+<control>
+<description>group element</description>
+<type>group</type>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<dimColor>0xffffffff</dimColor>
+<visible>string.equals(#skin.setting.focus,tvseries)</visible>
+<control Style="SettingsButton">
+<description>Widebanner layouts</description>
+<type>menubutton</type>
+<id>6101</id>
+<posX>1100</posX>
+<posY>321</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#SkinTranslation.Translations.choose.banner.layout.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>#SkinTranslation.Translations.widebanner.layout.Label</valuePrefixText>
+<onclick>#(skin.setstring('#skin.layout.tvseries.widebanner',#selectedlabel6101))</onclick>
+<binding>#skin.layout.tvseries.widebanner</binding>
+<subitems>
+<subitem>default</subitem>
+<subitem>4x2</subitem>
+<subitem>6x2</subitem>
+</subitems>
+<onleft>6000</onleft>
+<onright>6101</onright>
+<onup>6102</onup>
+<ondown>6102</ondown>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable episode thumb</description>
+<type>checkbutton</type>
+<id>6102</id>
+<posX>1100</posX>
+<posY>386</posY>
+<label>#SkinTranslation.Translations.show.episode.thumbs.Label</label>
+<selected>#(skin.hassetting('#skin.enable.episode.thumb'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.episode.thumb'))</onclick>
+<onleft>6000</onleft>
+<onright>6102</onright>
+<onup>6101</onup>
+<ondown>6101</ondown>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</control>
+<!--            :: ClearArt ::           	 -->
+<control>
+<description>group element</description>
+<type>group</type>
+<posX>1100</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<dimColor>0xffffffff</dimColor>
+<control Style="SettingsCheckButton">
+<description>Enable CD Art</description>
+<type>checkbutton</type>
+<id>9001</id>
+<label>#SkinTranslation.Translations.cd.art.Label</label>
+<selected>#(skin.hassetting('#skin.enable.CD Art'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.CD Art'))</onclick>
+<onup>9005</onup>
+<ondown>9002</ondown>
+<onright>9001</onright>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable ClearLogo</description>
+<type>checkbutton</type>
+<id>9002</id>
+<label>#SkinTranslation.Translations.clear.logo.Label</label>
+<selected>#(skin.hassetting('#skin.enable.ClearLogo'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.ClearLogo'))</onclick>
+<onup>9001</onup>
+<ondown>9003</ondown>
+<onright>9002</onright>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable Clear Art</description>
+<type>checkbutton</type>
+<id>9003</id>
+<label>#SkinTranslation.Translations.clearart.Label</label>
+<selected>#(skin.hassetting('#skin.enable.ClearArt'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.ClearArt'))</onclick>
+<onup>9002</onup>
+<ondown>9004</ondown>
+<onright>9003</onright>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable Music Banners</description>
+<type>checkbutton</type>
+<id>9004</id>
+<label>#SkinTranslation.Translations.music.banner.Label</label>
+<selected>#(skin.hassetting('#skin.enable.music.banner'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.music.banner'))</onclick>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+<onup>9003</onup>
+<ondown>9005</ondown>
+<onright>9004</onright>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable rounded covers</description>
+<type>checkbutton</type>
+<id>9005</id>
+<onup>9004</onup>
+<ondown>9001</ondown>
+<onright>9005</onright>
+<label>#SkinTranslation.Translations.rounded.edges.Label</label>
+<selected>#(skin.hassetting('#skin.enable.rounded.edges'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.rounded.edges'))</onclick>
+<visible>string.equals(#skin.setting.focus,clearart)</visible>
+</control>
+</control>
+<!--            :: Rounded edges ::           	 -->
+<control>
+<description>group element</description>
+<type>group</type>
+<posX>1100</posX>
+<posY>321</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<dimColor>0xffffffff</dimColor>
+<control Style="SettingsCheckButton">
+<description>Show Hovers in plugins</description>
+<type>checkbutton</type>
+<id>10001</id>
+<onup>10003</onup>
+<ondown>10002</ondown>
+<onright>10001</onright>
+<label>#SkinTranslation.Translations.show.hovers.Label</label>
+<selected>#(skin.hassetting('#skin.enable.Hovers'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.Hovers'))</onclick>
+<visible>string.equals(#skin.setting.focus,rounded edges)</visible>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable background overlay plugins</description>
+<type>checkbutton</type>
+<id>10002</id>
+<label>#SkinTranslation.Translations.background.overlay.Label</label>
+<onup>10001</onup>
+<ondown>10001</ondown>
+<onright>10002</onright>
+<selected>#(skin.hassetting('#skin.enable.background.overlay.plugins'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.background.overlay.plugins'))</onclick>
+<visible>string.equals(#skin.setting.focus,rounded edges)</visible>
+</control>
+</control>
+<import>common.time.settings.xml</import>
+<import>common.overlay.xml</import>
+</controls>
+</window>

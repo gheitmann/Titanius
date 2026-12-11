@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<!-- *** VolumeControl Device State Image *** -->
+		<control>
+			<description>Device state image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>555</posX>
+			<posY>250</posY>
+			<width>250</width>
+			<height>250</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#VolumeControl.DeviceStateNotificationImage</texture>
+			<visible>string.equals(#VolumeControl.DeviceStateNotificationVisible,true)</visible>
+		</control>
+
+		<!-- *** VolumeControl Device State Level *** -->
+		<control>
+			<description>Device State Level</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>480</posX>
+			<posY>490</posY>
+			<width>400</width>
+			<label>Playback device #VolumeControl.PlaybackDeviceChannel0Level</label>
+			<font>font16bold</font>
+			<align>center</align>
+			<textcolor>80ffffff</textcolor>
+			<visible>string.equals(#VolumeControl.DeviceStateNotificationVisible,true)</visible>
+		</control>
+		<control>
+			<description>Device State Level</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>480</posX>
+			<posY>520</posY>
+			<width>400</width>
+			<label>Record device #VolumeControl.RecordDeviceChannel0Level</label>
+			<font>font16bold</font>
+			<align>center</align>
+			<textcolor>80ffffff</textcolor>
+			<visible>string.equals(#VolumeControl.DeviceStateNotificationVisible,true)</visible>
+		</control>
+
+	</controls>
+</window>

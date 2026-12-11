@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- Swedish (SV) -->
+<!-- Last Updated: 15th Februari 2014 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- #SkinTranslation.Translations.FIELD.Label -->
+<strings>
+<!-- # -->
+<!-- A -->
+<string Field="all.movies">Alla filmer</string>
+<string Field="all.series">Alla Series</string>
+<string Field="album.info">Albuminformation</string>
+<string Field="artist.info">Artistinformation</string>
+<string Field="audio.bitrate">Audio Bitrate:</string>
+<!-- B -->
+<string Field="background.overlay">Dämpad bakgrund</string>
+<string Field="browsetheweb.submenu">Internet</string>
+<string Field="background.panel">Panel bakom knapparna</string>
+<string Field="background">Bakgrund:</string>
+<!-- C -->
+<string Field="choose.background">Välj bakgrund</string>
+<string Field="choose.banner.layout">Välj layout för banners:</string>
+<string Field="choose.details.layout">Välj layout för detaljer:</string>
+<string Field="choose.thumbs.layout">Välj layout för tumnagelbilder:</string>
+<string Field="clearart">Clear Art</string>
+<string Field="cd.art">Spinning Skivbild</string>
+<string Field="clear.logo">Clear Logo</string>
+<string Field="music.banner">Musik Banderoller</string>
+<!-- D -->
+<string Field="date.added">Tillagd:</string>
+<!-- E -->
+<string Field="enable.slide.animation">Enable slide animation with video playback (the effect may be stuttering when the refresh rate of the movie is lower than your TV)</string>
+<!-- F -->
+<string Field="fanart.scraping">Uppdaterar FanArt:</string>
+<string Field="file.location">Sökväg:</string>
+<!-- G -->
+<string Field="games">Spel</string>
+<string Field="global.search.Searchphrase">Sökfras:</string>
+<!-- H -->
+<string Field="homepage.indicator">Sid-visare</string>
+<!-- I -->
+<!-- L -->
+<string Field="lyrics">Sångtexter</string>
+<!-- M -->
+<string Field="mail">Email</string>
+<string Field="media.movies">Filmer</string>
+<string Field="more.settings">Fler inställningar</string>
+<string Field="movie.detail.layout">Layout för filmdetaljer: </string>
+<string Field="movie.plugin">Film-plugin:</string>
+<string Field="moving.background">Rörliga bakgrunder</string>
+<string Field="moving.buttons">Moving buttons</string>
+<string Field="moving.pictures.category">Visa kategori-bilder</string>
+<string Field="music.settings">Music settings</string>
+<string Field="music.submenu">Undermeny - Musik</string>
+<string Field="my.scorecenter">Sportresultat</string>
+<!-- N -->
+<string Field="nowplaying.alternative">Nu spelas (stor/liten)</string>
+<!-- O -->
+<string Field="onlinevideos">Online-Videor</string>
+<string Field="onlinevideos.submenu">Undermeny - Online-Videor</string>
+<string Field="summary">Sammanfattning</string>
+<!-- P -->
+<string Field="plugin.options">Plugin Options</string>
+<!-- R -->
+<string Field="recently.added">Senast tillagda</string>
+<string Field="recently.music">Senaste musiken</string>
+<string Field="recently.series">Senaste serierna</string>
+<string Field="recently.movies">Senaste filmerna</string>
+<string Field="recently.pictures">Senaste bilderna</string>
+<string Field="recommendations">Rekommendationer</string>
+<string Field="release.date">Publicerad:</string>
+<string Field="rounded.edges">Rounded Covers</string>
+<!-- S -->
+<string Field="show.episode.thumbs">Show episode thumbs</string>
+<string Field="show.hovers">Visa passande bilder</string>
+<string Field="show.play.icon">Visa 'Play'-ikon</string>
+<string Field="similar.tracks">Similar tracks</string>
+<string Field="submenus">Undermenyer</string>
+<!-- T -->
+<string Field="technical.details">Tekniska detaljer</string>
+<string Field="thumbview.layout">Tumnagel-layout: </string>
+<string Field="trending">Trending</string>
+<string Field="tv">TV</string>
+<string Field="tv.recording.thumb">Use TV recording thumb as wallpaper</string>
+<string Field="tv.submenu">Undermeny - TV</string>
+<!-- U -->
+<!-- V -->
+<string Field="video.bitrate">Video Bithastighet:</string>
+<!-- W -->
+<string Field="4.day.weather.forcast">4 dygns väderprognos</string>
+<string Field="widebanner.layout">Layout för banners sida vid sida: </string>
+<!-- Y -->
+</strings>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>BasicHome Videos Focus</description>
+<type>image</type>
+<id>94</id>
+<posX>1268</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_button_movies.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="-1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(6) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>![control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700)|control.hasfocus(70) |control.hasfocus(71) |control.hasfocus(72) |control.hasfocus(73) |control.hasfocus(74) |control.hasfocus(224) |control.hasfocus(225) |control.hasfocus(229) |control.hasfocus(230)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Videos Focus</description>
+<type>image</type>
+<id>94</id>
+<posX>1268</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(6) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16)|control.hasfocus(99999)|control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230) |control.hasfocus(1100) |control.hasfocus(1101) |control.hasfocus(1102) |control.hasfocus(1103) |control.hasfocus(1104)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.isvisible(4000) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Movingictures</description>
+<type>button</type>
+<id>6</id>
+<posX>1238</posX>
+<posY>455</posY>
+<width>661</width>
+<height>309</height>
+<textureFocus>basichome_button_focus.png</textureFocus>
+<textureNoFocus>basichome_button_no_focus.png</textureNoFocus>
+<label>#MovingPictures.Settings.HomeScreenName</label>
+<font>TitanLight22</font>
+<textcolor>FFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FFFFFFFF</textcolorNoFocus>
+<textYOff>86</textYOff>
+<onright>400</onright>
+<onleft>919199910</onleft>
+<onup>222</onup>
+<ondown>7</ondown>
+<hyperlink>96742</hyperlink>
+<oninfo>#(skin.setfocus(35,1101))</oninfo>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(6) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16)|control.hasfocus(99999)|control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230) |control.hasfocus(1100) |control.hasfocus(1101) |control.hasfocus(1102) |control.hasfocus(1103) |control.hasfocus(1104)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.isvisible(4000) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>submenu indicator</description>
+<id>0</id>
+<type>image</type>
+<posX>1808</posX>
+<posY>680</posY>
+<width>22</width>
+<height>20</height>
+<texture>basichome_submenu_indicator.png</texture>
+<visible>control.HasFocus(6)</visible>
+<animation time="250" effect="fade" delay="1000">Visible</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

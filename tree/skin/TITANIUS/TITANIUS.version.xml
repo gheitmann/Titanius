@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<type>label</type>
+<posX>144</posX>
+<posY>105</posY>
+<width>800</width>
+<font>TitanLight10</font>
+<label>1.7.0.0</label>
+<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</controls>
+</window>

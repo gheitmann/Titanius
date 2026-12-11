@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>GROUP: Recently Added Music</description>
+<type>group</type>
+<dimColor>0xffffffff</dimColor>
+<visible>control.isvisible(4000)+string.equals(#skin.enable.latest.Music,true) + string.equals(#latestMediaHandler.music.latest.enabled,true)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>latestMedia Music Label</description>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>540</posY>
+<width>353</width>
+<align>center</align>
+<font>TitanLight16</font>
+<label>#SkinTranslation.Translations.recently.music.Label</label>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Selected Album Name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>598</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.music.selected.album</label>
+<font>fontB14</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Selected Album Year</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>638</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.music.selected.artist</label>
+<font>fontB12</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Selected Music Genre</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>680</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.music.selected.genre</label>
+<font>TitanLight10</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(4000)</visible>
+</control>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>1632</posX>
+<posY>500</posY>
+<width>210</width>
+<height>210</height>
+<texture mask="latest_icon_mask.png">Latest_icon.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>1707</posX>
+<posY>577</posY>
+<width>60</width>
+<height>56</height>
+<texture>icon_music.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.music.latest1.fanart</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.music.selected.fanart1</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.music.selected.fanart2</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>500</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(4000)</visible>
+</control>
+</controls>
+</window>

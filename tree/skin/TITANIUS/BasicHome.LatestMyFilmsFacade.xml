@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>19000</id>
+<posX>60</posX>
+<posY>484</posY>
+<width>1197</width>
+<height>241</height>
+<texture>BasicHomeLatestBG.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="slide" start="-1197" end="0" time="500" delay="2000" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.basichome.moviePlugin,MyFilms) + string.equals(#skin.enable.latest.MyFilms,true) + string.equals(#latestMediaHandler.myfilms.latest.enabled,true) + [control.HasFocus(6) | control.HasFocus(919199880)]</visible>
+</control>
+<control>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<type>facadeview</type>
+<id>919199880</id>
+<control>
+<description>Filmstrip view</description>
+<type>filmstrip</type>
+<dimColor>90ffffff</dimColor>
+<id>919199880</id>
+<scrollOffset>3</scrollOffset>
+<folderPrefix/>
+<folderSuffix/>
+<posX>345</posX>
+<posY>500</posY>
+<width>480</width>
+<height>400</height>
+<onup>222</onup>
+<ondown>3</ondown>
+<onleft>4</onleft>
+<onright>6</onright>
+<thumbWidth>140</thumbWidth>
+<thumbHeight>210</thumbHeight>
+<thumbPosX>0</thumbPosX>
+<thumbPosY>0</thumbPosY>
+<itemWidth>160</itemWidth>
+<itemHeight>210</itemHeight>
+<textureWidth>140</textureWidth>
+<textureHeight>210</textureHeight>
+<textYOff>-2000</textYOff>
+<imageFolderFocus>-</imageFolderFocus>
+<frame>-</frame>
+<frameFocus>filmstrip_focus_frame.png</frameFocus>
+<background>-</background>
+<thumbs flipY="true" mask="latest_added_mask.png"/>
+<showFrame>yes</showFrame>
+<showFolder>yes</showFolder>
+<showBackGround>yes</showBackGround>
+<showInfoImage>yes</showInfoImage>
+<showScrollbar>no</showScrollbar>
+<scrollbarBackground>scrollbar_bg_hor.png</scrollbarBackground>
+<scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+<scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+<scrollbarWidth>717</scrollbarWidth>
+<scrollbarHeight>10</scrollbarHeight>
+<spinPosX>0</spinPosX>
+<scrollbarYOff>220</scrollbarYOff>
+<keepaspectratio>no</keepaspectratio>
+<thumbAnimation effect="zoom" start="100,100" reversible="false" end="105,105"  time="150">focus</thumbAnimation>
+<thumbAnimation effect="zoom" start="105,105" reversible="false" end="100,100"  time="150">unfocus</thumbAnimation>
+<visible>control.isvisible(19000) + string.equals(#skin.basichome.moviePlugin,MyFilms) + string.equals(#skin.enable.latest.MyFilms,true) + string.equals(#latestMediaHandler.myfilms.latest.enabled,true)</visible>
+</control>
+</control>
+</controls>
+</window>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>BasicHome Panel</description>
+<type>image</type>
+<id>0</id>
+<posX>9</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_basichome.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="-1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>![control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(1204) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Panel</description>
+<type>image</type>
+<id>0</id>
+<posX>9</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_basichome.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>[control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(1204) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+</controls>
+</window>

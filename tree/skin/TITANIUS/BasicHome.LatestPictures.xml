@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>GROUP: RecentlyAdded Pictures</description>
+<type>group</type>
+<dimColor>0xffffffff</dimColor>
+<visible>control.isvisible(9000)+string.equals(#skin.enable.latest.Pictures,true) + string.equals(#latestMediaHandler.picture.latest.enabled,true)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>latestMedia Pictures Label</description>
+<type>label</type>
+<id>1</id>
+<posX>690</posX>
+<posY>792</posY>
+<width>353</width>
+<align>center</align>
+<font>TitanLight16</font>
+<label>#SkinTranslation.Translations.recently.pictures.Label</label>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Selected Picture Name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>850</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.picture.selected.title</label>
+<font>fontB14</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Selected Picture Filename</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>890</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.picture.selected.filename</label>
+<font>fontB12</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Selected Picture Date Added</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>690</posX>
+<posY>932</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.picture.selected.dateAdded</label>
+<font>TitanLight10</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(9000)</visible>
+</control>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>1632</posX>
+<posY>752</posY>
+<width>210</width>
+<height>210</height>
+<texture mask="latest_icon_mask.png">Latest_icon.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>1707</posX>
+<posY>829</posY>
+<width>60</width>
+<height>57</height>
+<texture>icon_pictures.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.picture.latest1.thumb</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.picture.selected.fanart1</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.picture.selected.fanart2</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>680</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(9000)</visible>
+</control>
+</controls>
+</window>

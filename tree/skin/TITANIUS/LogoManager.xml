@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+<id>757278</id>
+<defaultcontrol>290</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<disabletopbar>no</disabletopbar>
+<define>#header.label:Logo Manager</define>
+<controls>
+<!--            :: BACKGROUNDS ::           	 -->
+<control>
+<description>BackGround</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>BG</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>hover_settings.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Hovers,true)</visible>
+</control>
+<control>
+<description>background listview</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>fanart_overlay.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<include condition="#(eq(#skin.enable.background.overlay.plugins,'True'))">BasicHome.BackgroundSelected.overlay.xml</include>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>66</posX>
+<posY>34</posY>
+<width>61</width>
+<height>57</height>
+<texture>icon_series.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Country</description>
+<id>0</id>
+<type>label</type>
+<label>Country: #LogoManager.Country</label>
+<posX>200</posX>
+<posY>1015</posY>
+<width>1520</width>
+<align>center</align>
+<font>fontB12</font>
+<textcolor>000000</textcolor>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_list.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>List Lines</description>
+<type>image</type>
+<id>1</id>
+<posX>110</posX>
+<posY>421</posY>
+<width>1000</width>
+<height>221</height>
+<texture>list_lines_big.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>List Lines</description>
+<type>image</type>
+<id>1</id>
+<posX>110</posX>
+<posY>642</posY>
+<width>1000</width>
+<height>221</height>
+<texture>list_lines_big.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>List Lines Left</description>
+<type>image</type>
+<id>1</id>
+<posX>1220</posX>
+<posY>421</posY>
+<width>600</width>
+<height>221</height>
+<texture>list_lines_big.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>List Lines Right</description>
+<type>image</type>
+<id>1</id>
+<posX>1220</posX>
+<posY>642</posY>
+<width>600</width>
+<height>221</height>
+<texture>list_lines_big.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>list</description>
+<type>listcontrol</type>
+<id>270</id>
+<posX>768</posX>
+<posY>317</posY>
+<height>720</height>
+<width>1100</width>
+<spaceBetweenItems>10</spaceBetweenItems>
+<textXOff>350</textXOff>
+<textYOff>30</textYOff>
+<textureHeight>100</textureHeight>
+<scrollOffset>1</scrollOffset>
+<IconXOff>-450</IconXOff>
+<IconYOff>0</IconYOff>
+<itemWidth>100</itemWidth>
+<itemHeight>100</itemHeight>
+<PinIconXOff>5</PinIconXOff>
+<PinIconYOff>3</PinIconYOff>
+<PinIconWidth>100</PinIconWidth>
+<PinIconHeight>100</PinIconHeight>
+<textureFocus>Logo manager.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<spinPosX>1828</spinPosX>
+<dimColor>ffffffff</dimColor>
+<spinPosY>1000</spinPosY>
+<onleft>290</onleft>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<id>1</id>
+<type>image</type>
+<posX>0</posX>
+<posY>440</posY>
+<width>64</width>
+<height>199</height>
+<texture>hiddenmenu_tab.png</texture>
+<dimColor>ffffffff</dimColor>
+<visible>!Control.HasFocus(260) + !Control.HasFocus(300) + !Control.HasFocus(280) + !Control.HasFocus(290) + !Control.HasFocus(295) + !Control.HasFocus(296)</visible>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+</control>
+<control>
+<type>actiongroup</type>
+<description>action menu</description>
+<defaultcontrol>3</defaultcontrol>
+<onexit>50</onexit>
+<dimColor>00ffffff</dimColor>
+<buttonX>0</buttonX>
+<buttonY>0</buttonY>
+<buttonwidth>521</buttonwidth>
+<buttonheight>1080</buttonheight>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<type>image</type>
+<id>0</id>
+<width>1920</width>
+<height>1080</height>
+<texture>semi_trans_back_hidden_menu.png</texture>
+<visible>!Control.HasFocus(270)+control.isvisible(270)</visible>
+<animation effect="fade" time="450">visible</animation>
+<animation effect="fade" time="400">hidden</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posY>0</posY>
+<posX>0</posX>
+<width>612</width>
+<height>1074</height>
+<texture>menu_bg.png</texture>
+<visible>!Control.HasFocus(270)+control.isvisible(270)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Menu label</description>
+<type>label</type>
+<id>1</id>
+<posX>116</posX>
+<posY>100</posY>
+<label>924</label>
+<font>fontB16</font>
+<textcolor>393939</textcolor>
+<visible>!Control.HasFocus(270)+control.isvisible(270)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<type>group</type>
+<description>group element</description>
+<visible>!Control.HasFocus(270)+control.isvisible(270)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<posX>53</posX>
+<posY>155</posY>
+<layout>StackLayout(0, Vertical, true)</layout>
+<control>
+<description>Grab</description>
+<type>button</type>
+<id>290</id>
+<onright>270</onright>
+<onup>296</onup>
+<ondown>300</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<label>#LogoManager.State</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Channel Group</description>
+<type>button</type>
+<id>300</id>
+<onright>270</onright>
+<onup>290</onup>
+<ondown>280</ondown>
+<label>Channel Group: #LogoManager.Group</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Design</description>
+<type>button</type>
+<id>280</id>
+<onleft></onleft>
+<onright>270</onright>
+<onup>300</onup>
+<ondown>260</ondown>
+<label>Design: #LogoManager.Design</label>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Pack</description>
+<type>button</type>
+<id>260</id>
+<onleft></onleft>
+<onright>270</onright>
+<onup>280</onup>
+<ondown>295</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<label>Package: #LogoManager.Package</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>TV Guide</description>
+<type>button</type>
+<id>295</id>
+<onleft></onleft>
+<onright>270</onright>
+<onup>260</onup>
+<ondown>296</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<label>4</label>
+<hyperlink>600</hyperlink>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Radio Guide</description>
+<type>button</type>
+<id>296</id>
+<onleft></onleft>
+<onright>270</onright>
+<onup>295</onup>
+<ondown>290</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<label>533</label>
+<hyperlink>762</hyperlink>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+</control>
+</control>
+<import>common.time.xml</import>
+<import>common.overlay.xml</import>
+</controls>
+</window>

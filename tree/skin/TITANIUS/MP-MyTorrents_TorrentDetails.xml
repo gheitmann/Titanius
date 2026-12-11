@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+<defaultcontrol>502</defaultcontrol>
+<controls>
+<!--control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>10</posX>
+      <posY>252</posY>
+      <width>1903</width>
+      <height>790</height>
+      <texture>panel_thumbs_noinfo.png</texture>
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+    </control-->
+<control>
+<description>VIEWPORT</description>
+<type>image</type>
+<id>0</id>
+<posX>50</posX>
+<posY>90</posY>
+<width>1753</width>
+<height>780</height>
+<texture>panel_now_playing_info.png</texture>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250" delay="150">Hidden</animation>
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>10</posX>
+<posY>844</posY>
+<width>1904</width>
+<height>198</height>
+<texture>panel_now_playing_info.png</texture>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="zoom" start="100,400" end="100,100" time="370" center="1920,1000">Visible</animation>
+<animation effect="zoom" start="100,100" end="100,400" time="370" center="1920,1000" delay="300">Hidden</animation>
+<!--animation effect="slide" start="0,-250" end="0,0" time="300"  delay="300">Visible</animation-->
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>52</posX>
+<posY>957</posY>
+<width>1821</width>
+<height>85</height>
+<texture>info_bar.png</texture>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+<!--animation effect="slide" start="0,-250" end="0,0" time="300"  delay="300">Visible</animation-->
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<width>1170</width>
+<posX>400</posX>
+<posY>240</posY>
+<label>#MyTorrents.Details.Name</label>
+<font>fontB14</font>
+<align>center</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>340</posY>
+<label>ETA: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>340</posY>
+<label>#MyTorrents.Details.ETA</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>410</posY>
+<label>Downloading: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>410</posY>
+<label>#MyTorrents.Details.DownloadSpeed</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>480</posY>
+<label>Uploading: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>480</posY>
+<label>#MyTorrents.Details.UploadSpeed</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>550</posY>
+<label>Size: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>550</posY>
+<label>#MyTorrents.Details.Size</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>620</posY>
+<label>Peers: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>620</posY>
+<label>#MyTorrents.Details.Peers</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>690</posY>
+<label>Seeds: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>690</posY>
+<label>#MyTorrents.Details.Seeds</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>300</posX>
+<posY>760</posY>
+<label>Progress: </label>
+<align>right</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<description>text label</description>
+<type>label</type>
+<id>0</id>
+<posX>330</posX>
+<posY>760</posY>
+<label>#MyTorrents.Details.Progress%</label>
+<align>left</align>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+<control>
+<type>listcontrol</type>
+<id>502</id>
+<scrollOffset>1</scrollOffset>
+<posX>595</posX>
+<posY>331</posY>
+<height>500</height>
+<width>1198</width>
+<textXOff>50</textXOff>
+<dimColor>ffffffff</dimColor>
+<textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<spinPosX>1828</spinPosX>
+<spinPosY>1000</spinPosY>
+<onup>502</onup>
+<ondown>502</ondown>
+<onleft>502</onleft>
+<onright>502</onright>
+<visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+<animation effect="fade" time="250" delay="400">Visible</animation>
+<animation effect="fade" time="250">Hidden</animation>
+</control>
+</controls>
+</window>
+<!--Checksum:3d9a32f18bd014dda9002d40c3d11090-->

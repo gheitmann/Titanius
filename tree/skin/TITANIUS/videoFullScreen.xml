@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>2005</id>
+<defaultcontrol>995</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+<control>
+<description>progressbar bg</description>
+<type>image</type>
+<id>0</id>
+<posX>588</posX>
+<posY>909</posY>
+<width>738</width>
+<height>19</height>
+<texture>osd_progress_bg.png</texture>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>Progress Bar</description>
+<type>tvprogress</type>
+<id>105</id>
+<posX>590</posX>
+<posY>910</posY>
+<width>737</width>
+<height>17</height>
+<toptexture>-</toptexture>
+<TextureOffsetY>0</TextureOffsetY>
+<bottomtexture>-</bottomtexture>
+<texturetick>-</texturetick>
+<lefttexture>osd_progress_left.png</lefttexture>
+<midtexture>-</midtexture>
+<righttexture>-</righttexture>
+<logotexture>-</logotexture>
+<fillbackgroundtexture>-</fillbackgroundtexture>
+<fillbgxoff>-4</fillbgxoff>
+<fillbgyoff>0</fillbgyoff>
+<filltexture1>osd_progress_mid.png</filltexture1>
+<filltexture2>osd_progress_mid.png</filltexture2>
+<filltexture3>osd_progress_mid_orange.png</filltexture3>
+<markertexture>osd_progress_comskip_marker.png</markertexture>
+<labelmarkerstarts>#TV.Record.jumppoints</labelmarkerstarts>
+<labelmarkerends>#TV.Record.chapters</labelmarkerends>
+<fillheight>15</fillheight>
+<label>#percentage</label>
+<label1>#percent2</label1>
+<label2>#percent3</label2>
+<labelmarkerstarts>#jumppoints</labelmarkerstarts>
+<labelmarkerends>#chapters</labelmarkerends>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>background top</description>
+<type>image</type>
+<id>99</id>
+<posX>183</posX>
+<posY>706</posY>
+<width>1553</width>
+<height>352</height>
+<texture>osd_bg_online_videos.png</texture>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>clock bg</description>
+<type>image</type>
+<id>0</id>
+<posX>1481</posX>
+<posY>779</posY>
+<width>187</width>
+<height>88</height>
+<texture>osd_clock_bg.png</texture>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<type>label</type>
+<id>1</id>
+<description>Clock</description>
+<posX>1500</posX>
+<posY>828</posY>
+<width>144</width>
+<font>TitanLight14</font>
+<align>center</align>
+<label>#time</label>
+<textcolor>ff00b7ff</textcolor>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>Movie Name</description>
+<id>36</id>
+<type>fadelabel</type>
+<width>925</width>
+<height>24</height>
+<posX>484</posX>
+<posY>774</posY>
+<font>fontB20</font>
+<label>#Play.Current.Title</label>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>Year/Genre Info</description>
+<id>0</id>
+<type>fadelabel</type>
+<width>940</width>
+<posX>484</posX>
+<posY>835</posY>
+<font>TitanLight14</font>
+<textcolor>ff6b6b6b</textcolor>
+<label>#Play.Current.Genre - #Play.Current.Year</label>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>pause button</description>
+<type>image</type>
+<id>1</id>
+<posX>1482</posX>
+<posY>888</posY>
+<width>184</width>
+<height>49</height>
+<texture>osd_play_button.png</texture>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>pause button</description>
+<type>image</type>
+<id>1</id>
+<posX>856</posX>
+<posY>295</posY>
+<width>209</width>
+<height>221</height>
+<texture>osd_pause.png</texture>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused</visible>
+</control>
+<control>
+<description>Remaining time</description>
+<type>label</type>
+<id>102</id>
+<posX>1435</posX>
+<posY>899</posY>
+<label>#currentremaining</label>
+<textcolor>ff00b7ff</textcolor>
+<align>right</align>
+<font>font11</font>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>Start Time Info</description>
+<type>label</type>
+<id>101</id>
+<posX>484</posX>
+<posY>899</posY>
+<label>#currentplaytime</label>
+<textcolor>ff00b7ff</textcolor>
+<align>left</align>
+<font>font11</font>
+<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>row 1 label</description>
+<type>label</type>
+<id>10</id>
+<posX>738</posX>
+<posY>993</posY>
+<width>444</width>
+<font>fontB14</font>
+<align>center</align>
+<textcolor>ff393939</textcolor>
+<label>-</label>
+</control>
+<control>
+<description>row 2 label</description>
+<type>label</type>
+<id>11</id>
+<posX>738</posX>
+<posY>993</posY>
+<width>444</width>
+<font>fontB14</font>
+<align>center</align>
+<textcolor>ff393939</textcolor>
+<label>-</label>
+</control>
+<control>
+<description>row 3 label</description>
+<type>label</type>
+<id>12</id>
+<posX>738</posX>
+<posY>993</posY>
+<width>444</width>
+<font>fontB14</font>
+<align>center</align>
+<textcolor>ff393939</textcolor>
+<label>-</label>
+</control>
+<control>
+<description>pause image</description>
+<type>image</type>
+<id>16</id>
+<posX>1157</posX>
+<posY>18</posY>
+<width>48</width>
+<height>48</height>
+<visible>no</visible>
+<texture>osd_pause.png</texture>
+</control>
+<control>
+<description>2x image</description>
+<type>image</type>
+<id>17</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video+2x.png</texture>
+</control>
+<control>
+<description>4x image</description>
+<type>image</type>
+<id>18</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video+4x.png</texture>
+</control>
+<control>
+<description>8x image</description>
+<type>image</type>
+<id>19</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video+8x.png</texture>
+</control>
+<control>
+<description>16x image</description>
+<type>image</type>
+<id>20</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video+16x.png</texture>
+</control>
+<control>
+<description>32x image</description>
+<type>image</type>
+<id>21</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video+32x.png</texture>
+</control>
+<control>
+<description>- 2x image</description>
+<type>image</type>
+<id>23</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video-2x.png</texture>
+</control>
+<control>
+<description>- 4x image</description>
+<type>image</type>
+<id>24</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video-4x.png</texture>
+</control>
+<control>
+<description>- 8x image</description>
+<type>image</type>
+<id>25</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video-8x.png</texture>
+</control>
+<control>
+<description>- 16x image</description>
+<type>image</type>
+<id>26</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video-16x.png</texture>
+</control>
+<control>
+<description>- 32x image</description>
+<type>image</type>
+<id>27</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>111</width>
+<height>26</height>
+<visible>no</visible>
+<texture>video-32x.png</texture>
+</control>
+<control>
+<type>image</type>
+<id>500</id>
+<posX>898</posX>
+<posY>978</posY>
+<width>32</width>
+<height>32</height>
+<texture>osdaudiomutenf.png</texture>
+<colordiffuse>White</colordiffuse>
+<visible>no</visible>
+</control>
+<control>
+<type>volumebar</type>
+<id>501</id>
+<posX>1062</posX>
+<posY>60</posY>
+<align>right</align>
+<height>13</height>
+<imageHeight>3</imageHeight>
+<texture>volume.states.png</texture>
+<colordiffuse>White</colordiffuse>
+<visible>no</visible>
+</control>
+<control>
+<type>image</type>
+<id>502</id>
+<posX>1110</posX>
+<posY>18</posY>
+<width>48</width>
+<height>48</height>
+<texture>video.action.forbidden.png</texture>
+<colordiffuse>White</colordiffuse>
+<visible>no</visible>
+</control>
+<!-- Clear Art/Logo -->
+<control>
+<description>DUMMY CONTROL FOR CLearArt/Logo VISIBILITY CONDITION</description>
+<type>label</type>
+<id>456852159</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1</width>
+<visible>string.equals(#skin.enable.ClearArt,True) + !window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+</control>
+<control>
+<description>Series ClearArt</description>
+<type>image</type>
+<id>753951</id>
+<posX>1400</posX>
+<posY>608</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearArt\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<align>center</align>
+<zoom>no</zoom>
+<valign>bottom</valign>
+<visible>string.equals(#skin.enable.ClearArt,True) + !string.equals(#TVSeries.Episode.SeriesName,) + control.isVisible(456852159) + string.contains(#Play.Current.Thumb,TVSeries)</visible>
+</control>
+<control>
+<description>Series ClearLogo</description>
+<type>image</type>
+<id>0</id>
+<posX>1400</posX>
+<posY>608</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<align>center</align>
+<zoom>no</zoom>
+<valign>bottom</valign>
+<visible>string.equals(#skin.enable.ClearArt,True) + !string.equals(#TVSeries.Episode.SeriesName,)+!control.hasthumb(753951)+control.isVisible(456852159) + string.contains(#Play.Current.Thumb,TVSeries)</visible>
+</control>
+<control>
+<description>Movie ClearArt</description>
+<type>image</type>
+<id>159357</id>
+<posX>1400</posX>
+<posY>608</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearArt\Movies\#Play.Current.IMDBNumber.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<align>center</align>
+<zoom>no</zoom>
+<valign>bottom</valign>
+<visible>string.equals(#skin.enable.ClearArt,True) + !string.equals(#Play.Current.IMDBNumber,)+control.isVisible(456852159)</visible>
+</control>
+<control>
+<description>Movie ClearLogo</description>
+<type>image</type>
+<id>0</id>
+<posX>1400</posX>
+<posY>608</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearLogo\Movies\#Play.Current.IMDBNumber.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<align>center</align>
+<zoom>no</zoom>
+<valign>bottom</valign>
+<visible>string.equals(#skin.enable.ClearArt,True) + !string.equals(#Play.Current.IMDBNumber,)+!control.hasthumb(159357)+control.isVisible(456852159)</visible>
+</control>
+<control>
+<description>mvCentral ClearArt</description>
+<type>image</type>
+<id>0</id>
+<posX>1450</posX>
+<posY>608</posY>
+<width>200</width>
+<height>75</height>
+<texture>..\..\..\Thumbs\ClearArt\Music\#Play.Current.mvArtist.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<align>center</align>
+<zoom>no</zoom>
+<valign>bottom</valign>
+<visible>string.equals(#skin.enable.ClearArt,True) + !string.equals(#Play.Current.mvArtist,)+control.isVisible(456852159)</visible>
+</control>
+<!-- Clear Art/Logo -->
+<control>
+<description>Disc Image Series</description>
+<type>image</type>
+<id>69674</id>
+<posX>278</posX>
+<posY>680</posY>
+<width>160</width>
+<height>160</height>
+<texture>#TVSeries.Play.CDSeason</texture>
+<keepaspectratio>no</keepaspectratio>
+<visible>string.equals(#skin.enable.CD Art,True) + !string.equals(#TVSeries.Episode.SeriesName,) + player.hasvideo + control.isVisible(99)</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="0,100" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="16000" loop="true" condition="player.hasvideo">Conditional</animation>
+<animation effect="slide" start="0,100" end="0,0" time="400">WindowOpen</animation>
+</control>
+<control>
+<description>Disc Image Movies</description>
+<type>image</type>
+<id>69674</id>
+<posX>278</posX>
+<posY>680</posY>
+<width>160</width>
+<height>160</height>
+<texture>..\..\..\Thumbs\CDArt\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<keepaspectratio>no</keepaspectratio>
+<visible>string.equals(#skin.enable.CD Art,True) + string.contains(#Play.Current.Thumb,MovingPictures) + player.hasvideo + control.isVisible(99)</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="0,100" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="16000" loop="true" condition="player.hasvideo">Conditional</animation>
+<animation effect="slide" start="0,100" end="0,0" time="400">WindowOpen</animation>
+</control>
+<control>
+<description>Movie thumb</description>
+<type>image</type>
+<id>102</id>
+<posX>275</posX>
+<posY>763</posY>
+<width>166</width>
+<height>242</height>
+<texture>#Play.Current.Thumb</texture>
+<visible>string.equals(#skin.enable.rounded.edges,False) + control.isVisible(99)</visible>
+</control>
+<control>
+<description>Movie thumb</description>
+<type>image</type>
+<id>102</id>
+<posX>275</posX>
+<posY>763</posY>
+<width>166</width>
+<height>242</height>
+<texture mask="OSD_thumb_mask.png">#Play.Current.Thumb</texture>
+<visible>string.equals(#skin.enable.rounded.edges,True) + control.isVisible(99)</visible>
+</control>
+<control>
+<description>Series thumb</description>
+<type>image</type>
+<id>0</id>
+<posX>275</posX>
+<posY>763</posY>
+<width>166</width>
+<height>242</height>
+<texture>#TVSeries.SeasonPoster</texture>
+<visible>string.equals(#skin.enable.rounded.edges,False) + !string.equals(#TVSeries.Episode.SeriesName,) + string.contains(#Play.Current.Thumb,TVSeries) + control.isVisible(99)</visible>
+</control>
+<control>
+<description>Series thumb</description>
+<type>image</type>
+<id>0</id>
+<posX>275</posX>
+<posY>763</posY>
+<width>166</width>
+<height>242</height>
+<texture mask="OSD_thumb_mask.png">#TVSeries.SeasonPoster</texture>
+<visible>string.equals(#skin.enable.rounded.edges,True) + !string.equals(#TVSeries.Episode.SeriesName,) + string.contains(#Play.Current.Thumb,TVSeries) + control.isVisible(99)</visible>
+</control>
+</controls>
+</window>

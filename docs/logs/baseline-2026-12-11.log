@@ -1,0 +1,536 @@
+[2026-12-11 07:59:33,570] [Log    ] [MPMain   ] [INFO ] - Main: MediaPortal SetProcessDPIAware 1
+[2026-12-11 07:59:33,585] [Log    ] [MPMain   ] [INFO ] - Main: MediaPortal x64 v1.39.0.0 is starting up on Windows 11 Home x64 [10.0.26340.0]
+[2026-12-11 07:59:33,587] [Log    ] [MPMain   ] [INFO ] - Windows Media Player: [12.0.26100.10147]
+[2026-12-11 07:59:33,587] [Log    ] [MPMain   ] [INFO ] - Build: 1.39.0.0
+[2026-12-11 07:59:33,587] [Log    ] [MPMain   ] [INFO ] - Main: Minimum number of worker threads to 32/16
+[2026-12-11 07:59:33,589] [Log    ] [MPMain   ] [INFO ] - Main: Using Directories:
+[2026-12-11 07:59:33,591] [Log    ] [MPMain   ] [INFO ] - Base - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal
+[2026-12-11 07:59:33,591] [Log    ] [MPMain   ] [INFO ] - Log - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Log
+[2026-12-11 07:59:33,592] [Log    ] [MPMain   ] [INFO ] - Skin - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin
+[2026-12-11 07:59:33,592] [Log    ] [MPMain   ] [INFO ] - Language - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language
+[2026-12-11 07:59:33,592] [Log    ] [MPMain   ] [INFO ] - Database - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Database
+[2026-12-11 07:59:33,592] [Log    ] [MPMain   ] [INFO ] - Plugins - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins
+[2026-12-11 07:59:33,593] [Log    ] [MPMain   ] [INFO ] - Thumbs - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Thumbs
+[2026-12-11 07:59:33,593] [Log    ] [MPMain   ] [INFO ] - Cache - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache
+[2026-12-11 07:59:33,593] [Log    ] [MPMain   ] [INFO ] - Weather - C:\ProgramData\Team MediaPortal\MediaPortal\skin\DefaultWide HD\Media\Weather
+[2026-12-11 07:59:33,594] [Log    ] [MPMain   ] [INFO ] - Config - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Config
+[2026-12-11 07:59:33,594] [Log    ] [MPMain   ] [INFO ] - Main: Assembly creation time: 13.10.2026 09:24:54 (UTC)
+[2026-12-11 07:59:33,599] [Log    ] [MPMain   ] [INFO ] - Main: Set current directory to: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal
+[2026-12-11 07:59:33,605] [Log    ] [MPMain   ] [INFO ] - Loading selected language: English
+[2026-12-11 07:59:33,625] [Log    ] [MPMain   ] [INFO ] - Loading localized Strings - Path: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language Culture: en  Language: English Prefix: False
+[2026-12-11 07:59:33,631] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 07:59:33,749] [Log    ] [MPMain   ] [INFO ] - Main: Skin is TITANIUS using theme Skin default
+[2026-12-11 07:59:33,751] [Log    ] [MPMain   ] [INFO ] - Main: TV service is stopped, so we try start it...
+[2026-12-11 07:59:33,753] [Log    ] [SplashScreen] [INFO ] - SplashScreen: Splash screen is using screen: \\.\DISPLAY1 (Position: 0,0 Dimensions: 3440x1440)
+[2026-12-11 07:59:33,781] [Log    ] [MPMain   ] [INFO ] - TvService seems to be already starting up. Der Dienst TVService kann nicht auf dem Computer . geöffnet werden.
+[2026-12-11 07:59:33,821] [Log    ] [SplashScreen] [INFO ] - Version: Application 1.39
+[2026-12-11 07:59:33,821] [Log    ] [SplashScreen] [INFO ] - Edition/Codename: Endurance
+[2026-12-11 08:00:18,903] [Error  ] [MPMain   ] [ERROR] - MediaPortal: WaitForStatus Der Vorgang wurde nicht abgeschlossen, da der Timeout abgelaufen ist.
+[2026-12-11 08:00:18,933] [Log    ] [MPMain   ] [INFO ] - Main: Startup of the TV service failed - current status: Stopped
+[2026-12-11 08:00:18,933] [Log    ] [MPMain   ] [INFO ] - Main: TV service is in status Stopped - proceeding...
+[2026-12-11 08:00:19,284] [Log    ] [MPMain   ] [INFO ] - Main: MP is using screen: \\.\DISPLAY1 (Position: 0,0 Dimensions: 3440x1440)
+[2026-12-11 08:00:19,284] [Log    ] [MPMain   ] [INFO ] - Main: Checking for running MediaPortal instance
+[2026-12-11 08:00:19,285] [Log    ] [MPMain   ] [INFO ] - Main: Deleting old log\capture.log
+[2026-12-11 08:00:19,290] [Log    ] [MPMain   ] [INFO ] - Main: Checking skin version
+[2026-12-11 08:00:19,698] [Log    ] [MPMain   ] [INFO ] - Main: Init playlist player
+[2026-12-11 08:00:19,699] [Log    ] [MPMain   ] [INFO ] - Main: Init players
+[2026-12-11 08:00:19,841] [Log    ] [MPMain   ] [INFO ] - Thumbs: MediaPortal is using high quality thumbnails
+[2026-12-11 08:00:19,988] [Log    ] [MPMain   ] [INFO ] - D3D: GPU 'AMD Radeon RX 6650 XT' is using driver version '32.0.21045.29003'
+[2026-12-11 08:00:19,988] [Log    ] [MPMain   ] [INFO ] - D3D: Vertex shader version: 3.0
+[2026-12-11 08:00:19,989] [Log    ] [MPMain   ] [INFO ] - D3D: Pixel shader version: 3.0
+[2026-12-11 08:00:19,989] [Log    ] [MPMain   ] [INFO ] - D3D: Device Caps: ExecuteSystemMemory, ExecuteVideoMemory, TLVertexSystemMemory, TLVertexVideoMemory, TextureVideoMemory, DrawPrimTLVertex, CanRenderAfterFlip, TextureNonLocalVideoMemory, DrawPrimitives2, DrawPrimitives2Extended, HWTransformAndLight, CanBlitSysToNonLocal, HWRasterization, PureDevice
+[2026-12-11 08:00:19,989] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization in hardware
+[2026-12-11 08:00:19,990] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization, transformation, lighting in hardware
+[2026-12-11 08:00:19,990] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization, transformations, lighting, and shading in hardware
+[2026-12-11 08:00:19,990] [Log    ] [MPMain   ] [INFO ] - D3D: GPU unconditionally supports textures with dimensions that are not powers of two
+[2026-12-11 08:00:19,995] [Log    ] [MPMain   ] [INFO ] - Loading references from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\references.xml
+[2026-12-11 08:00:19,998] [Log    ] [MPMain   ] [INFO ] - Original skin size: 1920x1080
+[2026-12-11 08:00:20,026] [Log    ] [MPMain   ] [INFO ] - D3D: FindBestWindowedMode: 3440x1440
+[2026-12-11 08:00:20,032] [Log    ] [MPMain   ] [INFO ] - D3D: BuildPresentParams CalcMaxClientArea from: 1936x1119
+[2026-12-11 08:00:20,033] [Log    ] [MPMain   ] [INFO ] - D3D: BuildPresentParams screen WorkingArea from: 120x0
+[2026-12-11 08:00:20,036] [Log    ] [MPMain   ] [INFO ] - D3D: Creating DirectX9Ex device
+[2026-12-11 08:00:20,144] [Log    ] [MPMain   ] [INFO ] - D3D: Current refreshrate = 100Hz 
+[2026-12-11 08:00:20,149] [Log    ] [MPMain   ] [INFO ] - GraphicContext: MP will render at 100 FPS, use animations = False
+[2026-12-11 08:00:20,152] [Log    ] [MPMain   ] [INFO ] - Main: Activation request received
+[2026-12-11 08:00:20,504] [Log    ] [MPMain   ] [INFO ] - TexturePacker:Dispose()
+[2026-12-11 08:00:20,506] [Log    ] [MPMain   ] [INFO ] - Startup: Load keymap.xml
+[2026-12-11 08:00:20,508] [Log    ] [MPMain   ] [INFO ] - Load key mapping from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Config\keymap.xml
+[2026-12-11 08:00:20,524] [Log    ] [MPMain   ] [INFO ] - Startup: Caching Graphics
+[2026-12-11 08:00:20,530] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Removing packed skin
+[2026-12-11 08:00:20,533] [Error  ] [MPMain   ] [ERROR] - TexturePacker: Cleanup Ein Teil des Pfades "C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS" konnte nicht gefunden werden.
+[2026-12-11 08:00:20,548] [Log    ] [MPMain   ] [INFO ] - TexturePacker: D3D device does support 16384x16384 textures
+[2026-12-11 08:00:20,548] [Log    ] [MPMain   ] [INFO ] - TexturePacker: using 2048x2048 as packed textures limit
+[2026-12-11 08:00:20,548] [Log    ] [MPMain   ] [INFO ] - TexturePacker: using 1024x1024 as single texture limit
+[2026-12-11 08:00:20,635] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:20,643] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:20,650] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\background_settings_titanius.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:20,658] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:20,666] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichomelatestbg.png is too large to be cached. Texture 1197x241 - limit 1024x1024
+[2026-12-11 08:00:20,668] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichomelatestbg_weather.png is too large to be cached. Texture 1197x241 - limit 1024x1024
+[2026-12-11 08:00:20,675] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichomesubbg.png is too large to be cached. Texture 1820x84 - limit 1024x1024
+[2026-12-11 08:00:20,924] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichome_exit_menu_bg.png is too large to be cached. Texture 1920x233 - limit 1024x1024
+[2026-12-11 08:00:20,970] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichome_overlay.png is too large to be cached. Texture 1920x493 - limit 1024x1024
+[2026-12-11 08:00:20,986] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\basichome_rss_bg.png is too large to be cached. Texture 1865x96 - limit 1024x1024
+[2026-12-11 08:00:20,996] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\bluray_regions.png is too large to be cached. Texture 1350x625 - limit 1024x1024
+[2026-12-11 08:00:21,124] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\context_background.png is too large to be cached. Texture 1040x679 - limit 1024x1024
+[2026-12-11 08:00:21,133] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\count_bg.png is too large to be cached. Texture 1820x84 - limit 1024x1024
+[2026-12-11 08:00:21,398] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\fanart_overlay.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,404] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\fanart_overlay_top.png is too large to be cached. Texture 1920x273 - limit 1024x1024
+[2026-12-11 08:00:21,422] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:21,429] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:21,504] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_browsetheweb.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,510] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_clickfinderprogramguide.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,518] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_emulators2.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,524] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_extensions.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,530] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_file explorer.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,537] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_fritzbox.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,540] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_imdb+.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,546] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_infoservice.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,552] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_itunes.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,556] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_lastfmradio.png is too large to be cached. Texture 1280x720 - limit 1024x1024
+[2026-12-11 08:00:21,563] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_mailtip.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,569] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_moving pictures.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,573] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my music.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,578] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my pictures.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,583] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my plugins.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,589] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my radio.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,595] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my tv series.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,600] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my tv.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,607] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_my weather.png is too large to be cached. Texture 1366x768 - limit 1024x1024
+[2026-12-11 08:00:21,615] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_mynumberplace.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,619] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_onlinevideos.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,624] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_play disc.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,632] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,639] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_sleepcontrol.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,643] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_subcentral.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,649] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_tetris.png is too large to be cached. Texture 1280x720 - limit 1024x1024
+[2026-12-11 08:00:21,654] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_trakt.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,660] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_tv series.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,666] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_tvwishlist.png is too large to be cached. Texture 1280x720 - limit 1024x1024
+[2026-12-11 08:00:21,671] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_updatecontrol.png is too large to be cached. Texture 1280x720 - limit 1024x1024
+[2026-12-11 08:00:21,678] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_volumecontrol.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,682] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_wikipedia.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,688] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\hover_youtube.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,735] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\info_bar.png is too large to be cached. Texture 1820x84 - limit 1024x1024
+[2026-12-11 08:00:21,741] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\info_bg.png is too large to be cached. Texture 1186x739 - limit 1024x1024
+[2026-12-11 08:00:21,751] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\keyboard_bg.png is too large to be cached. Texture 1530x813 - limit 1024x1024
+[2026-12-11 08:00:21,758] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\keyboard_search_bg.png is too large to be cached. Texture 1047x83 - limit 1024x1024
+[2026-12-11 08:00:21,797] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\line_hor.png is too large to be cached. Texture 1103x2 - limit 1024x1024
+[2026-12-11 08:00:21,798] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\line_ver.png is too large to be cached. Texture 2x1103 - limit 1024x1024
+[2026-12-11 08:00:21,804] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\listcontrol_item_big.png is too large to be cached. Texture 1085x166 - limit 1024x1024
+[2026-12-11 08:00:21,808] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\listcontrol_item_selected_big.png is too large to be cached. Texture 1114x163 - limit 1024x1024
+[2026-12-11 08:00:21,817] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\listcontrol_item_selected_wide.png is too large to be cached. Texture 1113x54 - limit 1024x1024
+[2026-12-11 08:00:21,822] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\listcontrol_item_wide.png is too large to be cached. Texture 1085x57 - limit 1024x1024
+[2026-12-11 08:00:21,828] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\list_lines_big.png is too large to be cached. Texture 1029x333 - limit 1024x1024
+[2026-12-11 08:00:21,838] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\list_lines_wide.png is too large to be cached. Texture 1029x506 - limit 1024x1024
+[2026-12-11 08:00:21,860] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\logo manager.png is too large to be cached. Texture 2000x54 - limit 1024x1024
+[2026-12-11 08:00:21,883] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\lyrics panel.png is too large to be cached. Texture 1903x552 - limit 1024x1024
+[2026-12-11 08:00:21,897] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\menu_bg.png is too large to be cached. Texture 612x1074 - limit 1024x1024
+[2026-12-11 08:00:21,913] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\movies_details_bg.png is too large to be cached. Texture 1509x758 - limit 1024x1024
+[2026-12-11 08:00:21,923] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\movie_detail_frame.png is too large to be cached. Texture 1041x73 - limit 1024x1024
+[2026-12-11 08:00:21,934] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\movingpictures_importer_list_focus.png is too large to be cached. Texture 1658x54 - limit 1024x1024
+[2026-12-11 08:00:21,955] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\music_info_bg.png is too large to be cached. Texture 1590x811 - limit 1024x1024
+[2026-12-11 08:00:21,960] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\music_info_overlay.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:21,980] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\myfilms_detail_frame.png is too large to be cached. Texture 1041x119 - limit 1024x1024
+[2026-12-11 08:00:22,173] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\osd_bg.png is too large to be cached. Texture 1553x352 - limit 1024x1024
+[2026-12-11 08:00:22,180] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\osd_bg_online_videos.png is too large to be cached. Texture 1553x352 - limit 1024x1024
+[2026-12-11 08:00:22,201] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\osd_pause_bg.png is too large to be cached. Texture 1553x238 - limit 1024x1024
+[2026-12-11 08:00:22,260] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\osd_top_bg.png is too large to be cached. Texture 1590x764 - limit 1024x1024
+[2026-12-11 08:00:22,265] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\osd_top_bg_settings.png is too large to be cached. Texture 1590x402 - limit 1024x1024
+[2026-12-11 08:00:22,283] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_basichome.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,289] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_clickfinder programguide.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,295] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_filmstrip.png is too large to be cached. Texture 1903x552 - limit 1024x1024
+[2026-12-11 08:00:22,301] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_large.png is too large to be cached. Texture 1903x970 - limit 1024x1024
+[2026-12-11 08:00:22,309] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_list.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,314] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_list_music.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,319] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_list_noinfo.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,320] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_movies_default.png is too large to be cached. Texture 1903x777 - limit 1024x1024
+[2026-12-11 08:00:22,327] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_movingpictures_importer.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,339] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_myfilms_menu2.png is too large to be cached. Texture 1311x790 - limit 1024x1024
+[2026-12-11 08:00:22,344] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_now_playing.png is too large to be cached. Texture 1903x398 - limit 1024x1024
+[2026-12-11 08:00:22,346] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_now_playing_info.png is too large to be cached. Texture 1903x497 - limit 1024x1024
+[2026-12-11 08:00:22,346] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_now_playing_info_small.png is too large to be cached. Texture 1903x383 - limit 1024x1024
+[2026-12-11 08:00:22,352] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_score_center.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,359] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_settings.png is too large to be cached. Texture 1913x940 - limit 1024x1024
+[2026-12-11 08:00:22,371] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_settings_main.png is too large to be cached. Texture 1372x940 - limit 1024x1024
+[2026-12-11 08:00:22,376] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_thumbs.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,382] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_thumbs2.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,389] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_thumbs_noinfo.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,393] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_thumbs_xl.png is too large to be cached. Texture 1903x970 - limit 1024x1024
+[2026-12-11 08:00:22,399] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_trakt.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,404] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_trakt_profile.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,410] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tv.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,417] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tvseries_widebanner.6x2.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,422] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tvwishlistmp.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,429] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tv_guide.png is too large to be cached. Texture 1907x633 - limit 1024x1024
+[2026-12-11 08:00:22,434] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tv_guide_11rows.png is too large to be cached. Texture 1907x670 - limit 1024x1024
+[2026-12-11 08:00:22,442] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tv_guide_large.png is too large to be cached. Texture 1907x898 - limit 1024x1024
+[2026-12-11 08:00:22,449] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_tv_home.png is too large to be cached. Texture 1906x897 - limit 1024x1024
+[2026-12-11 08:00:22,456] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_video_actors.png is too large to be cached. Texture 1903x790 - limit 1024x1024
+[2026-12-11 08:00:22,462] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_weather.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,469] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\panel_weather2.png is too large to be cached. Texture 1903x897 - limit 1024x1024
+[2026-12-11 08:00:22,487] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\playlist_sub_focus.png is too large to be cached. Texture 1113x54 - limit 1024x1024
+[2026-12-11 08:00:22,488] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\playlist_sub_nofocus.png is too large to be cached. Texture 1085x57 - limit 1024x1024
+[2026-12-11 08:00:22,534] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\rss_bg.png is too large to be cached. Texture 1366x30 - limit 1024x1024
+[2026-12-11 08:00:22,560] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:22,570] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:22,572] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_border1.png is too large to be cached. Texture 1155x280 - limit 1024x1024
+[2026-12-11 08:00:22,573] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_border2.png is too large to be cached. Texture 1155x208 - limit 1024x1024
+[2026-12-11 08:00:22,602] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_focus.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,604] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_focus_toggleoff.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,609] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_focus_toggleon.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,616] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_nofocus.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,617] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_nofocus_toggleoff.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,618] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_button_large_nofocus_toggleon.png is too large to be cached. Texture 1137x58 - limit 1024x1024
+[2026-12-11 08:00:22,648] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_dark_background1.png is too large to be cached. Texture 1137x197 - limit 1024x1024
+[2026-12-11 08:00:22,676] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\settings_panel_full.png is too large to be cached. Texture 1920x940 - limit 1024x1024
+[2026-12-11 08:00:22,716] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\subcentral_list_bg.png is too large to be cached. Texture 1137x419 - limit 1024x1024
+[2026-12-11 08:00:22,722] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\subcentral_list_bg_wide.png is too large to be cached. Texture 1137x256 - limit 1024x1024
+[2026-12-11 08:00:22,753] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\topbar_bg.png is too large to be cached. Texture 1861x107 - limit 1024x1024
+[2026-12-11 08:00:22,800] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\top_overlay.png is too large to be cached. Texture 1920x193 - limit 1024x1024
+[2026-12-11 08:00:22,983] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tvguide_timeline_bg.png is too large to be cached. Texture 1865x101 - limit 1024x1024
+[2026-12-11 08:00:22,986] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tvhome_bg.png is too large to be cached. Texture 1663x545 - limit 1024x1024
+[2026-12-11 08:00:23,031] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_guide_description_bg.png is too large to be cached. Texture 1907x329 - limit 1024x1024
+[2026-12-11 08:00:23,033] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_guide_description_bg_11rows.png is too large to be cached. Texture 1907x285 - limit 1024x1024
+[2026-12-11 08:00:23,041] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_miniguide_bar.png is too large to be cached. Texture 1208x85 - limit 1024x1024
+[2026-12-11 08:00:23,044] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_miniguide_bar_nofocus.png is too large to be cached. Texture 1208x85 - limit 1024x1024
+[2026-12-11 08:00:23,050] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_miniguide_bg.png is too large to be cached. Texture 1560x536 - limit 1024x1024
+[2026-12-11 08:00:23,055] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_miniguide_bg_8rows.png is too large to be cached. Texture 1560x923 - limit 1024x1024
+[2026-12-11 08:00:23,062] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\media\tv_zaposd_bg.png is too large to be cached. Texture 1183x298 - limit 1024x1024
+[2026-12-11 08:00:23,191] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,199] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,206] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,212] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:23,222] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:23,230] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,238] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\as blue as blue can be\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,245] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,251] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,259] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,265] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:23,272] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:23,279] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,288] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\blue for boys pink for girls\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,293] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,300] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,306] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,313] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:23,321] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:23,328] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,334] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\box fire!\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,340] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,348] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,356] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,362] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:23,368] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:23,375] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,380] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\grey with holes\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,388] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\background.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,395] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\background_dimmed.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,402] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\background_skin_settings.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,410] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\filmstrip_overlay.png is too large to be cached. Texture 1920x801 - limit 1024x1024
+[2026-12-11 08:00:23,419] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\filmstrip_overlay_recordings.png is too large to be cached. Texture 1920x675 - limit 1024x1024
+[2026-12-11 08:00:23,426] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\semi_trans_back_general_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,436] [Log    ] [MPMain   ] [WARN ] - TexturePacker: Texture c:\users\49152\documents\codex\testmedien\mediaportal\runtime-test\data\skin\titanius\themes\the aliens are coming!\media\semi_trans_back_hidden_menu.png is too large to be cached. Texture 1920x1080 - limit 1024x1024
+[2026-12-11 08:00:23,580] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Found TsReader.ax from 13.10.2026 located at C:\Program Files\Team MediaPortal\MediaPortal\TsReader.ax
+[2026-12-11 08:00:24,647] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Found quartz.dll from 06.12.2026 located at C:\Windows\System32\quartz.dll
+[2026-12-11 08:00:24,649] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Version of installed quartz.dll: 10.0.26100.9949
+[2026-12-11 08:00:26,510] [Log    ] [MPMain   ] [INFO ] - Startup: Loading Fonts
+[2026-12-11 08:00:26,516] [Log    ] [MPMain   ] [INFO ] - Load fonts from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\fonts.xml
+[2026-12-11 08:00:26,640] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\debug_12.dds
+[2026-12-11 08:00:26,674] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font2_20.dds
+[2026-12-11 08:00:26,696] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font10_18.dds
+[2026-12-11 08:00:26,708] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font11_20.dds
+[2026-12-11 08:00:26,721] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font12_22.dds
+[2026-12-11 08:00:26,735] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font14_26.dds
+[2026-12-11 08:00:26,753] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\font22_40.dds
+[2026-12-11 08:00:26,789] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\fontB11_20.dds
+[2026-12-11 08:00:26,807] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\fontB12_22.dds
+[2026-12-11 08:00:26,842] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\fontB14_26.dds
+[2026-12-11 08:00:26,878] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\fontB16_29.dds
+[2026-12-11 08:00:26,898] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\fontB20_37.dds
+[2026-12-11 08:00:26,963] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight10_18.dds
+[2026-12-11 08:00:26,975] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight11_20.dds
+[2026-12-11 08:00:26,988] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight12_22.dds
+[2026-12-11 08:00:27,001] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight14_26.dds
+[2026-12-11 08:00:27,016] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight16_29.dds
+[2026-12-11 08:00:27,049] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight20_37.dds
+[2026-12-11 08:00:27,086] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight22_40.dds
+[2026-12-11 08:00:27,119] [Log    ] [MPMain   ] [WARN ] - GUIFont: InitializeDeviceObjects: Cache file not found: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\fonts\TitanLight32_59.dds
+[2026-12-11 08:00:27,203] [Log    ] [MPMain   ] [INFO ] - [MediaInfoDatabaseSqlLite][open] Opening the database...
+[2026-12-11 08:00:27,209] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Using SQLite 3.53.3
+[2026-12-11 08:00:27,229] [Log    ] [MPMain   ] [INFO ] - [MediaInfoDatabaseSqlLite][open] Database opened.
+[2026-12-11 08:00:27,231] [Log    ] [MPMain   ] [INFO ] - [NotifyMessageServiceSqLite][open] Opening the database...
+[2026-12-11 08:00:27,232] [Log    ] [MPMain   ] [INFO ] - [NotifyMessageServiceSqLite][open] Database opened.
+[2026-12-11 08:00:27,240] [Log    ] [MPMain   ] [WARN ] - GraphicContext: NO screen calibration file found for resolution 1904x1071!
+[2026-12-11 08:00:27,240] [Log    ] [MPMain   ] [INFO ] - Startup: Loading and Starting Window Plugins
+[2026-12-11 08:00:27,285] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\APODPlugin.dll' file version: 1.0.7.0
+[2026-12-11 08:00:27,363] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\BingImage.dll' file version: 1.0.0.0
+[2026-12-11 08:00:27,568] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\BouncyCastle.Crypto.dll' file version: 1.9.0+0f827cc3e7
+[2026-12-11 08:00:27,907] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Common.GUIPlugins.dll' file version: 1.39.0.0
+[2026-12-11 08:00:28,038] [Log    ] [MPMain   ] [INFO ] - Loading references from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\references.xml
+[2026-12-11 08:00:28,038] [Log    ] [MPMain   ] [INFO ] - Original skin size: 1920x1080
+[2026-12-11 08:00:28,141] [Log    ] [MPMain   ] [INFO ] - GUIControlFactory.Create: Die Länge darf nicht kleiner als 0 (null) sein.
+Parametername: length
+
+   bei System.String.Substring(Int32 startIndex, Int32 length)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateSingleString(String strCondition)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateBooleanExpression(String expression)
+   bei MediaPortal.GUI.Library.GUIControlFactory.GetConditionalVisibility(XmlNode element, GUIControl control, Int32& condition, Boolean& allowHiddenFocus)
+   bei MediaPortal.GUI.Library.GUIControlFactory.UpdateControlWithXmlData(GUIControl control, Type controlType, XmlNode pControlNode, IDictionary`2 defines, String filename)
+   bei MediaPortal.GUI.Library.GUIControlFactory.Create(Int32 dwParentId, XmlNode pControlNode, IDictionary`2 defines, String filename)
+
+
+[2026-12-11 08:00:28,141] [Log    ] [MPMain   ] [INFO ] - Parent: 2901 Id: 0
+[2026-12-11 08:00:28,167] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 08:00:28,199] [Log    ] [MPMain   ] [INFO ] - GUIControlFactory.Create: Die Länge darf nicht kleiner als 0 (null) sein.
+Parametername: length
+
+   bei System.String.Substring(Int32 startIndex, Int32 length)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateSingleString(String strCondition)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateBooleanExpression(String expression)
+   bei MediaPortal.GUI.Library.GUIControlFactory.GetConditionalVisibility(XmlNode element, GUIControl control, Int32& condition, Boolean& allowHiddenFocus)
+   bei MediaPortal.GUI.Library.GUIControlFactory.UpdateControlWithXmlData(GUIControl control, Type controlType, XmlNode pControlNode, IDictionary`2 defines, String filename)
+   bei MediaPortal.GUI.Library.GUIControlFactory.Create(Int32 dwParentId, XmlNode pControlNode, IDictionary`2 defines, String filename)
+
+
+[2026-12-11 08:00:28,199] [Log    ] [MPMain   ] [INFO ] - Parent: 2901 Id: 0
+[2026-12-11 08:00:28,201] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 08:00:28,295] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx20.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,297] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1999
+[2026-12-11 08:00:28,367] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx25.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,368] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1998
+[2026-12-11 08:00:28,446] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx21.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,448] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1997
+[2026-12-11 08:00:28,569] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx22.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,570] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1995
+[2026-12-11 08:00:28,666] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx23.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,666] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1994
+[2026-12-11 08:00:28,707] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:28,708] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:28,708] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:28,708] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:28,760] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx26.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:28,760] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1991
+[2026-12-11 08:00:28,769] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 08:00:28,770] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 1 (window property: _videoWindow)
+[2026-12-11 08:00:28,770] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 08:00:28,770] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 08:00:28,770] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 08:00:28,770] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 08:00:28,772] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 08:00:28,772] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 08:00:28,772] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 08:00:28,773] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 08:00:28,773] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 1 (window property: _videoWindow)
+[2026-12-11 08:00:28,774] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 08:00:28,774] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 08:00:28,774] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 08:00:28,775] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 08:00:28,775] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 08:00:28,775] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 08:00:28,776] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 08:00:28,787] [Log    ] [MPMain   ] [INFO ] - MusicDatabase: Opening database
+[2026-12-11 08:00:28,790] [Log    ] [MPMain   ] [INFO ] - MusicDatabase: Database opened
+[2026-12-11 08:00:28,844] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:28,880] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' control id:1 ex:Das Objekt mit dem Typ "MediaPortal.GUI.Library.GUIImage" kann nicht in den Typ "MediaPortal.GUI.Library.GUILabelControl" konvertiert werden.    bei System.RuntimeType.TryChangeType(Object value, Binder binder, CultureInfo culture, Boolean needsSpecialCast)
+   bei System.Reflection.RtFieldInfo.InternalSetValue(Object obj, Object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture, StackCrawlMark& stackMark)
+   bei System.Reflection.RtFieldInfo.SetValue(Object obj, Object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture)
+   bei MediaPortal.GUI.Library.GUIWindow.OnWindowLoaded() MediaPortal.GUI.Music.GUIMusicPlayingNow
+[2026-12-11 08:00:28,884] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 112 (window property: ImgCoverArt)
+[2026-12-11 08:00:28,885] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 999 (window property: VUMeterLeft)
+[2026-12-11 08:00:28,885] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 998 (window property: VUMeterRight)
+[2026-12-11 08:00:28,885] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 30 (window property: btnLastFMLove)
+[2026-12-11 08:00:28,886] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 31 (window property: btnLastFMBan)
+[2026-12-11 08:00:28,891] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:28,897] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' control id:1 ex:Das Objekt mit dem Typ "MediaPortal.GUI.Library.GUIImage" kann nicht in den Typ "MediaPortal.GUI.Library.GUILabelControl" konvertiert werden.    bei System.RuntimeType.TryChangeType(Object value, Binder binder, CultureInfo culture, Boolean needsSpecialCast)
+   bei System.Reflection.RtFieldInfo.InternalSetValue(Object obj, Object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture, StackCrawlMark& stackMark)
+   bei System.Reflection.RtFieldInfo.SetValue(Object obj, Object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture)
+   bei MediaPortal.GUI.Library.GUIWindow.OnWindowLoaded() MediaPortal.GUI.Music.GUIMusicPlayingNow
+[2026-12-11 08:00:28,898] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 112 (window property: ImgCoverArt)
+[2026-12-11 08:00:28,898] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 999 (window property: VUMeterLeft)
+[2026-12-11 08:00:28,898] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 998 (window property: VUMeterRight)
+[2026-12-11 08:00:28,898] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 30 (window property: btnLastFMLove)
+[2026-12-11 08:00:28,899] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 31 (window property: btnLastFMBan)
+[2026-12-11 08:00:29,165] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:29,255] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx24.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:29,256] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1983
+[2026-12-11 08:00:29,260] [Log    ] [MPMain   ] [INFO ] - GUIMusicPlaylist: Loading default playlist default.m3u
+[2026-12-11 08:00:29,318] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx27.png texture:2048x2048 miplevels:1
+[2026-12-11 08:00:29,319] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1982
+[2026-12-11 08:00:29,511] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Cornerstone.dll' file version: 1.9.0.0
+[2026-12-11 08:00:29,593] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Cornerstone.MP.dll' file version: 1.9.0.0
+[2026-12-11 08:00:29,596] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Dialogs.dll' file version: 1.39.0.0
+[2026-12-11 08:00:29,710] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\stdKeyboard.xml' is missing control id 2 (window property: _background)
+[2026-12-11 08:00:29,711] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\stdKeyboard.xml' is missing control id 2 (window property: _background)
+[2026-12-11 08:00:29,764] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIDisc.dll' file version: 1.39.0.0
+[2026-12-11 08:00:29,910] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIGlobalSearch.dll' file version: 2.1.0.12
+[2026-12-11 08:00:29,914] [Log    ] [MPMain   ] [INFO ] - [GlobalSearch] Using language en
+[2026-12-11 08:00:30,024] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIHome.dll' file version: 1.39.0.0
+[2026-12-11 08:00:30,253] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIMusic.dll' file version: 1.39.0.0
+[2026-12-11 08:00:30,316] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 08:00:30,316] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 1 (window property: _thumbImage)
+[2026-12-11 08:00:30,318] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 08:00:30,318] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 08:00:30,318] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 08:00:30,319] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 08:00:30,319] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 08:00:30,319] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 08:00:30,319] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 08:00:30,320] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 9 (window property: _videoWindow)
+[2026-12-11 08:00:30,320] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 10 (window property: _imageNormal)
+[2026-12-11 08:00:30,320] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 11 (window property: _imageGapless)
+[2026-12-11 08:00:30,320] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 12 (window property: _imageCrossfade)
+[2026-12-11 08:00:30,321] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 08:00:30,321] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 1 (window property: _thumbImage)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 08:00:30,322] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 08:00:30,323] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 08:00:30,323] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 9 (window property: _videoWindow)
+[2026-12-11 08:00:30,323] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 10 (window property: _imageNormal)
+[2026-12-11 08:00:30,324] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 11 (window property: _imageGapless)
+[2026-12-11 08:00:30,324] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 12 (window property: _imageCrossfade)
+[2026-12-11 08:00:30,364] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUINotifier.dll' file version: 1.39.0.0
+[2026-12-11 08:00:30,602] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIPictures.dll' file version: 1.39.0.0
+[2026-12-11 08:00:30,882] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUISettings.dll' file version: 1.39.0.0
+[2026-12-11 08:00:31,355] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUISudoku.dll' file version: 1.39.0.0
+[2026-12-11 08:00:31,418] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUITetris.dll' file version: 1.39.0.0
+[2026-12-11 08:00:31,452] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUITopbar.dll' file version: 1.39.0.0
+[2026-12-11 08:00:31,788] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIVideos.dll' file version: 1.39.0.0
+[2026-12-11 08:00:31,793] [Log    ] [MPMain   ] [INFO ] - opening video database
+[2026-12-11 08:00:31,817] [Log    ] [MPMain   ] [INFO ] - video database opened
+[2026-12-11 08:00:32,010] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIWikipedia.dll' file version: 1.39.0.0
+[2026-12-11 08:00:32,231] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\HTPCInfo.dll' file version: 2.0.0.0
+[2026-12-11 08:00:32,428] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\IMDb+.dll' file version: 2.1.0.581
+[2026-12-11 08:00:33,353] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\InfoService.dll' file version: 1.9.0.81-4d5ccf8
+[2026-12-11 08:00:33,366] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 08:00:33,824] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\LogoManager.dll' file version: 1.0.5.63
+[2026-12-11 08:00:34,400] [Log    ] [MPMain   ] [INFO ] - LogoManager: Found and initialized supported TV service provider: "MediaPortal TVE3 engine". 
+[2026-12-11 08:00:34,779] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MailKit.dll' file version: 3.6.0.0
+[2026-12-11 08:00:34,987] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MailTip.dll' file version: 2.0.0.0
+[2026-12-11 08:00:35,096] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MediaTip.dll' file version: 2.0.0.0
+[2026-12-11 08:00:35,098] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MimeKit.dll' file version: 3.6.0.0
+[2026-12-11 08:00:35,297] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MovingPictures.dll' file version: 1.9.7.249
+[2026-12-11 08:00:35,345] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MPEIPlugin.dll' file version: 1.5.0.43
+[2026-12-11 08:00:35,357] [Log    ] [MPMain   ] [INFO ] - [MPEI] Loading settings
+[2026-12-11 08:00:35,444] [Log    ] [MPMain   ] [INFO ] - [MPEI] Using language en
+[2026-12-11 08:00:35,779] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MP-TVSeries.dll' file version: 4.5.1.764
+[2026-12-11 08:00:36,508] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\mvCentral.dll' file version: 1.0.8.453
+[2026-12-11 08:00:37,076] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MyLyrics.dll' file version: 2.2.1.288
+[2026-12-11 08:00:37,406] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\NLog.dll' file version: 1.0.0.505
+[2026-12-11 08:00:37,538] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\OnlineVideos.MediaPortal1.dll' file version: 2.9.2.0 (git master b3f2fcfb8b3f67cd521ee18c33697cff8b6cf489)
+[2026-12-11 08:00:37,573] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myonlinevideosOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 08:00:37,574] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,574] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,579] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myonlinevideosOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 08:00:37,580] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,580] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,584] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:37,585] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:37,586] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:37,586] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name '-' does not exist
+[2026-12-11 08:00:37,587] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,588] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'font13' does not exist
+[2026-12-11 08:00:37,619] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\PowerControl.dll' file version: 1.0.0.0
+[2026-12-11 08:00:37,802] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\ShowTimes.dll' file version: 1.5.3.0
+[2026-12-11 08:00:37,841] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\SleepControl.dll' file version: 1.0.0.0
+[2026-12-11 08:00:38,034] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\SubCentral.dll' file version: 1.2.7
+[2026-12-11 08:00:38,326] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Buffers.dll' file version: 4.6.28619.01 @BuiltBy: dlab14-DDVSOWINAGE069 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/7601f4f6225089ffb291dc7d58293c7bbf5c5d4f
+[2026-12-11 08:00:38,357] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Memory.dll' file version: 4.6.31308.01 @BuiltBy: cloudtest-841353dfc000000 @Branch: release/2.1-MSRC @SrcCode: https://github.com/dotnet/corefx/tree/32b491939fbd125f304031c35038b1e14b4e3958
+[2026-12-11 08:00:38,381] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Numerics.Vectors.dll' file version: 4.6.26515.06 @BuiltBy: dlab-DDVSOWINAGE059 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/30ab651fcb4354552bd4891619a0bdd81e0ebdbf
+[2026-12-11 08:00:38,402] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Runtime.CompilerServices.Unsafe.dll' file version: 6.0.0+4822e3c3aa77eb82b2fb33c9321f923cf11ddde6
+[2026-12-11 08:00:38,406] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Threading.Tasks.Extensions.dll' file version: 4.6.28619.01 @BuiltBy: dlab14-DDVSOWINAGE069 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/7601f4f6225089ffb291dc7d58293c7bbf5c5d4f
+[2026-12-11 08:00:38,578] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Trailers.dll' file version: 1.3.5.126
+[2026-12-11 08:00:38,937] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\TraktPlugin.dll' file version: 6.0.7.474
+[2026-12-11 08:00:39,335] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\VoiceMemo.dll' file version: 1.0.0.0
+[2026-12-11 08:00:39,360] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\VolumeControl.dll' file version: 1.0.0.0
+[2026-12-11 08:00:39,497] [Log    ] [35       ] [INFO ] - [MPEI] _timer_Elapsed()
+[2026-12-11 08:00:39,499] [Log    ] [35       ] [INFO ] - [MPEI] DownloadUpdateXmlInfo() Next download of updates scheduled for 11.12.2026 09:36:31
+[2026-12-11 08:00:39,514] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldClock.dll' file version: 2.0.0.0
+[2026-12-11 08:00:39,624] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldNews.dll' file version: 2.0.2.0
+[2026-12-11 08:00:39,714] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldPlaces.dll' file version: 2.1.1.0
+[2026-12-11 08:00:40,029] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldWeatherLite.dll' file version: 1.3.4.0
+[2026-12-11 08:00:40,340] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 08:00:40,353] [Log    ] [MPMain   ] [INFO ] - Loading localized Strings - Path: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language Culture: en  Language: English Prefix: False
+[2026-12-11 08:00:40,353] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 08:00:40,705] [Log    ] [MPMain   ] [INFO ] - Checking external players plugins compatibility
+[2026-12-11 08:00:40,783] [Log    ] [MPMain   ] [INFO ] - Startup: Initialize Window Manager...
+[2026-12-11 08:00:40,784] [Log    ] [MPMain   ] [INFO ] - Startup: Starting Window Manager
+[2026-12-11 08:00:40,787] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'waitcursor' does not exist
+[2026-12-11 08:00:40,788] [Log    ] [MPMain   ] [INFO ] - Startup: Activating Window Manager
+[2026-12-11 08:00:40,916] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\BasicHome.xml image id:78 width:0 height:220 gfx:#Play.Current.Thumb
+[2026-12-11 08:00:40,917] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\BasicHome.xml image id:84 width:0 height:220 gfx:#TVSeries.SeasonPoster
+[2026-12-11 08:00:40,973] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\BasicHome.xml image id:78 width:0 height:220 gfx:#Play.Current.Thumb
+[2026-12-11 08:00:40,973] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\BasicHome.xml image id:84 width:0 height:220 gfx:#TVSeries.SeasonPoster
+[2026-12-11 08:00:41,929] [Log    ] [MPMain   ] [INFO ] - Main: Video memory left: 4095 MB
+[2026-12-11 08:00:41,975] [Log    ] [MPMain   ] [INFO ] - Main: Running
+[2026-12-11 08:00:41,984] [Log    ] [MPMain   ] [INFO ] - Main: Starting up
+[2026-12-11 08:00:41,991] [Log    ] [MPMain   ] [INFO ] - Main: Initializing Input Devices
+[2026-12-11 08:00:42,087] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\ApolloPlugin.dll' / Version: 1.1.0.2
+[2026-12-11 08:00:42,919] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\BackdropMenuEditor.dll' / Version: 1.39.0.37
+[2026-12-11 08:00:42,998] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\DayNight.Backgrounds.dll' / Version: 0.2.0.0
+[2026-12-11 08:00:43,542] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\FanartHandler.dll' / Version: 4.0.5.442
+[2026-12-11 08:00:43,721] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\LatestMediaHandler.dll' / Version: 2.5.0.100
+[2026-12-11 08:00:43,948] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\MP1SkinStudio.LiveBridge.dll' / Version: 1.3.0.0
+[2026-12-11 08:00:44,238] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\ProcessPlugins.dll' / Version: 1.39.0.0
+[2026-12-11 08:00:44,279] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\SkinTranslations.dll' / Version: 0.7.0.0
+[2026-12-11 08:00:44,300] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\TestWindowLauncher.dll' / Version: 0.0.0.0
+[2026-12-11 08:00:47,437] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbSeries.  Using hard-coded English default.
+[2026-12-11 08:00:47,439] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbSeasons.  Using hard-coded English default.
+[2026-12-11 08:00:47,439] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbEpisodes.  Using hard-coded English default.
+[2026-12-11 08:00:47,439] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbArtist.  Using hard-coded English default.
+[2026-12-11 08:00:47,440] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbAlbum.  Using hard-coded English default.
+[2026-12-11 08:00:47,440] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbTrack.  Using hard-coded English default.
+[2026-12-11 08:00:47,441] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: Show.  Using hard-coded English default.
+[2026-12-11 08:00:47,441] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: LabelHighestRated.  Using hard-coded English default.
+[2026-12-11 08:00:47,442] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: LabelLatestWatched.  Using hard-coded English default.
+[2026-12-11 08:00:47,994] [Log    ] [MPMain   ] [INFO ] - MP1 Skin Studio Live: bridge ready, PID 46208; no skin files are modified.
+[2026-12-11 08:00:48,015] [Log    ] [RefreshWorker.LatestMediaHandler.LatestPictureHandler] [INFO ] - Picture database opened...
+[2026-12-11 08:00:48,049] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Starting plugin
+[2026-12-11 08:00:48,054] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Using language: en-US
+[2026-12-11 08:00:48,057] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Using language: en
+[2026-12-11 08:00:48,067] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Translating skin...
+[2026-12-11 08:00:48,091] [Log    ] [MPMain   ] [INFO ] - Main: Initializing volume handler
+[2026-12-11 08:00:48,123] [Log    ] [MPMain   ] [INFO ] - Mixer: default audio device: FxSound Speakers (FxSound Audio Enhancer)
+[2026-12-11 08:00:48,189] [Log    ] [BassAudio] [INFO ] - BASS: Initialize BASS environment ...
+[2026-12-11 08:00:48,317] [Log    ] [BassAudio] [INFO ] - BASS: Loading Settings
+[2026-12-11 08:00:48,321] [Log    ] [BassAudio] [INFO ] - BASS: Loading audio decoder add-ins...
+[2026-12-11 08:00:48,415] [Log    ] [MPMain   ] [INFO ] - Main: Overriding size from 1952x1198 to 1952x1148 (Skin resized to 1936x1089)
+[2026-12-11 08:00:48,463] [Log    ] [MPMain   ] [INFO ] - Main: Activation request received
+[2026-12-11 08:00:48,469] [Log    ] [MPMain   ] [INFO ] - Main: WM_POWERBROADCAST (PBT_POWERSETTINGCHANGE)
+[2026-12-11 08:00:48,469] [Log    ] [MPMain   ] [INFO ] - Main: The display is on
+[2026-12-11 08:00:48,471] [Log    ] [MPMain   ] [INFO ] - Main: WM_POWERBROADCAST (PBT_POWERSETTINGCHANGE)
+[2026-12-11 08:00:48,471] [Log    ] [MPMain   ] [INFO ] - Main: User is providing input to the session
+[2026-12-11 08:00:48,495] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+[2026-12-11 08:00:48,498] [Log    ] [MPMain   ] [INFO ] - DayNight: TITANIUS:False:automatic:night
+[2026-12-11 08:00:48,501] [Log    ] [MPMain   ] [INFO ] - GUIMusicPlaylist: Loading of default playlist cancelled - user changed playlist during loading
+[2026-12-11 08:00:48,502] [Log    ] [MPMain   ] [INFO ] - D3D: Stopping splash screen thread
+[2026-12-11 08:00:48,746] [Log    ] [BassAudio] [INFO ] - BASS: Loaded 16 Audio Decoders.
+[2026-12-11 08:00:48,775] [Log    ] [BassAudio] [INFO ] - BASS: Initializing BASS environment done.
+[2026-12-11 08:00:56,169] [Log    ] [MPMain   ] [INFO ] - Main: Deactivation request received
+[2026-12-11 08:01:00,007] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+[2026-12-11 08:01:03,085] [Log    ] [44       ] [INFO ] - TestWindowLauncher: no window id configured
+[2026-12-11 08:01:11,099] [Log    ] [38       ] [INFO ] - TestWindowLauncher: no window id configured
+[2026-12-11 08:01:19,114] [Log    ] [55       ] [INFO ] - TestWindowLauncher: no window id configured
+[2026-12-11 08:01:27,117] [Log    ] [63       ] [INFO ] - TestWindowLauncher: no window id configured
+[2026-12-11 08:01:29,031] [Log    ] [MPMain   ] [INFO ] - Main: Exiting
+[2026-12-11 08:01:29,057] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Closing database: FanartHandler.db3
+[2026-12-11 08:01:29,069] [Log    ] [MPMain   ] [WARN ] - MP1 Skin Studio Live: shutdown restore: MediaPortal GUI is not ready.
+[2026-12-11 08:01:29,087] [Log    ] [MPMain   ] [INFO ] - Playlist: Saving default playlist default.m3u
+[2026-12-11 08:01:29,354] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Closing database: movingpictures.db3
+[2026-12-11 08:01:29,357] [Log    ] [MPMain   ] [INFO ] - [MPEI] Saving settings
+[2026-12-11 08:01:29,571] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Closing database: mvCentral.db3
+[2026-12-11 08:01:29,681] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Closing database: WorldWeatherLite.db3
+[2026-12-11 08:01:29,685] [Log    ] [MPMain   ] [INFO ] - TexturePacker:Dispose()
+[2026-12-11 08:01:29,685] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1999
+[2026-12-11 08:01:29,686] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1997
+[2026-12-11 08:01:29,686] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1995
+[2026-12-11 08:01:29,687] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1994
+[2026-12-11 08:01:29,687] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1983
+[2026-12-11 08:01:29,687] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1998
+[2026-12-11 08:01:29,687] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1991
+[2026-12-11 08:01:29,687] [Log    ] [MPMain   ] [INFO ] - TexturePacker: remove texture:1982

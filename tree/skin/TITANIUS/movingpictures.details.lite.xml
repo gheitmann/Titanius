@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>Info Bar</description>
+<type>image</type>
+<id>0</id>
+<width>1820</width>
+<height>84</height>
+<posX>52</posX>
+<posY>958</posY>
+<texture>info_bar.png</texture>
+<shouldCache>true</shouldCache>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!--            :: MAIN DETAILS ::            -->
+<control>
+<description>Vignette background</description>
+<type>image</type>
+<id>9</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_list.png</texture>
+<shouldCache>true</shouldCache>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Vignette background</description>
+<type>image</type>
+<id>10</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_thumbs_noinfo.png</texture>
+<shouldCache>true</shouldCache>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- CDArt -->
+<control>
+<description>Disc Image</description>
+<type>image</type>
+<id>69674</id>
+<posX>200</posX>
+<posY>454</posY>
+<width>379</width>
+<height>379</height>
+<texture>..\..\..\Thumbs\CDArt\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<keepaspectratio>no</keepaspectratio>
+<visible allowhiddenfocus="true">string.equals(#skin.enable.CD Art,True) + Control.HasFocus(10002)</visible>
+<animation effect="slide" start="-80,0" end="0,0" time="400" reversible="true" condition="!player.paused">VisibleChange</animation>
+<animation effect="slide" start="0,0" end="-80,0" time="400" reversible="true" condition="player.paused">VisibleChange</animation>
+<animation effect="rotate" delay="0" end="-360" centre="475,258" time="38000" loop="true" condition="true">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!-- ClearArt -->
+<control>
+<description>ClearArt</description>
+<type>image</type>
+<id>159357</id>
+<posX>1550</posX>
+<posY>154</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearArt\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<visible>string.equals(#skin.enable.ClearArt,True) + [Control.IsVisible(9) | Control.IsVisible(10)] + !Control.IsVisible(50) + !Control.IsVisible(51)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- DUMMY BUTTONS -->
+<control>
+<description>Technical Infos</description>
+<type>button</type>
+<id>10002</id>
+<posX>-2000</posX>
+<posY>294</posY>
+<width>10</width>
+<height>10</height>
+<onup>10002</onup>
+<ondown>10002</ondown>
+<onleft>900</onleft>
+<onright>10002</onright>
+<label>-</label>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<visible allowhiddenfocus="true">!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- Tabs -->
+<control>
+<description>arrow left</description>
+<type>image</type>
+<id>0</id>
+<posX>88</posX>
+<posY>1000</posY>
+<width>18</width>
+<height>28</height>
+<texture>details_arrow_left.png</texture>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>arrow right</description>
+<type>image</type>
+<id>0</id>
+<posX>1816</posX>
+<posY>1000</posY>
+<width>18</width>
+<height>28</height>
+<texture>details_arrow_right.png</texture>
+<visible>![Control.HasFocus(10002)|Control.isvisible(50)|Control.isvisible(51)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Summary label left</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight12</font>
+<align>left</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.summary.Label</label>
+<visible>Control.HasFocus(10002) + !Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Summary label right</description>
+<type>label</type>
+<id>0</id>
+<posX>1786</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight12</font>
+<align>right</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.summary.Label</label>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Technical label right</description>
+<type>label</type>
+<id>0</id>
+<posX>1786</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight12</font>
+<align>right</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.technical.details.Label</label>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) +!Control.HasFocus(10002) +!Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Fanart label left</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight12</font>
+<align>left</align>
+<textcolor>ff000000</textcolor>
+<label>Fanart</label>
+<visible>[Control.HasFocus(6) | Control.HasFocus(900)  | Control.HasFocus(11899)] + ![Control.IsVisible(50) + Control.IsVisible(51)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Cover Art</description>
+<type>image</type>
+<id>60</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>379</width>
+<height>563</height>
+<texture>#MovingPictures.Coverart</texture>
+<visible>string.equals(#skin.enable.rounded.edges,False) + !Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Cover Art</description>
+<type>image</type>
+<id>60</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>379</width>
+<height>563</height>
+<texture mask="listview_thumb_mask.png">#MovingPictures.Coverart</texture>
+<visible>string.equals(#skin.enable.rounded.edges,True) + !Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- Buttons -->
+<control>
+<description>PLAY Button</description>
+<type>button</type>
+<posX>800</posX>
+<posY>780</posY>
+<id>6</id>
+<label>-</label>
+<onup>6</onup>
+<ondown>6</ondown>
+<onleft>11899</onleft>
+<onright>900</onright>
+<width>58</width>
+<height>59</height>
+<textureFocus>movie_details_play_focus.png</textureFocus>
+<textureNoFocus>movie_details_play_nofocus.png</textureNoFocus>
+<visible allowhiddenfocus="true">!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Subtitle Button</description>
+<type>button</type>
+<posX>900</posX>
+<posY>780</posY>
+<id>900</id>
+<label>-</label>
+<onup>900</onup>
+<ondown>900</ondown>
+<onleft>6</onleft>
+<onright>10002</onright>
+<width>58</width>
+<height>59</height>
+<hyperlink>84623</hyperlink>
+<textureFocus>movie_details_sub_focus.png</textureFocus>
+<textureNoFocus>movie_details_sub_nofocus.png</textureNoFocus>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51)  + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Trailer Button</description>
+<type>button</type>
+<posX>700</posX>
+<posY>780</posY>
+<id>11899</id>
+<label>-</label>
+<onup>11899</onup>
+<ondown>11899</ondown>
+<onleft>10003</onleft>
+<onright>6</onright>
+<width>58</width>
+<height>59</height>
+<textureFocus>movie_details_trailer_focus.png</textureFocus>
+<textureNoFocus>movie_details_trailer_nofocus.png</textureNoFocus>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Unwatched Icon</description>
+<type>image</type>
+<id>0</id>
+<posX>68</posX>
+<posY>306</posY>
+<width>114</width>
+<height>114</height>
+<texture>unwatched_flag_big.png</texture>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003) + !Control.IsVisible(9) + Control.HasThumb(60)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Release Date Label</description>
+<type>label</type>
+<label>#(string.rtrim(L(172),' :'))</label>
+<id>0</id>
+<posX>565</posX>
+<posY>387</posY>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Year</description>
+<type>label</type>
+<label>#MovingPictures.SelectedMovie.year</label>
+<id>0</id>
+<posX>798</posX>
+<posY>387</posY>
+<width>350</width>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>label</type>
+<label>#(string.rtrim(L(299),' :'))</label>
+<id>0</id>
+<posX>565</posX>
+<posY>419</posY>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Runtime</description>
+<type>label</type>
+<label>#MovingPictures.SelectedMovie.runtime.totalminutes min</label>
+<id>0</id>
+<posX>798</posX>
+<posY>419</posY>
+<width>350</width>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Genre Label</description>
+<type>label</type>
+<label>#MovingPictures.Translation.Genre.Label</label>
+<id>0</id>
+<posX>565</posX>
+<posY>451</posY>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Genre</description>
+<type>fadelabel</type>
+<label>#MovingPictures.SelectedMovie.genres</label>
+<id>0</id>
+<posX>798</posX>
+<posY>451</posY>
+<width>350</width>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Director Label</description>
+<type>label</type>
+<label>#MovingPictures.Translation.Director.Label</label>
+<id>0</id>
+<posX>565</posX>
+<posY>483</posY>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Director</description>
+<type>fadelabel</type>
+<label>#MovingPictures.SelectedMovie.directors</label>
+<id>0</id>
+<posX>798</posX>
+<posY>483</posY>
+<width>350</width>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Actors Label</description>
+<type>label</type>
+<label>#MovingPictures.Translation.Actors.Label</label>
+<id>0</id>
+<posX>565</posX>
+<posY>515</posY>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Actors</description>
+<type>fadelabel</type>
+<label>#MovingPictures.SelectedMovie.actors</label>
+<id>0</id>
+<posX>798</posX>
+<posY>515</posY>
+<width>350</width>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="textBoxDetails">
+<type>textboxscrollup</type>
+<description>Summary (list)</description>
+<id>1025</id>
+<posX>1200</posX>
+<posY>355</posY>
+<height>490</height>
+<width>640</width>
+<label>#MovingPictures.SelectedMovie.summary</label>
+<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+<lineSpacing>0.92</lineSpacing>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001) + !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Logo frame</description>
+<type>image</type>
+<id>0</id>
+<posX>569</posX>
+<posY>882</posY>
+<width>550</width>
+<height>73</height>
+<texture>logoframe.png</texture>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Logo frame</description>
+<type>image</type>
+<id>0</id>
+<posX>1245</posX>
+<posY>882</posY>
+<width>550</width>
+<height>73</height>
+<texture>logoframe right.png</texture>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>certification logo</description>
+<type>image</type>
+<id>101</id>
+<posX>588</posX>
+<posY>888</posY>
+<width>60</width>
+<height>60</height>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<texture>certification\#MovingPictures.SelectedMovie.certification.png</texture>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>imagelist</type>
+<id>0</id>
+<posX>1315</posX>
+<posY>903</posY>
+<width>315</width>
+<height>29</height>
+<textureWidth>32</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblack.png</subitem>
+<subitem>starblue.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>10</imagesToDraw>
+<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabel">
+<description>Score</description>
+<type>label</type>
+<label>#MovingPictures.SelectedMovie.score.localized</label>
+<id>0</id>
+<posX>1780</posX>
+<posY>894</posY>
+<width>185</width>
+<align>right</align>
+<font>fontB16</font>
+<visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- Fanart -->
+<control>
+<type>imagelist</type>
+<id>1</id>
+<posX>87</posX>
+<posY>1000</posY>
+<width>315</width>
+<height>29</height>
+<textureWidth>32</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblue2.png</subitem>
+<subitem>starblack2.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>10</imagesToDraw>
+<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Rating Value</description>
+<type>label</type>
+<id>0</id>
+<posX>419</posX>
+<posY>999</posY>
+<label>#MovingPictures.SelectedMovie.score.localized</label>
+<font>fontB12</font>
+<textcolor>000000</textcolor>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- ClearArt -->
+<control>
+<description>ClearArt</description>
+<type>image</type>
+<id>159357</id>
+<posX>1550</posX>
+<posY>154</posY>
+<width>250</width>
+<height>140</height>
+<texture>..\..\..\Thumbs\ClearArt\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<visible>string.equals(#skin.enable.ClearArt,True) + !Control.IsVisible(50)+!Control.IsVisible(51)+ !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- ClearLogo -->
+<control>
+<description>Logo Image</description>
+<type>image</type>
+<id>0</id>
+<posX>630</posX>
+<posY>585</posY>
+<width>400</width>
+<height>155</height>
+<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>string.equals(#skin.enable.ClearLogo,True) + !Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10003) +  !Control.HasFocus(10005) + !Control.HasFocus(20002) + !Control.HasFocus(10005)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

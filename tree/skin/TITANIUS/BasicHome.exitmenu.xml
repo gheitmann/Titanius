@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>DEFAULT BACKGROUND DIMMED</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>background_dimmed.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>[control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14) |control.hasfocus(15) |control.hasfocus(16)]</visible>
+</control>
+<control>
+<type>group</type>
+<description>exit menu</description>
+<dimColor>0xffffffff</dimColor>
+<visible>[control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14) |control.hasfocus(15) |control.hasfocus(16)]</visible>
+<animation effect="slide" start="0,200" end="0,0" tween="quadratic" easing="in" time="250">Visible</animation>
+<animation effect="fade" time="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>613</posY>
+<width>1920</width>
+<height>233</height>
+<texture>basichome_exit_menu_bg.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>Plugins button</description>
+<type>button</type>
+<id>16</id>
+<posX>638</posX>
+<posY>705</posY>
+<onleft>3</onleft>
+<width>52</width>
+<height>51</height>
+<textureNoFocus>icon_plugin_unfocus.png</textureNoFocus>
+<textureFocus>icon_plugin.png</textureFocus>
+<hyperlink>34</hyperlink>
+<onright>14</onright>
+<onleft>15</onleft>
+<onup>3</onup>
+<ondown>3</ondown>
+<animation condition="control.hasfocus(16)" time="625" end="120,120" start="100,100" effect="zoom" pulse="true">conditional</animation>
+</control>
+<control>
+<description>Restart Button</description>
+<type>button</type>
+<id>14</id>
+<posX>790</posX>
+<posY>704</posY>
+<width>46</width>
+<height>50</height>
+<textureNoFocus>restart_button_nofocus.png</textureNoFocus>
+<textureFocus>restart_button_focus.png</textureFocus>
+<action>98</action>
+<onright>13</onright>
+<onleft>16</onleft>
+<onup>3</onup>
+<ondown>3</ondown>
+<animation condition="control.hasfocus(14)" time="625" end="120,120" start="100,100" effect="zoom" pulse="true">conditional</animation>
+</control>
+<control>
+<description>Shutdown Button</description>
+<type>button</type>
+<id>13</id>
+<posX>937</posX>
+<posY>704</posY>
+<width>46</width>
+<height>50</height>
+<textureNoFocus>shutdown_button_nofocus.png</textureNoFocus>
+<textureFocus>shutdown_button_focus.png</textureFocus>
+<action>99</action>
+<onright>12</onright>
+<onleft>14</onleft>
+<onup>5</onup>
+<ondown>5</ondown>
+<animation condition="control.hasfocus(13)" time="625" end="120,120" start="100,100" effect="zoom" pulse="true">conditional</animation>
+</control>
+<control>
+<description>Exit Button</description>
+<type>button</type>
+<id>12</id>
+<posX>1085</posX>
+<posY>705</posY>
+<onleft>3</onleft>
+<width>46</width>
+<height>50</height>
+<textureNoFocus>exit_button_nofocus.png</textureNoFocus>
+<textureFocus>exit_button_focus.png</textureFocus>
+<action>97</action>
+<onright>15</onright>
+<onleft>13</onleft>
+<onup>7</onup>
+<ondown>7</ondown>
+<animation condition="control.hasfocus(12)" time="625" end="120,120" start="100,100" effect="zoom" pulse="true">conditional</animation>
+</control>
+<control>
+<description>Settings button</description>
+<type>button</type>
+<id>15</id>
+<posX>1238</posX>
+<posY>705</posY>
+<onleft>3</onleft>
+<width>46</width>
+<height>50</height>
+<textureNoFocus>icon_settings_unfocus.png</textureNoFocus>
+<textureFocus>icon_settings.png</textureFocus>
+<hyperlink>4</hyperlink>
+<onright>16</onright>
+<onleft>12</onleft>
+<onup>7</onup>
+<ondown>7</ondown>
+<animation condition="control.hasfocus(15)" time="625" end="120,120" start="100,100" effect="zoom" pulse="true">conditional</animation>
+</control>
+</control>
+<control>
+<description>Plugins label</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>702</posY>
+<width>620</width>
+<font>TitanLight20</font>
+<label>913</label>
+<visible>Control.HasFocus(16) + Control.IsVisible(16)</visible>
+<animation effect="fade" time="250" delay="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Shutdown label</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>702</posY>
+<width>620</width>
+<font>TitanLight20</font>
+<label>1030</label>
+<visible>Control.HasFocus(13) + Control.IsVisible(13)</visible>
+<animation effect="fade" time="250" delay="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Restart label</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>702</posY>
+<width>620</width>
+<font>TitanLight20</font>
+<label>1031</label>
+<visible>Control.HasFocus(14) + Control.IsVisible(14)</visible>
+<animation effect="fade" time="250" delay="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Exit label</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>702</posY>
+<width>620</width>
+<font>TitanLight20</font>
+<label>4517</label>
+<visible>Control.HasFocus(12) + Control.IsVisible(12)</visible>
+<animation effect="fade" time="250" delay="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Settings label</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>702</posY>
+<width>620</width>
+<font>TitanLight20</font>
+<label>897</label>
+<visible>Control.HasFocus(15) + Control.IsVisible(15)</visible>
+<animation effect="fade" time="250" delay="250">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

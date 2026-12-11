@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- Dutch (NL) -->
+<!-- Last Updated: 4th Februari 2014 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- #SkinTranslation.Translations.FIELD.Label -->
+<strings>
+<!-- # -->
+<!-- A -->
+<string Field="all.movies">Alle Films</string>
+<string Field="all.series">Alle Series</string>
+<string Field="album.info">Albuminformatie</string>
+<string Field="artist.info">Artiestinformatie</string>
+<string Field="audio.bitrate">Audio Bitrate:</string>
+<!-- B -->
+<string Field="background.overlay">Achtergrond dimmen</string>
+<string Field="browsetheweb.submenu">Internet</string>
+<string Field="background.panel">Achtergrond paneel</string>
+<string Field="background">Achtergond:</string>
+<!-- C -->
+<string Field="choose.background">Kies achtergrond</string>
+<string Field="choose.banner.layout">Kies banner weergave:</string>
+<string Field="choose.details.layout">Kies details weergave:</string>
+<string Field="choose.thumbs.layout">Kies pictogram weergave:</string>
+<string Field="clearart">Clear Art</string>
+<string Field="cd.art">Draaiende Schijf</string>
+<string Field="clear.logo">Clear Logo</string>
+<string Field="music.banner">Muziek Banners</string>
+<!-- D -->
+<string Field="date.added">Datum toegevoegd:</string>
+<!-- E -->
+<string Field="enable.slide.animation">Slide animatie inschakelen wanneer er video wordt afgespeeld. (Het effect kan gaan stotteren wanneer de 'refresh rate' van de video lager ligt dan die van de TV)</string>
+<!-- F -->
+<string Field="fanart.scraping">FanArt Downloaden:</string>
+<string Field="file.location">Bestandslocatie:</string>
+<!-- G -->
+<string Field="games">Spellen</string>
+<string Field="global.search.Searchphrase">Zoekwoorden:</string>
+<!-- H -->
+<string Field="homepage.indicator">Pagina indicator</string>
+<!-- I -->
+<!-- L -->
+<string Field="lyrics">Songteksten</string>
+<!-- M -->
+<string Field="mail">Email</string>
+<string Field="media.movies">Films</string>
+<string Field="more.settings">Meer skin instellingen</string>
+<string Field="movie.detail.layout">Film details weergave: </string>
+<string Field="movie.plugin">Films plugin:</string>
+<string Field="moving.background">Beweeg achtergrond</string>
+<string Field="moving.buttons">Bewegende knoppen</string>
+<string Field="moving.pictures.category">Categorie afbeeldingen weergeven</string>
+<string Field="music.settings">Muziek Instellingen</string>
+<string Field="music.submenu">Muziek submenu</string>
+<string Field="my.scorecenter">Sport Uitslagen</string>
+<!-- N -->
+<string Field="nowplaying.alternative">Nu speelt (groot)</string>
+<!-- O -->
+<string Field="onlinevideos">Online Video's</string>
+<string Field="onlinevideos.submenu">Online Video's submenu</string>
+<string Field="summary">Overzicht</string>
+<!-- P -->
+<string Field="plugin.options">Plugin Opties</string>
+<!-- R -->
+<string Field="recently.added">Recent Toegevoegd</string>
+<string Field="recently.music">Recente muziek</string>
+<string Field="recently.series">Recente series</string>
+<string Field="recently.movies">Recente films</string>
+<string Field="recently.pictures">Recente afbeeldingen</string>
+<string Field="recommendations">Aanbevelingen</string>
+<string Field="release.date">Uitgifte datum:</string>
+<string Field="rounded.edges">Ronde Covers</string>
+<!-- S -->
+<string Field="show.episode.thumbs">Toon afbeelding van aflevering</string>
+<string Field="show.hovers">Toon achtergronden</string>
+<string Field="show.play.icon">'Play' symbool weergeven</string>
+<string Field="similar.tracks">Gelijksoortige nummers</string>
+<string Field="submenus">Submenu's</string>
+<!-- T -->
+<string Field="technical.details">Technische details</string>
+<string Field="thumbview.layout">Pictogram weergave: </string>
+<string Field="trending">Trending</string>
+<string Field="tv">Televisie</string>
+<string Field="tv.recording.thumb">TV opname FanArt als achtergrond gebruiken</string>
+<string Field="tv.submenu">Televisie submenu</string>
+<!-- U -->
+<!-- V -->
+<string Field="video.bitrate">Video Bitrate:</string>
+<!-- W -->
+<string Field="4.day.weather.forcast">4 Daagse weersvoorspelling</string>
+<string Field="widebanner.layout">Brede banner weergave: </string>
+<!-- Y -->
+</strings>
+<!--Checksum:82e6134ba72bc6bacc2001f91940bcce-->

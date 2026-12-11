@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<!-- 		::TV-Series::              -->
+<control>
+<description>Background</description>
+<id>0</id>
+<type>image</type>
+<posX>1268</posX>
+<posY>736</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible>control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>1305</posX>
+<posY>764</posY>
+<control>
+<description>TV-Series</description>
+<type>button</type>
+<id>1400</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>9811</hyperlink>
+<hyperlinkParameter>All</hyperlinkParameter>
+<textalign>center</textalign>
+<label>#SkinTranslation.Translations.all.series.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>5</onleft>
+<ondown>1401</ondown>
+<onup>1403</onup>
+<visible allowhiddenfocus="true">control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404)</visible>
+</control>
+<control>
+<description>Genres</description>
+<type>button</type>
+<id>1401</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>9811</hyperlink>
+<hyperlinkParameter>Genres</hyperlinkParameter>
+<textalign>center</textalign>
+<label>135</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>5</onleft>
+<ondown>1402</ondown>
+<onup>1400</onup>
+<visible allowhiddenfocus="true">control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404)</visible>
+</control>
+<control>
+<description>Unwatched</description>
+<type>button</type>
+<id>1402</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>9811</hyperlink>
+<hyperlinkParameter>Unwatched</hyperlinkParameter>
+<textalign>center</textalign>
+<label>1267</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>5</onleft>
+<onup>1401</onup>
+<ondown>1403</ondown>
+<visible allowhiddenfocus="true">control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404)</visible>
+</control>
+<control>
+<description>Recently Added</description>
+<type>button</type>
+<id>1403</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>9811</hyperlink>
+<hyperlinkParameter>RecentlyAdded</hyperlinkParameter>
+<textalign>center</textalign>
+<label>4558</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>5</onleft>
+<onup>1402</onup>
+<ondown>1400</ondown>
+<visible allowhiddenfocus="true">control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404)</visible>
+</control>
+</control>
+<!--            :: Music ::            -->
+<control>
+<description>Background</description>
+<id>6000</id>
+<type>image</type>
+<posX>60</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible allowhiddenfocus="true">control.HasFocus(1111) | control.HasFocus(1112) | control.HasFocus(1113) | control.HasFocus(1114) | control.HasFocus(1115)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>100</posX>
+<posY>505</posY>
+<control>
+<description>Music</description>
+<type>button</type>
+<id>1111</id>
+<width>500</width>
+<height>40</height>
+<posX>700</posX>
+<posY>475</posY>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>501</hyperlink>
+<label>249</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>4</onright>
+<onleft>2</onleft>
+<ondown>1112</ondown>
+<onup>1115</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(6000)</visible>
+</control>
+<control>
+<description>Radio</description>
+<type>button</type>
+<id>1112</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>30</hyperlink>
+<label>862</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>4</onright>
+<onleft>2</onleft>
+<ondown>1113</ondown>
+<onup>1111</onup>
+<visible>Control.IsVisible(6000) + plugin.isenabled(Radio)</visible>
+</control>
+<control>
+<description>RadioTime</description>
+<type>button</type>
+<id>1113</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>25650</hyperlink>
+<label>RadioTime</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>4</onright>
+<onleft>2</onleft>
+<onup>1112</onup>
+<ondown>1114</ondown>
+<visible>Control.IsVisible(6000) + plugin.isenabled(TuneIn)</visible>
+</control>
+<control>
+<description>Rockstar</description>
+<type>button</type>
+<id>1114</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>47286</hyperlink>
+<label>#Rockstar.PluginName</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>4</onright>
+<onleft>2</onleft>
+<onup>1113</onup>
+<ondown>1115</ondown>
+<visible>Control.IsVisible(6000) + plugin.isenabled(Rockstar)</visible>
+</control>
+<control>
+<description>Playlist</description>
+<type>button</type>
+<id>1115</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>500</hyperlink>
+<label>983</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>4</onright>
+<onleft>2</onleft>
+<onup>1114</onup>
+<ondown>1111</ondown>
+<visible>Control.IsVisible(6000)</visible>
+</control>
+</control>
+<!--            :: Trakt ::            -->
+<control>
+<description>Background</description>
+<id>20000</id>
+<type>image</type>
+<posX>60</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible allowhiddenfocus="true">control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>100</posX>
+<posY>505</posY>
+<control>
+<description>Trakt</description>
+<type>button</type>
+<id>20001</id>
+<width>500</width>
+<height>40</height>
+<posX>700</posX>
+<posY>475</posY>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>87258</hyperlink>
+<label>Trakt</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>500</onright>
+<onleft>400</onleft>
+<onup>20005</onup>
+<ondown>20002</ondown>
+<visible allowhiddenfocus="true">Control.IsVisible(20000)</visible>
+</control>
+<control>
+<description>Recommend</description>
+<type>button</type>
+<id>20002</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>87261</hyperlink>
+<label>#SkinTranslation.Translations.recommendations.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>500</onright>
+<onleft>400</onleft>
+<onup>20001</onup>
+<ondown>20003</ondown>
+<visible>Control.IsVisible(20000)</visible>
+</control>
+<control>
+<description>Trending</description>
+<type>button</type>
+<id>20003</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>87264</hyperlink>
+<label>#SkinTranslation.Translations.trending.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>500</onright>
+<onleft>400</onleft>
+<onup>20002</onup>
+<ondown>20004</ondown>
+<visible>Control.IsVisible(20000)</visible>
+</control>
+<control>
+<description>Calender</description>
+<type>button</type>
+<id>20004</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>87259</hyperlink>
+<label>#Trakt.Translation.Calendar.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>500</onright>
+<onleft>400</onleft>
+<onup>20003</onup>
+<ondown>20005</ondown>
+<visible>Control.IsVisible(20000)</visible>
+</control>
+<control>
+<description>Search</description>
+<type>button</type>
+<id>20005</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>874001</hyperlink>
+<label>137</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>500</onright>
+<onleft>400</onleft>
+<onup>20004</onup>
+<ondown>20001</ondown>
+<visible>Control.IsVisible(20000)</visible>
+</control>
+</control>
+<!--            :: ONLINE VIDEOS ::            -->
+<control>
+<description>Background</description>
+<id>7000</id>
+<type>image</type>
+<posX>664</posX>
+<posY>736</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible allowhiddenfocus="true">plugin.isenabled(OnlineVideos) + [control.HasFocus(202020) | control.HasFocus(202021) | control.HasFocus(202022) | control.HasFocus(202023) | control.HasFocus(202024) | control.HasFocus(202025) | control.HasFocus(202026) | control.HasFocus(202027) | control.HasFocus(202028) | control.HasFocus(202029)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Online Video's</description>
+<type>button</type>
+<id>202020</id>
+<posX>677</posX>
+<posY>764</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<label>#SkinTranslation.Translations.onlinevideos.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>202025</onright>
+<onleft>3</onleft>
+<ondown>202021</ondown>
+<onup>202029</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Tweakers.net</description>
+<type>button</type>
+<id>202021</id>
+<posX>677</posX>
+<posY>804</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:Tweakers.net|return:Locked</hyperlinkParameter>
+<label>Tweakers.net</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>202026</onright>
+<onleft>3</onleft>
+<ondown>202022</ondown>
+<onup>202020</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Hardware.Info</description>
+<type>button</type>
+<id>202022</id>
+<posX>677</posX>
+<posY>844</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:HardwareInfo|return:Locked</hyperlinkParameter>
+<label>Hardware.Info</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>202027</onright>
+<onleft>3</onleft>
+<ondown>202023</ondown>
+<onup>202021</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>GameKings</description>
+<type>button</type>
+<id>202023</id>
+<posX>677</posX>
+<posY>884</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:GameKings|return:Locked</hyperlinkParameter>
+<label>GameKings</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>202028</onright>
+<onleft>3</onleft>
+<ondown>202024</ondown>
+<onup>202022</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Uitzending Gemist</description>
+<type>button</type>
+<id>202024</id>
+<posX>677</posX>
+<posY>924</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:Uitzending Gemist|return:Locked</hyperlinkParameter>
+<label>Uitzending Gemist</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>202029</onright>
+<onleft>3</onleft>
+<ondown>202025</ondown>
+<onup>202023</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Kijk.nl</description>
+<type>button</type>
+<id>202025</id>
+<posX>977</posX>
+<posY>764</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:Kijk.nl|return:Locked</hyperlinkParameter>
+<label>Kijk.nl</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>202020</onleft>
+<ondown>202026</ondown>
+<onup>202024</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Tweakers.net</description>
+<type>button</type>
+<id>202026</id>
+<posX>977</posX>
+<posY>804</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:RTL Gemist|return:Locked</hyperlinkParameter>
+<label>RTL Gemist</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>202021</onleft>
+<ondown>202027</ondown>
+<onup>202025</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Nos</description>
+<type>button</type>
+<id>202027</id>
+<posX>977</posX>
+<posY>844</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:Nos|return:Locked</hyperlinkParameter>
+<label>NOS</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>202022</onleft>
+<ondown>202028</ondown>
+<onup>202026</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>XDA</description>
+<type>button</type>
+<id>202028</id>
+<posX>977</posX>
+<posY>884</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:XDA TV|return:Locked</hyperlinkParameter>
+<label>XDA</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>202023</onleft>
+<ondown>202029</ondown>
+<onup>202027</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>YouTube</description>
+<type>button</type>
+<id>202029</id>
+<posX>977</posX>
+<posY>924</posY>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:YouTube|return:Locked</hyperlinkParameter>
+<label>YouTube</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>7</onright>
+<onleft>202024</onleft>
+<ondown>202020</ondown>
+<onup>202028</onup>
+<visible allowhiddenfocus="true">Control.IsVisible(7000) + plugin.isenabled(OnlineVideos)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<!--            :: TV ::            -->
+<control>
+<description>Background</description>
+<id>0</id>
+<type>image</type>
+<posX>664</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible>control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>710</posX>
+<posY>505</posY>
+<control>
+<description>TV Home</description>
+<type>button</type>
+<id>1000</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>3009</hyperlink>
+<label>100001</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>6</onright>
+<onleft>2</onleft>
+<ondown>1001</ondown>
+<onup>1004</onup>
+<visible allowhiddenfocus="true">control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+</control>
+<control>
+<description>Recordings</description>
+<type>button</type>
+<id>1001</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>603</hyperlink>
+<label>914</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>6</onright>
+<onleft>2</onleft>
+<ondown>1002</ondown>
+<onup>1000</onup>
+<visible allowhiddenfocus="true">control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+</control>
+<control>
+<description>TVGuide</description>
+<type>button</type>
+<id>1002</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>600</hyperlink>
+<label>600</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>6</onright>
+<onleft>2</onleft>
+<onup>1001</onup>
+<ondown>1003</ondown>
+<visible allowhiddenfocus="true">control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+</control>
+<control>
+<description>TV Timer</description>
+<type>button</type>
+<id>1003</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>601</hyperlink>
+<label>646</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>6</onright>
+<onleft>2</onleft>
+<onup>1002</onup>
+<ondown>1004</ondown>
+<visible allowhiddenfocus="true">control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+</control>
+<control>
+<description>TV Search</description>
+<type>button</type>
+<id>1004</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>604</hyperlink>
+<label>724</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>6</onright>
+<onleft>2</onleft>
+<onup>1003</onup>
+<ondown>1000</ondown>
+<visible allowhiddenfocus="true">control.HasFocus(1000) | control.HasFocus(1001) | control.HasFocus(1002) | control.HasFocus(1003) | control.HasFocus(1004)</visible>
+</control>
+</control>
+<!--            :: Moving Pictures ::            -->
+<control>
+<description>Background</description>
+<id>1099</id>
+<type>image</type>
+<posX>1268</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible>[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>1305</posX>
+<posY>505</posY>
+<control>
+<description>All Movies</description>
+<type>button</type>
+<id>1101</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>96742</hyperlink>
+<hyperlinkParameter>#MovingPictures.Category.Item.1.HyperlinkParameter</hyperlinkParameter>
+<label>#MovingPictures.Category.Item.1.Name</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<textXOff>0</textXOff>
+<onright>6</onright>
+<onleft>4</onleft>
+<ondown>1100</ondown>
+<onup>1104</onup>
+<visible allowhiddenfocus="true">[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+</control>
+<control>
+<description>Categories</description>
+<type>button</type>
+<id>1100</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>96742</hyperlink>
+<label>#(L(2053)) #(L(101))</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<textXOff>0</textXOff>
+<onright>6</onright>
+<onleft>4</onleft>
+<ondown>1102</ondown>
+<onup>1101</onup>
+<visible allowhiddenfocus="true">[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+</control>
+<control>
+<description>Recently Added</description>
+<type>button</type>
+<id>1102</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>96742</hyperlink>
+<hyperlinkParameter>#MovingPictures.Category.Item.3.HyperlinkParameter</hyperlinkParameter>
+<label>#MovingPictures.Category.Item.3.Name</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<textXOff>0</textXOff>
+<onright>6</onright>
+<onleft>4</onleft>
+<onup>1100</onup>
+<ondown>1103</ondown>
+<visible allowhiddenfocus="true">[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+</control>
+<control>
+<description>Genres</description>
+<type>button</type>
+<id>1103</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>96742</hyperlink>
+<hyperlinkParameter>#MovingPictures.Category.Item.4.HyperlinkParameter</hyperlinkParameter>
+<label>#MovingPictures.Category.Item.4.Name</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<textXOff>0</textXOff>
+<onright>6</onright>
+<onleft>4</onleft>
+<onup>1102</onup>
+<ondown>1104</ondown>
+<visible allowhiddenfocus="true">[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+</control>
+<control>
+<description>Videos</description>
+<type>button</type>
+<id>1104</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>6</hyperlink>
+<label>3</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<textXOff>0</textXOff>
+<onright>6</onright>
+<onleft>4</onleft>
+<onup>1103</onup>
+<ondown>1101</ondown>
+<visible>[control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104)] + plugin.isenabled(Videos)</visible>
+</control>
+</control>
+<!--            :: Browsetheweb ::            -->
+<control>
+<description>Background</description>
+<id>11000</id>
+<type>image</type>
+<posX>664</posX>
+<posY>736</posY>
+<width>593</width>
+<height>241</height>
+<texture>submenu_bg.png</texture>
+<shouldCache>true</shouldCache>
+<visible>control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(1204)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>group element</description>
+<type>group</type>
+<layout>StackLayout(0, Vertical,true)</layout>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="200">WindowClose</animation>
+<animation effect="fade" time="350" delay="0">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<dimColor>0xffffffff</dimColor>
+<posX>710</posX>
+<posY>764</posY>
+<control>
+<description>Internet</description>
+<type>button</type>
+<id>1200</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>54537689</hyperlink>
+<label>443</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>300</onright>
+<onleft>600</onleft>
+<ondown>1201</ondown>
+<onup>1204</onup>
+<visible allowhiddenfocus="true">control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(1204)</visible>
+</control>
+<control>
+<description>MailTip</description>
+<type>button</type>
+<id>1201</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>7970</hyperlink>
+<label>#SkinTranslation.Translations.mail.Label</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>300</onright>
+<onleft>600</onleft>
+<ondown>1202</ondown>
+<onup>1200</onup>
+<visible>Control.IsVisible(11000) + plugin.isenabled(MailTip)</visible>
+</control>
+<control>
+<description>Wikipedia</description>
+<type>button</type>
+<id>1202</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>4711</hyperlink>
+<label>Wikipedia</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>300</onright>
+<onleft>600</onleft>
+<onup>1201</onup>
+<ondown>1203</ondown>
+<visible>Control.IsVisible(11000) + plugin.isenabled(Wikipedia)</visible>
+</control>
+<control>
+<description>uTorrent</description>
+<type>button</type>
+<id>1203</id>
+<width>500</width>
+<height>40</height>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<hyperlink>5678</hyperlink>
+<label>uTorrent</label>
+<font>fontB14</font>
+<textcolor>FFFFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FF000000</textcolorNoFocus>
+<textYOff>0</textYOff>
+<onright>300</onright>
+<onleft>600</onleft>
+<onup>1202</onup>
+<ondown>1200</ondown>
+<visible>Control.IsVisible(11000) + plugin.isenabled(MyTorrents)</visible>
+</control>
+</control>
+</controls>
+</window>

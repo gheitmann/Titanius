@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>RSS items in preview screen for WorldNews</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>508</posX>
+<posY>822</posY>
+<width>911</width>
+<height>11</height>
+<font>font8</font>
+<textcolor>99E3FF</textcolor>
+<label>#WorldNews.NewsTicker</label>
+<align>center</align>
+<visible>plugin.isenabled(World News)</visible>
+<scrollStartDelaySec>0</scrollStartDelaySec>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+</controls>
+</window>

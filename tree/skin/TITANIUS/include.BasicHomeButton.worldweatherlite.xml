@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>BasicHome Worldweather</description>
+<type>image</type>
+<id>0</id>
+<posX>1268</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_button_weather.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(200) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>[control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Worldweather</description>
+<type>image</type>
+<id>0</id>
+<posX>1268</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(200) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">[control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(224) | control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Worldweather</description>
+<type>button</type>
+<id>200</id>
+<posX>1238</posX>
+<posY>455</posY>
+<width>661</width>
+<height>309</height>
+<textureFocus>basichome_button_focus.png</textureFocus>
+<textureNoFocus>basichome_button_no_focus.png</textureNoFocus>
+<hyperlink>79770</hyperlink>
+<label>400</label>
+<font>TitanLight22</font>
+<textcolor>FFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FFFFFFFF</textcolorNoFocus>
+<textYOff>86</textYOff>
+<onup>224</onup>
+<onright>400</onright>
+<onleft>500</onleft>
+<ondown>300</ondown>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(200) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">[control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(224) | control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+</controls>
+</window>

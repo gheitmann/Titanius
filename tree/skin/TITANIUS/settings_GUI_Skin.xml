@@ -1,0 +1,1586 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>705</id>
+<defaultcontrol>10</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.label:897</define>
+<rememberLastFocusedControl>no</rememberLastFocusedControl>
+<controls>
+<control>
+<description>BackGround</description>
+<type>image</type>
+<id>1</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: PREVIEW ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
+<control>
+<description>NO BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>480</posX>
+<posY>321</posY>
+<width>960</width>
+<height>540</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>DEFAULT BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>480</posX>
+<posY>321</posY>
+<width>960</width>
+<height>540</height>
+<texture>hover_my tv.png</texture>
+<shouldCache>true</shouldCache>
+<visible>string.equals(#skin.basichome.background,Default) | string.equals(#skin.basichome.background,FanartHandler)</visible>
+<animation reversible="false" time="20000" end="120,120" start="100,100" effect="zoom" condition="string.equals(#skin.enable.animated.background,True)" pulse="true" easing="inout" tween="cubic">Conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Recording background</description>
+<type>image</type>
+<id>0</id>
+<posX>480</posX>
+<posY>321</posY>
+<width>960</width>
+<height>540</height>
+<texture>#latestMediaHandler.tvrecordings.latest1.thumb</texture>
+<shouldCache>true</shouldCache>
+<visible>string.equals(#skin.enable.recording.thumb,true)+string.equals(#skin.basichome.background,FanartHandler)</visible>
+<animation reversible="false" time="20000" end="120,120" start="100,100" effect="zoom" condition="string.equals(#skin.enable.animated.background,True)" pulse="true" easing="inout" tween="cubic">Conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BackGround</description>
+<type>image</type>
+<id>1</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>background_skin_settings.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>panel</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>140</posY>
+<width>1920</width>
+<height>940</height>
+<texture>Settings_panel_full.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>68</posX>
+<posY>36</posY>
+<width>58</width>
+<height>58</height>
+<texture>icon_settings.png</texture>
+<animation time="150" effect="fade" reversible="false">WindowOpen</animation>
+<animation time="150" effect="fade" reversible="false">WindowClose</animation>
+</control>
+<control>
+<id>0</id>
+<description>Titanius icon</description>
+<type>image</type>
+<posX>762</posX>
+<posY>905</posY>
+<width>395</width>
+<height>60</height>
+<texture>Titanius_icon.png</texture>
+<animation time="150" effect="fade" reversible="false">WindowOpen</animation>
+<animation time="150" effect="fade" reversible="false">WindowClose</animation>
+</control>
+<control>
+<description>Skin Label</description>
+<type>label</type>
+<id>1</id>
+<posX>95</posX>
+<posY>220</posY>
+<width>500</width>
+<label>166</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>Skin</description>
+<type>button</type>
+<id>10</id>
+<posX>73</posX>
+<posY>276</posY>
+<onup>65</onup>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Theme Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>95</posX>
+<posY>347</posY>
+<width>380</width>
+<label>94</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>theme</description>
+<type>menubutton</type>
+<id>15</id>
+<posX>73</posX>
+<posY>406</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#(L(90)):</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.settheme(#selectedlabel15,15))</onclick>
+<binding>#skin.currenttheme</binding>
+<subitems>
+<subitem>#skin.themes</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Language Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>95</posX>
+<posY>480</posY>
+<width>380</width>
+<label>1275</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>Language</description>
+<type>button</type>
+<posX>73</posX>
+<posY>536</posY>
+<id>11</id>
+<label>248</label>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Prefix My</description>
+<type>checkbutton</type>
+<posX>73</posX>
+<posY>601</posY>
+<id>14</id>
+<label>300137</label>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>tvguide rows</description>
+<type>menubutton</type>
+<id>35</id>
+<posX>73</posX>
+<posY>666</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#(L(600)) #(L(300160))</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>#(L(600)) #(L(300160)): </valuePrefixText>
+<onclick>#(skin.setstring('#skin.tvguide.rows',#selectedlabel35))</onclick>
+<binding>#skin.tvguide.rows</binding>
+<subitems>
+<subitem> 7</subitem>
+<subitem> 11</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>tv mini guide rows</description>
+<type>menubutton</type>
+<id>40</id>
+<posX>73</posX>
+<posY>731</posY>
+<mode>dialoglist</mode>
+<dialogTitle>#(L(10104)) #(L(300160))</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>#(L(10104)) #(L(300160)): </valuePrefixText>
+<onclick>#(skin.setstring('#skin.mini.tvguide.rows',#selectedlabel40))</onclick>
+<binding>#skin.mini.tvguide.rows</binding>
+<subitems>
+<subitem> 3</subitem>
+<subitem> 8</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>fadelabel</type>
+<id>0</id>
+<posX>95</posX>
+<posY>802</posY>
+<width>380</width>
+<label>#SkinTranslation.Translations.movie.plugin.Label</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(MyFilms) | plugin.isenabled(Moving Pictures)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>32</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<ondown>36</ondown>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel32))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>MyVideo</subitem>
+<subitem>Moving Pictures</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Videos) + plugin.isenabled(Moving Pictures) + !plugin.isenabled(MyFilms)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>33</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<onup>32</onup>
+<ondown>36</ondown>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel34))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>MyVideo</subitem>
+<subitem>MyFilms</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Videos) + !plugin.isenabled(Moving Pictures) + plugin.isenabled(MyFilms)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>34</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<onup>33</onup>
+<ondown>36</ondown>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel34))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>MyVideo</subitem>
+<subitem>Moving Pictures</subitem>
+<subitem>MyFilms</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Videos) + plugin.isenabled(Moving Pictures) + plugin.isenabled(MyFilms)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>37</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<ondown>36</ondown>
+<onup>34</onup>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel37))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>MyVideo</subitem>
+<subitem>MyFilms</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Videos) + !plugin.isenabled(Moving Pictures) + plugin.isenabled(MyFilms)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>39</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<onup>37</onup>
+<ondown>36</ondown>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel39))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>MyVideo</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Videos) + !plugin.isenabled(Moving Pictures) + !plugin.isenabled(MyFilms)</visible>
+</control>
+<control Style="SettingsButton">
+<description>movie plugin</description>
+<type>menubutton</type>
+<id>42</id>
+<posX>73</posX>
+<posY>861</posY>
+<mode>dialoglist</mode>
+<onup>39</onup>
+<ondown>36</ondown>
+<dialogTitle>#SkinTranslation.Translations.movie.plugin.Label</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.moviePlugin',#selectedlabel42))</onclick>
+<binding>#skin.basichome.moviePlugin</binding>
+<subitems>
+<subitem>Moving Pictures</subitem>
+<subitem>MyFilms</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(Videos) + plugin.isenabled(Moving Pictures) + plugin.isenabled(MyFilms)</visible>
+</control>
+<control>
+<description>Background Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>1482</posX>
+<posY>220</posY>
+<width>350</width>
+<label>#SkinTranslation.Translations.background.Label</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsButton">
+<description>Enable selected Backdrop</description>
+<type>menubutton</type>
+<id>26</id>
+<posX>1462</posX>
+<posY>276</posY>
+<mode>dialoglist</mode>
+<onup>42</onup>
+<dialogTitle>#SkinTranslation.Translations.choose.background.Label:</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.background',#selectedlabel26))</onclick>
+<binding>#skin.basichome.background</binding>
+<subitems>
+<subitem>none</subitem>
+<subitem>default</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(Fanart Handler)</visible>
+</control>
+<control Style="SettingsButton">
+<description>Enable selected Backdrop</description>
+<type>menubutton</type>
+<id>36</id>
+<posX>1462</posX>
+<posY>276</posY>
+<mode>dialoglist</mode>
+<onup>42</onup>
+<dialogTitle>#SkinTranslation.Translations.choose.background.Label:</dialogTitle>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText></valuePrefixText>
+<onclick>#(skin.setstring('#skin.basichome.background',#selectedlabel36))</onclick>
+<binding>#skin.basichome.background</binding>
+<subitems>
+<subitem>none</subitem>
+<subitem>default</subitem>
+<subitem>FanartHandler</subitem>
+</subitems>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Fanart Handler)</visible>
+</control>
+<control>
+<description>Home Settings Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>1482</posX>
+<posY>347</posY>
+<width>350</width>
+<label>#(L(2143)):</label>
+<textcolor>00b7ff</textcolor>
+<font>fontB14</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Background overlay</description>
+<type>checkbutton</type>
+<id>7105</id>
+<posX>1462</posX>
+<posY>406</posY>
+<label>#SkinTranslation.Translations.background.overlay.Label</label>
+<selected>#(skin.hassetting('#skin.enable.background.overlay'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.background.overlay'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>background animation option</description>
+<type>checkbutton</type>
+<id>7104</id>
+<posX>1462</posX>
+<posY>471</posY>
+<label>#SkinTranslation.Translations.moving.background.Label</label>
+<valueTextInButton>yes</valueTextInButton>
+<valuePrefixText>Background image style: </valuePrefixText>
+<selected>#(skin.hassetting('#skin.enable.animated.background'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.animated.background'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Background panel</description>
+<type>checkbutton</type>
+<id>7106</id>
+<posX>1462</posX>
+<posY>536</posY>
+<label>#SkinTranslation.Translations.background.panel.Label</label>
+<selected>#(skin.hassetting('#skin.enable.background.panel'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.background.panel'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Alternative NowPlaying Overlay</description>
+<type>checkbutton</type>
+<id>7107</id>
+<posX>1462</posX>
+<posY>601</posY>
+<label>#SkinTranslation.Translations.nowplaying.alternative.Label</label>
+<selected>#(skin.hassetting('#skin.enable.Alternative.NowPlaying.overlay'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.Alternative.NowPlaying.overlay'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Show Homepage Indicator</description>
+<type>checkbutton</type>
+<id>7108</id>
+<posX>1462</posX>
+<posY>666</posY>
+<label>#SkinTranslation.Translations.homepage.indicator.Label</label>
+<selected>#(skin.hassetting('#skin.enable.Homepage.Indicator'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.Homepage.Indicator'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable moving buttons</description>
+<type>checkbutton</type>
+<id>38</id>
+<label>#SkinTranslation.Translations.moving.buttons.Label</label>
+<posX>1462</posX>
+<posY>731</posY>
+<selected>#(skin.hassetting('#skin.enable.moving.buttons'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.moving.buttons'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable slide animation with video playback (the effect may be stuttering when the refresh rate of the movie is lower than your TV)</description>
+<type>checkbutton</type>
+<id>41</id>
+<label>#SkinTranslation.Translations.enable.slide.animation.Label</label>
+<posX>1462</posX>
+<posY>801</posY>
+<selected>#(skin.hassetting('#skin.enable.slide.animation'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.slide.animation'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable latest Weather</description>
+<type>checkbutton</type>
+<id>31</id>
+<label>#SkinTranslation.Translations.4.day.weather.forcast.Label</label>
+<posX>1462</posX>
+<posY>871</posY>
+<ondown>65</ondown>
+<selected>#(skin.hassetting('#skin.enable.latest.Weather'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.latest.Weather'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control Style="SettingsCheckButton">
+<description>Enable recording thumb as TV hover</description>
+<type>checkbutton</type>
+<id>65</id>
+<label>#SkinTranslation.Translations.tv.recording.thumb.Label</label>
+<posX>1462</posX>
+<posY>941</posY>
+<ondown>10</ondown>
+<selected>#(skin.hassetting('#skin.enable.recording.thumb'))</selected>
+<onclick>#(skin.togglesetting('#skin.enable.recording.thumb'))</onclick>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.basichome.background,FanartHandler)</visible>
+</control>
+<!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: PREVIEW ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
+<control>
+<description>Background Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>480</posX>
+<posY>321</posY>
+<width>960</width>
+<height>540</height>
+<texture>background_dimmed.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.background.overlay,true)</visible>
+</control>
+<control>
+<description>OVERLAY</description>
+<type>image</type>
+<id>0</id>
+<posX>480</posX>
+<posY>321</posY>
+<width>960</width>
+<height>247</height>
+<texture>Basichome_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BACKGROUND PANEL</description>
+<type>image</type>
+<id>0</id>
+<posX>484</posX>
+<posY>447</posY>
+<width>952</width>
+<height>395</height>
+<texture>panel_basichome.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.background.panel,true)</visible>
+</control>
+<control>
+<description>RSS items</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>508</posX>
+<posY>822</posY>
+<width>911</width>
+<height>11</height>
+<font>font8</font>
+<label>#infoservice.feed.titles</label>
+<align>center</align>
+<textcolor>99E3FF</textcolor>
+<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+<scrollStartDelaySec>0</scrollStartDelaySec>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>RSS BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>506</posX>
+<posY>800</posY>
+<width>910</width>
+<height>42</height>
+<texture>BasicHomeSubBG.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.background.panel,false)</visible>
+</control>
+<control>
+<description>Pagine Indicator Background</description>
+<type>image</type>
+<id>0</id>
+<posX>509</posX>
+<posY>381</posY>
+<width>92</width>
+<height>25</height>
+<texture>page_indicator_background.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Pagine Indicator Background</description>
+<type>image</type>
+<id>0</id>
+<posX>914</posX>
+<posY>516</posY>
+<width>92</width>
+<height>25</height>
+<texture>page_indicator_background.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + !string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Page 1 icon</description>
+<type>image</type>
+<id>99</id>
+<posX>914</posX>
+<posY>516</posY>
+<width>92</width>
+<height>25</height>
+<texture>left_page.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + !string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Home ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>950</posX>
+<posY>519</posY>
+<width>20</width>
+<height>18</height>
+<texture>icon_home.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + !string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Page 1 icon (Now Playing)</description>
+<type>image</type>
+<id>99</id>
+<posX>508</posX>
+<posY>382</posY>
+<width>92</width>
+<height>25</height>
+<texture>right_page.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Home ICON (Now Playing)</description>
+<type>image</type>
+<id>0</id>
+<posX>544</posX>
+<posY>384</posY>
+<width>20</width>
+<height>18</height>
+<texture>icon_home.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true) + string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+</control>
+<control>
+<description>Second page indicator</description>
+<id>0</id>
+<type>image</type>
+<posX>1425</posX>
+<posY>586</posY>
+<width>15</width>
+<height>75</height>
+<texture>basichome_nextpage_right.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>exit menu button</description>
+<id>0</id>
+<type>image</type>
+<posX>923</posX>
+<posY>846</posY>
+<width>75</width>
+<height>15</height>
+<texture>basichome_exitmenu.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>MP ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>508</posX>
+<posY>335</posY>
+<width>40</width>
+<height>40</height>
+<texture>MP_logo.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<id>0</id>
+<posX>550</posX>
+<posY>342</posY>
+<label>2143</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BasicHome Music</description>
+<type>image</type>
+<id>0</id>
+<posX>510</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_music.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BasicHome TV</description>
+<type>image</type>
+<id>4</id>
+<posX>812</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_tv.png</texture>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.isvisible(4) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BasicHome Movies</description>
+<type>image</type>
+<id>0</id>
+<posX>1113</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_movies.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>BasicHome Pictures</description>
+<type>image</type>
+<id>0</id>
+<posX>510</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_pictures.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(Emulators 2)</visible>
+</control>
+<control>
+<description>BasicHome Emulators</description>
+<type>image</type>
+<id>0</id>
+<posX>510</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_myemulators2.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Emulators 2)</visible>
+</control>
+<control>
+<description>BasicHome Online Videos</description>
+<type>image</type>
+<id>0</id>
+<posX>812</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_onlinevideos.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(OnlineVideos)</visible>
+</control>
+<control>
+<description>BasicHome Radio</description>
+<type>image</type>
+<id>0</id>
+<posX>812</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_radio.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(OnlineVideos)</visible>
+</control>
+<control>
+<description>BasicHome Series</description>
+<type>image</type>
+<id>0</id>
+<posX>1113</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_series.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control>
+<description>BasicHome Plugins</description>
+<type>image</type>
+<id>0</id>
+<posX>1113</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_button_plugins.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control>
+<description>BasicHome TV Frame</description>
+<type>image</type>
+<id>0</id>
+<posX>797</posX>
+<posY>550</posY>
+<width>330</width>
+<height>155</height>
+<texture>basichome_button_focus.png</texture>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.isvisible(4) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>510</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>812</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.isvisible(4) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>1113</posX>
+<posY>563</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>510</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>812</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>1113</posX>
+<posY>690</posY>
+<width>297</width>
+<height>121</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Music Label</description>
+<type>label</type>
+<id>0</id>
+<posX>510</posX>
+<posY>625</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>2</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>TV Label</description>
+<type>label</type>
+<id>0</id>
+<posX>812</posX>
+<posY>625</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>#SkinTranslation.Translations.tv.Label</label>
+<font>TitanLight10</font>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.isvisible(4)">conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(TV)</visible>
+</control>
+<control>
+<description>Movies Label</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>625</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>#MovingPictures.Settings.HomeScreenName</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.basichome.moviePlugin,Moving Pictures)</visible>
+</control>
+<control>
+<description>Movies Label</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>625</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>#myfilms.config.pluginname</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.basichome.moviePlugin,MyFilms)</visible>
+</control>
+<control>
+<description>Videos Label</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>625</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>3</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.basichome.moviePlugin,MyVideo)</visible>
+</control>
+<control>
+<description>Pictures Label</description>
+<type>label</type>
+<id>0</id>
+<posX>510</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>750</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(Emulators 2)</visible>
+</control>
+<control>
+<description>Games Label</description>
+<type>label</type>
+<id>0</id>
+<posX>510</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>#SkinTranslation.Translations.games.Label</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(Emulators 2)</visible>
+</control>
+<control>
+<description>Radio Label</description>
+<type>label</type>
+<id>0</id>
+<posX>812</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>862</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(OnlineVideos)</visible>
+</control>
+<control>
+<description>OnlineVideos Label</description>
+<type>label</type>
+<id>0</id>
+<posX>812</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>#SkinTranslation.Translations.onlinevideos.Label</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(OnlineVideos)</visible>
+</control>
+<control>
+<description>Series Label</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>1300</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control>
+<description>Plugins Label</description>
+<type>label</type>
+<id>0</id>
+<posX>1114</posX>
+<posY>756</posY>
+<width>297</width>
+<height>85</height>
+<align>Center</align>
+<label>913</label>
+<font>TitanLight10</font>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>!plugin.isenabled(MP-TV Series)</visible>
+</control>
+<control>
+<description>submenu indicator TV</description>
+<id>0</id>
+<type>image</type>
+<posX>1084</posX>
+<posY>661</posY>
+<width>11</width>
+<height>10</height>
+<texture>basichome_submenu_indicator.png</texture>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+<visible>string.equals(#skin.enable.submenu.TV,true)</visible>
+</control>
+<!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: NowPlaying SMALL ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
+<!-- TV/Video -->
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>776</posX>
+<posY>321</posY>
+<width>367</width>
+<height>119</height>
+<texture>now_playing_video_bg.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + !player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>shadow</description>
+<type>image</type>
+<id>1</id>
+<posX>813</posX>
+<posY>334</posY>
+<width>137</width>
+<height>83</height>
+<texture>now_playing_video_shadow.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + !player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Default thumb</description>
+<type>image</type>
+<id>1</id>
+<posX>821</posX>
+<posY>343</posY>
+<width>121</width>
+<height>67</height>
+<texture>defaultTVBig.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + !player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>nowplaying label</description>
+<type>label</type>
+<id>1</id>
+<posX>955</posX>
+<posY>348</posY>
+<width>150</width>
+<label>4540</label>
+<font>TitanLight10</font>
+<textcolor>393939</textcolor>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>progress bar</description>
+<type>progress</type>
+<id>1</id>
+<posX>943</posX>
+<posY>385</posY>
+<width>154</width>
+<height>4</height>
+<texturebg>-</texturebg>
+<lefttexture>now_playing_progress_left.settings.png</lefttexture>
+<midtexture>now_playing_progress_mid.settings.png</midtexture>
+<righttexture>now_playing_progress_right.settings.png</righttexture>
+<label>#percentage</label>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasvideo</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>play icon</description>
+<type>image</type>
+<id>1</id>
+<posX>955</posX>
+<posY>393</posY>
+<width>8</width>
+<height>8</height>
+<texture>now_playing_play.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.playing+player.hasvideo</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!--Audio-->
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>802</posX>
+<posY>321</posY>
+<width>317</width>
+<height>119</height>
+<texture>now_playing_music_bg.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>shadow</description>
+<type>image</type>
+<id>1</id>
+<posX>838</posX>
+<posY>334</posY>
+<width>85</width>
+<height>84</height>
+<texture>now_playing_music_shadow.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!-- CDArt -->
+<control>
+<id>0</id>
+<description>Empty CD Image</description>
+<type>image</type>
+<posX>860</posX>
+<posY>343</posY>
+<width>66</width>
+<height>66</height>
+<texture>..\..\..\Thumbs\CDArt\Music\CD.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + string.equals(#skin.enable.clearArt,True) + player.hasaudio</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-15,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+</control>
+<control>
+<id>55555</id>
+<description>CD Image</description>
+<type>image</type>
+<posX>860</posX>
+<posY>342</posY>
+<width>66</width>
+<height>66</height>
+<texture>..\..\..\Thumbs\CDArt\Music\#Play.Current.AlbumArtist - #Play.Current.Album.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + string.equals(#skin.enable.clearArt,True) + player.hasaudio</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-15,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+</control>
+<control>
+<description>no album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>846</posX>
+<posY>342</posY>
+<width>69</width>
+<height>69</height>
+<texture>audio_nothumb.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>846</posX>
+<posY>342</posY>
+<width>69</width>
+<height>69</height>
+<texture>#Play.Current.Thumb</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>progress bar</description>
+<type>progress</type>
+<id>1</id>
+<posX>918</posX>
+<posY>385</posY>
+<width>154</width>
+<height>4</height>
+<texturebg>-</texturebg>
+<lefttexture>now_playing_progress_left.settings.png</lefttexture>
+<midtexture>now_playing_progress_mid.settings.png</midtexture>
+<righttexture>now_playing_progress_right.settings.png</righttexture>
+<label>#percentage</label>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,false) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: NowPlaying BIG ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
+<!-- TV/Video -->
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>817</posX>
+<posY>321</posY>
+<width>285</width>
+<height>54</height>
+<texture>Basichome_now_playing_up.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>817</posX>
+<posY>505</posY>
+<width>285</width>
+<height>54</height>
+<texture>Basichome_now_playing_down.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>video preview window</description>
+<type>videowindow</type>
+<id>99</id>
+<posX>845</posX>
+<posY>375</posY>
+<width>231</width>
+<height>130</height>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="0">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!--Video-->
+<control>
+<description>scrolling info label</description>
+<type>fadelabel</type>
+<id>1</id>
+<width>250</width>
+<posX>835</posX>
+<posY>360</posY>
+<font>TitanLight11</font>
+<align>center</align>
+<label>4540</label>
+<textcolor>393939</textcolor>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>progress bar background</description>
+<type>image</type>
+<id>0</id>
+<posX>883</posX>
+<posY>513</posY>
+<width>154</width>
+<height>4</height>
+<texture>common_osd_progress_bg.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>progress bar</description>
+<type>progress</type>
+<id>1</id>
+<posX>871</posX>
+<posY>513</posY>
+<width>154</width>
+<height>4</height>
+<texturebg>-</texturebg>
+<lefttexture>now_playing_progress_left.settings.png</lefttexture>
+<midtexture>now_playing_progress_mid.settings.png</midtexture>
+<righttexture>now_playing_progress_right.settings.png</righttexture>
+<label>#percentage</label>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + [player.hasvideo | player.hasaudio]</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>play icon</description>
+<type>image</type>
+<id>1</id>
+<posX>956</posX>
+<posY>523</posY>
+<width>8</width>
+<height>8</height>
+<texture>now_playing_play.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + !player.paused + [player.hasvideo | player.hasaudio]</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!--Buttons-->
+<control>
+<description>Fullscreen  button Video</description>
+<type>button</type>
+<id>222</id>
+<posX>851</posX>
+<posY>511</posY>
+<width>25</width>
+<height>25</height>
+<textureFocus>top_full_screen_enabled.png</textureFocus>
+<textureNoFocus>top_full_screen_disabled.png</textureNoFocus>
+<onright>227</onright>
+<onleft>10</onleft>
+<onup>222</onup>
+<ondown>222</ondown>
+<action>18</action>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Pausebutton</description>
+<type>button</type>
+<id>227</id>
+<posX>1045</posX>
+<posY>511</posY>
+<width>25</width>
+<height>25</height>
+<textureFocus>top_play_enabled.png</textureFocus>
+<textureNoFocus>top_play_disabled.png</textureNoFocus>
+<onright>26</onright>
+<onleft>222</onleft>
+<onup>227</onup>
+<ondown>227</ondown>
+<action>12</action>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!--Audio-->
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>845</posX>
+<posY>375</posY>
+<width>230</width>
+<height>130</height>
+<texture>hover_my music.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>845</posX>
+<posY>375</posY>
+<width>230</width>
+<height>130</height>
+<texture>#fanarthandler.music.backdrop1.play</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>now playing background</description>
+<type>image</type>
+<id>1</id>
+<posX>845</posX>
+<posY>375</posY>
+<width>230</width>
+<height>130</height>
+<texture>#fanarthandler.music.backdrop2.play</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<!-- CDArt -->
+<control>
+<id>0</id>
+<description>Empty CD Image</description>
+<type>image</type>
+<posX>860</posX>
+<posY>438</posY>
+<width>65</width>
+<height>65</height>
+<texture>..\..\..\Thumbs\CDArt\Music\CD.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + string.equals(#skin.enable.clearArt,True) + player.hasaudio</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-15,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<id>55555</id>
+<description>CD Image</description>
+<type>image</type>
+<posX>860</posX>
+<posY>438</posY>
+<width>65</width>
+<height>65</height>
+<texture>..\..\..\Thumbs\CDArt\Music\#Play.Current.AlbumArtist - #Play.Current.Album.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<centered>yes</centered>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + string.equals(#skin.enable.clearArt,True) + player.hasaudio</visible>
+<animation effect="slide" start="0,0" end="0,0" time="400" condition="!player.paused">Conditional</animation>
+<animation effect="slide" start="0,0" end="-15,0" time="400" condition="player.paused">Conditional</animation>
+<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="player.hasaudio">Conditional</animation>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>no album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>845</posX>
+<posY>438</posY>
+<width>68</width>
+<height>68</height>
+<texture>audio_nothumb.png</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>album logo</description>
+<type>image</type>
+<id>1</id>
+<posX>845</posX>
+<posY>438</posY>
+<width>68</width>
+<height>68</height>
+<texture>#Play.Current.Thumb</texture>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + player.hasaudio</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<control>
+<description>Pause icon</description>
+<type>image</type>
+<id>1</id>
+<posX>908</posX>
+<posY>383</posY>
+<width>105</width>
+<height>111</height>
+<texture>osd_pause.png</texture>
+<keepaspectratio>yes</keepaspectratio>
+<visible>string.equals(#skin.enable.Alternative.NowPlaying.overlay,true) + player.paused</visible>
+<animation effect="fade" time="150">WindowOpen</animation>
+<animation effect="fade" time="150">WindowClose</animation>
+</control>
+<include condition="#(and(plugin.isenabled('InfoService'),plugin.isenabled('World News')))">include.RSS.Ticker.WorldNews.preview.xml</include>
+<include condition="#(and(not(plugin.isenabled('World News')),plugin.isenabled('InfoService')))">include.RSS.Ticker.InfoService.preview.xml</include>
+<include condition="#(and(plugin.isenabled('World News'),not(plugin.isenabled('InfoService'))))">include.RSS.Ticker.WorldNews.preview.xml</include>
+<import>common.time.settings.xml</import>
+<import>common.time.preview.xml</import>
+<import>TITANIUS.version.xml</import>
+</controls>
+</window>

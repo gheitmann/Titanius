@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>70943675</id>
+<defaultcontrol>51</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.hover:TvWishList.Icon.png</define>
+<define>#header.label:#headershort.label</define>
+<define>#header.label2:#modus.label</define>
+<define>#header.panel:panel_tvwishlistMP.png</define>
+<controls>
+<import>TvWishListMP.window.xml</import>
+<import>common.time.xml</import>
+<control>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+<id>1</id>
+<type>image</type>
+<posY>440</posY>
+<width>64</width>
+<height>199</height>
+<texture>hiddenmenu_tab.png</texture>
+</control>
+<control>
+<type>actiongroup</type>
+<description>action menu</description>
+<defaultcontrol>2</defaultcontrol>
+<onexit>10</onexit>
+<dimColor>00ffffff</dimColor>
+<buttonX>-460</buttonX>
+<buttonY>155</buttonY>
+<buttonwidth>499</buttonwidth>
+<buttonheight>1080</buttonheight>
+<control>
+<type>image</type>
+<id>0</id>
+<width>1920</width>
+<height>1080</height>
+<texture>semi_trans_back_hidden_menu.png</texture>
+<visible>!Control.HasFocus(51)</visible>
+<animation effect="fade" time="450">visible</animation>
+<animation effect="fade" time="400">hidden</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posY>0</posY>
+<posX>0</posX>
+<width>612</width>
+<height>1074</height>
+<texture>menu_bg.png</texture>
+<visible>!Control.HasFocus(51)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posY>653</posY>
+<posX>116</posX>
+<width>369</width>
+<height>1</height>
+<texture>hiddenmenu_separator.png</texture>
+<visible>!Control.HasFocus(51)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Menu label</description>
+<type>label</type>
+<id>1</id>
+<posX>116</posX>
+<posY>100</posY>
+<label>924</label>
+<font>fontB16</font>
+<textcolor>393939</textcolor>
+<visible>!Control.HasFocus(51)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Jump to label</description>
+<type>label</type>
+<id>1</id>
+<posX>116</posX>
+<posY>663</posY>
+<label>1065</label>
+<font>fontB12</font>
+<textcolor>393939</textcolor>
+<visible>!Control.HasFocus(51)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>button group</description>
+<type>group</type>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<posX>53</posX>
+<posY>155</posY>
+<layout>StackLayout(0, Vertical, true)</layout>
+<visible>!Control.HasFocus(51)</visible>
+<control>
+<id>2</id>
+<description>Modus</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<ondown>3</ondown>
+<onup>10</onup>
+</control>
+<control>
+<id>3</id>
+<description>Run</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>2</onup>
+<ondown>4</ondown>
+</control>
+<control>
+<id>4</id>
+<description>View</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>3</onup>
+<ondown>5</ondown>
+<hyperlink>70943676</hyperlink>
+</control>
+<control>
+<id>5</id>
+<description>New</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>4</onup>
+<ondown>6</ondown>
+</control>
+<control>
+<id>6</id>
+<description>Save</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>5</onup>
+<ondown>7</ondown>
+</control>
+<control>
+<id>7</id>
+<description>Cancel</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>6</onup>
+<ondown>8</ondown>
+</control>
+<control>
+<id>8</id>
+<description>More</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>7</onup>
+<ondown>9</ondown>
+</control>
+<control>
+<description>Empty button</description>
+<type>button</type>
+<id>0</id>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<label>-</label>
+<visible>true</visible>
+</control>
+<control>
+<id>9</id>
+<description>TV</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>8</onup>
+<ondown>10</ondown>
+<hyperlink>1</hyperlink>
+<label>100001</label>
+</control>
+<control>
+<id>10</id>
+<description>Recordings</description>
+<type>button</type>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onright>51</onright>
+<onup>8</onup>
+<ondown>2</ondown>
+<hyperlink>603</hyperlink>
+<label>604</label>
+</control>
+</control>
+</control>
+<control>
+<description>playlist listcontrol</description>
+<type>playlistcontrol</type>
+<id>51</id>
+<onleft>2</onleft>
+<onright>50</onright>
+<scrollOffset>1</scrollOffset>
+<posX>60</posX>
+<posY>310</posY>
+<height>749</height>
+<width>1080</width>
+<textXOff>50</textXOff>
+<textXOff2>990</textXOff2>
+<dimColor>ffffffff</dimColor>
+<textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+<textureNoFocus>listcontrol_item_selected_wide.png</textureNoFocus>
+<spinPosX>1130</spinPosX>
+<spinPosY>1000</spinPosY>
+<textXOff>10</textXOff>
+<textYOff>8</textYOff>
+</control>
+<control>
+<description>Status Label</description>
+<type>label</type>
+<id>1</id>
+<posX>80</posX>
+<posY>1000</posY>
+<label>#status.label</label>
+<font>font10</font>
+<align>left</align>
+<textcolor>000000</textcolor>
+</control>
+<control>
+<id>70</id>
+<type>textboxscrollup</type>
+<posX>1200</posX>
+<posY>310</posY>
+<width>660</width>
+<height>680</height>
+<label>#textbox.label</label>
+<animation time="250" effect="fade">WindowOpen</animation>
+<animation time="250" effect="fade">WindowClose</animation>
+</control>
+</controls>
+</window>

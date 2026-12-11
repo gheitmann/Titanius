@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<id>51</id>
+<type>image</type>
+<posX>121</posX>
+<posY>362</posY>
+<width>556</width>
+<height>556</height>
+<texture></texture>
+<visible>facadeview.list+Control.IsVisible(50)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

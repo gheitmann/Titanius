@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<!--            :: Music ::            -->
+<control>
+<description>Music Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>[control.hasfocus(2) | control.hasfocus(223) | control.hasfocus(225) | control.hasfocus(1111) | control.hasfocus(1112) | control.hasfocus(1113) | control.hasfocus(1114) | control.HasFocus(1115) | control.hasfocus(919199970)]</visible>
+<texture>hover_my music.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Radio ::            -->
+<control>
+<description>Radio Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>!plugin.isenabled(OnlineVideos) + [control.hasfocus(5) | control.hasfocus(1200) | control.hasfocus(1201) | control.hasfocus(1202) | control.hasfocus(1203) | control.hasfocus(1204)]</visible>
+<texture>hover_my radio.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: TV ::            -->
+<control>
+<description>TV Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>[control.hasfocus(4) | control.hasfocus(1000) | control.hasfocus(1001) | control.hasfocus(1002) | control.hasfocus(1003) | control.hasfocus(1004) | control.hasfocus(222) | control.hasfocus(227) | control.hasfocus(224) | control.hasfocus(229)]</visible>
+<texture>hover_my tv.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" start="0" end="100" time="250" delay="350" reversible="false">WindowOpen</animation>
+<animation effect="fade" time="250" delay="350">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: GAMES ::            -->
+<control>
+<description>Games Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(Emulators 2) + control.hasfocus(3) | control.hasfocus(919199710)</visible>
+<texture>hover_Emulators2.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Pictures ::            -->
+<control>
+<description>Pictures Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>!plugin.isenabled(Emulators 2) + control.hasfocus(3) | control.hasfocus(919199710)</visible>
+<texture>hover_my pictures.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Pictures ::            -->
+<control>
+<description>Pictures Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(91925991) |control.hasfocus(91925992) |control.hasfocus(91925993)</visible>
+<texture>hover_my pictures.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: VIDEO/MOVIES ::            -->
+<control>
+<description>Video/Movies Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>[control.hasfocus(6) | control.HasFocus(1100) | control.HasFocus(1101) | control.HasFocus(1102) | control.HasFocus(1103) | control.HasFocus(1104) | control.HasFocus(919199910) | control.HasFocus(919198710)]</visible>
+<texture>hover_Moving Pictures.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Plugins ::            -->
+<control>
+<description>Plugins Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(7) + !plugin.isenabled(MP-TV Series)</visible>
+<texture>hover_my plugins.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Scorecenter ::            -->
+<control>
+<description>Plugins Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(600) + plugin.isenabled(My Score Center)</visible>
+<texture>hover_My score center.jpg</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: TV Series ::            -->
+<control>
+<description>TVSeries Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(7) | control.HasFocus(1400) | control.HasFocus(1401) | control.HasFocus(1402) | control.HasFocus(1403) | control.HasFocus(1404) | control.HasFocus(919199940) + plugin.isenabled(MP-TV Series)</visible>
+<texture>hover_my tv series.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Online Videos ::            -->
+<control>
+<description>Online videos Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(OnlineVideos) + [control.hasfocus(5) | control.HasFocus(202020) | control.HasFocus(202021) | control.HasFocus(202022) | control.HasFocus(202023) | control.HasFocus(202024) | control.HasFocus(202025) | control.HasFocus(202026) | control.HasFocus(202027) | control.HasFocus(202028) | control.HasFocus(202029)]</visible>
+<texture>hover_OnlineVideos.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Trakt ::            -->
+<control>
+<description>Trakt Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(Trakt) + [control.hasfocus(400) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+<texture>hover_trakt.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Trakt ::            -->
+<control>
+<description>Trakt Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(Trakt) + [control.hasfocus(400) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+<texture>#Trakt.RecommendedShows.Fanart.1</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Trakt ::            -->
+<control>
+<description>Trakt Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(Trakt) + [control.hasfocus(400) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+<texture>#Trakt.RecommendedShows.Fanart.2</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: InfoService ::            -->
+<control>
+<description>InfoService Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(500) + [plugin.isenabled(InfoService) | plugin.isenabled(World News)]</visible>
+<texture>hover_infoservice.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Weather ::            -->
+<control>
+<description>Weather Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(200) + [plugin.isenabled(World Weather) | plugin.isenabled(World Weather Lite)]</visible>
+<texture>weather\backgrounds\#WorldWeather.TodayIconNumber.jpg</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Plugins ::            -->
+<control>
+<description>Plugins Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>control.hasfocus(600) + !plugin.isenabled(My Score Center)</visible>
+<texture>hover_my plugins.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Browse The Web ::            -->
+<control>
+<description>Browse The Web Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(BrowseTheWeb) + control.hasfocus(700)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203)</visible>
+<texture>hover_BrowseTheWeb.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Browse Extensions ::            -->
+<control>
+<description>Plugins Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>plugin.isenabled(Extensions) + control.hasfocus(300)</visible>
+<texture>hover_extensions.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+<!--            :: Shutdown Menu ::            -->
+<control>
+<description>Shutdown Menu Selected Fanart</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<visible>[control.hasfocus(12) | control.HasFocus(13) | control.HasFocus(14) | control.HasFocus(15) | control.HasFocus(16) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74)]</visible>
+<texture>hover_settings.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="100" end="0" time="250" delay="0" reversible="false">Hidden</animation>
+<animation effect="fade" start="0" end="100" time="250" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+</control>
+</controls>
+</window>

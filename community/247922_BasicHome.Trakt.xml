@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+        <description>GROUP: Trakt</description>
+        <type>group</type>
+        <dimColor>0xffffffff</dimColor>
+        <visible>control.hasfocus(400)</visible>
+		<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+	    <animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <description>LATEST MEDIA BACKGROUND</description>
+        <type>image</type>
+        <id>0</id>
+	    <posX>60</posX>
+		<posY>484</posY>
+		<width>1810</width>
+		<height>241</height>
+        <texture>BasicHomeLatestBG.png</texture>
+      </control>
+	  <control>
+		<description>Background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1481</posX>
+		<posY>500</posY>
+		<width>373</width>
+		<height>210</height>
+		<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+		<shouldCache>true</shouldCache>
+		<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>control.isvisible(400)</visible>
+	  </control>
+	  <control>
+		<description>Background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>75</posX>
+		<posY>500</posY>
+		<width>373</width>
+		<height>210</height>
+		<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+		<shouldCache>true</shouldCache>
+		<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>control.isvisible(400)</visible>
+	  </control>
+      <control>
+        <description>Trending Movies label</description>
+        <type>label</type>
+        <id>0</id>
+		<posX>85</posX>
+		<posY>540</posY>
+		<width>353</width>
+		<align>center</align>
+		<font>fontB14</font>
+        <label>#Trakt.Translation.TrendingMovies.Label</label>
+      </control>
+      <control>
+        <description>Trending Series label</description>
+        <type>label</type>
+        <id>0</id>
+		<posX>1491</posX>
+		<posY>540</posY>
+		<width>353</width>
+		<align>center</align>
+		<font>fontB14</font>
+        <label>#Trakt.Translation.TrendingShows.Label</label>
+      </control>
+      <control>
+        <description>Trending Movies</description>
+        <type>facadeview</type>
+        <id>98302</id> 
+		<visible>control.hasfocus(400)</visible>
+        <control>
+          <type>filmstrip</type>
+          <dimColor>ffffffff</dimColor>
+          <id>98302</id>
+          <onup>98301</onup>
+          <onleft>98302</onleft>
+          <ondown>98302</ondown>
+          <onright>98301</onright>
+          <posX>445</posX>
+          <posY>475</posY>
+          <width>600</width>
+          <height>220</height>
+          <thumbWidth>140</thumbWidth>
+          <thumbHeight>210</thumbHeight>
+          <thumbPosX>25</thumbPosX>
+          <thumbPosY>25</thumbPosY>
+		  <!-- Abstände zwischen den Covers -->
+          <itemWidth>160</itemWidth>
+          <!-- Abstände zwischen den Covers -->
+		  <itemHeight>192</itemHeight>
+          <textureWidth>184</textureWidth>
+          <textureHeight>242</textureHeight>
+          <textYOff>-2000</textYOff>
+          <imageFolderFocus>-</imageFolderFocus>
+          <frame>-</frame>
+          <frameFocus>thumb_focus.png</frameFocus>
+          <background>-</background>
+		  <thumbs flipY="true" mask="latest_added_mask.png"/>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <scrollbarBackground>-</scrollbarBackground>
+          <scrollbarLeft>-</scrollbarLeft>
+          <scrollbarRight>-</scrollbarRight>
+          <scrollbarWidth>717</scrollbarWidth>
+          <scrollbarHeight>8</scrollbarHeight>
+          <scrollbarYOff>375</scrollbarYOff>
+          <keepaspectratio>no</keepaspectratio>
+		  <visible>control.hasfocus(400)</visible>
+        </control>
+      </control>
+      <control>
+        <description>Trending Shows</description>
+        <type>facadeview</type>
+        <id>98301</id>
+	    <visible>control.hasfocus(400)</visible>
+        <control>
+          <type>filmstrip</type>
+          <dimColor>ffffffff</dimColor>
+          <id>98301</id>
+          <onup>98301</onup>
+          <onleft>98302</onleft>
+          <onright>98301</onright>
+          <posX>977</posX>
+          <posY>475</posY>
+          <width>500</width>
+          <height>220</height>
+          <thumbWidth>140</thumbWidth>
+          <thumbHeight>210</thumbHeight>
+          <thumbPosX>25</thumbPosX>
+          <thumbPosY>25</thumbPosY>
+		  <!-- Abstände zwischen den Covers -->
+          <itemWidth>160</itemWidth>
+          <!-- Abstände zwischen den Covers -->
+          <itemHeight>192</itemHeight>
+          <textureWidth>184</textureWidth>
+          <textureHeight>242</textureHeight>
+          <textYOff>-2000</textYOff>
+          <imageFolderFocus>-</imageFolderFocus>
+          <frame>-</frame>
+          <frameFocus>thumb_focus.png</frameFocus>
+          <background>-</background>
+          <thumbs flipY="true" mask="latest_added_mask.png"/>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <scrollbarBackground>-</scrollbarBackground>
+          <scrollbarLeft>-</scrollbarLeft>
+          <scrollbarRight>-</scrollbarRight>
+          <scrollbarWidth>717</scrollbarWidth>
+          <scrollbarHeight>8</scrollbarHeight>
+          <scrollbarYOff>375</scrollbarYOff>
+          <keepaspectratio>no</keepaspectratio>
+          <visible>control.hasfocus(400)</visible>
+        </control>
+      </control>
+      <!--            :: Movie Titles ::            -->
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>87</posX>
+        <posY>575</posY>
+        <width>355</width>
+        <label>#Trakt.Movie.0.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>87</posX>
+        <posY>613</posY>
+        <width>355</width>
+        <label>#Trakt.Movie.1.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>87</posX>
+        <posY>651</posY>
+        <width>355</width>
+        <label>#Trakt.Movie.2.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+      <!--            :: Series Titles ::            -->
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>1493</posX>
+        <posY>575</posY>
+        <width>355</width>
+        <label>#Trakt.Show.0.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>1493</posX>
+        <posY>613</posY>
+        <width>355</width>
+        <label>#Trakt.Show.1.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+      <control>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posX>1493</posX>
+        <posY>651</posY>
+        <width>355</width>
+        <label>#Trakt.Show.2.Title</label>
+		<font>TitanLight10</font>
+		<scrollStartDelaySec>1</scrollStartDelaySec>
+      </control>
+    </control>
+  </controls>
+</window>

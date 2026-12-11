@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<defaultcontrol>6</defaultcontrol>
+<controls>
+<!--            :: MAIN DETAILS ::            -->
+<!-- DUMMY BUTTONS -->
+<control>
+<description>Description</description>
+<type>button</type>
+<id>10001</id>
+<posX>-2000</posX>
+<posY>294</posY>
+<width>10</width>
+<height>10</height>
+<onup>10001</onup>
+<ondown>10001</ondown>
+<onleft>6</onleft>
+<onright>10002</onright>
+<label>-</label>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<visible></visible>
+</control>
+<control>
+<description>Images</description>
+<type>button</type>
+<id>10002</id>
+<posX>-2000</posX>
+<posY>294</posY>
+<width>10</width>
+<height>10</height>
+<onup>10002</onup>
+<ondown>10002</ondown>
+<onleft>10001</onleft>
+<onright>6</onright>
+<label>-</label>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<visible></visible>
+</control>
+<control>
+<description>Fanart</description>
+<type>button</type>
+<id>10003</id>
+<posX>-2000</posX>
+<posY>294</posY>
+<width>10</width>
+<height>10</height>
+<onup>10003</onup>
+<ondown>10003</ondown>
+<onleft>10002</onleft>
+<onright>6</onright>
+<label>-</label>
+<textureFocus>-</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<visible></visible>
+</control>
+<!-- Tabs -->
+<control>
+<description>arrow left</description>
+<type>image</type>
+<id>0</id>
+<posX>88</posX>
+<posY>1000</posY>
+<width>18</width>
+<height>28</height>
+<texture>details_arrow_left.png</texture>
+<visible>!Control.IsVisible(50)+ !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>arrow right</description>
+<type>image</type>
+<id>0</id>
+<posX>1816</posX>
+<posY>1000</posY>
+<width>18</width>
+<height>28</height>
+<texture>details_arrow_right.png</texture>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Summary label</description>
+<type>label</type>
+<id>0</id>
+<posX>706</posX>
+<posY>1017</posY>
+<width>490</width>
+<font>fontB11</font>
+<align>center</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.summary.Label</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(6)  + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Summary label left</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>left</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.summary.Label</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10001) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Summary label right</description>
+<type>label</type>
+<id>0</id>
+<posX>1768</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>right</align>
+<textcolor>ff000000</textcolor>
+<label>#SkinTranslation.Translations.summary.Label</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Description label</description>
+<type>label</type>
+<id>0</id>
+<posX>706</posX>
+<posY>1017</posY>
+<width>490</width>
+<font>fontB11</font>
+<align>center</align>
+<textcolor>ff000000</textcolor>
+<label>207</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10001) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Description label right</description>
+<type>label</type>
+<id>0</id>
+<posX>1786</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>right</align>
+<textcolor>ff000000</textcolor>
+<label>#(string.rtrim(L(202),' :'))</label>
+<visible>!Control.IsVisible(50)  + Control.HasFocus(6) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Description label left</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>left</align>
+<textcolor>ff000000</textcolor>
+<label>#(string.rtrim(L(202),' :'))</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Image/Goodmerge label</description>
+<type>label</type>
+<id>0</id>
+<posX>706</posX>
+<posY>1017</posY>
+<width>490</width>
+<font>fontB11</font>
+<align>center</align>
+<textcolor>ff000000</textcolor>
+<label>1</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Image/Goodmerge right</description>
+<type>label</type>
+<id>0</id>
+<posX>1786</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>right</align>
+<textcolor>ff000000</textcolor>
+<label>Images</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(10001) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Fanart label left</description>
+<type>label</type>
+<id>0</id>
+<posX>132</posX>
+<posY>1000</posY>
+<width>490</width>
+<font>TitanLight11</font>
+<align>left</align>
+<textcolor>ff000000</textcolor>
+<label>Fanart</label>
+<visible>!Control.IsVisible(50) + Control.HasFocus(6) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!-- Buttons -->
+<control>
+<description>PLAY Button</description>
+<type>button</type>
+<posX>706</posX>
+<posY>888</posY>
+<id>6</id>
+<label>-</label>
+<onup>6</onup>
+<ondown>6</ondown>
+<onleft>10003</onleft>
+<onright>10001</onright>
+<width>58</width>
+<height>59</height>
+<textureFocus>movie_details_play_focus.png</textureFocus>
+<textureNoFocus>movie_details_play_nofocus.png</textureNoFocus>
+<visible allowhiddenfocus="true">!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!-- Summary labels -->
+<control>
+<description>Poster shadow</description>
+<type>image</type>
+<id>1</id>
+<posX>105</posX>
+<posY>346</posY>
+<width>429</width>
+<height>613</height>
+<texture>list_poster_shadow.png</texture>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Cover Art</description>
+<type>image</type>
+<id>60</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>379</width>
+<height>563</height>
+<texture>#Emulators2.CurrentItem.coverpath</texture>
+<visible>string.equals(#skin.enable.rounded.edges,False) + !Control.IsVisible(50) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="fade" time="250">visible</animation>
+</control>
+<control>
+<description>Cover Art</description>
+<type>image</type>
+<id>60</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>379</width>
+<height>563</height>
+<texture mask="listview_thumb_mask.png">#Emulators2.CurrentItem.coverpath</texture>
+<visible>string.equals(#skin.enable.rounded.edges,True) + !Control.IsVisible(50) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="fade" time="250">visible</animation>
+</control>
+<control>
+<description>Favorite Icon</description>
+<type>image</type>
+<id>0</id>
+<posX>75</posX>
+<posY>313</posY>
+<width>100</width>
+<height>100</height>
+<texture>Star-Favorite_big.png</texture>
+<visible>[!Control.IsVisible(50) + string.contains(#Emulators2.CurrentItem.favourite,yes) + !control.hasfocus(10003)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="fade" time="250">visible</animation>
+</control>
+<control Style="detailsTitle">
+<description>Game Title</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>568</posX>
+<posY>352</posY>
+<label>#Emulators2.CurrentItem.title</label>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Publisher Label</description>
+<type>label</type>
+<label>#Emulators2.Label.developer</label>
+<id>0</id>
+<posX>568</posX>
+<posY>432</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Year</description>
+<type>label</type>
+<label>#Emulators2.CurrentItem.company</label>
+<id>0</id>
+<posX>820</posX>
+<posY>432</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Year Label</description>
+<type>label</type>
+<label>#Emulators2.Label.year</label>
+<id>0</id>
+<posX>568</posX>
+<posY>478</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Year Value</description>
+<type>label</type>
+<label>#Emulators2.CurrentItem.year</label>
+<id>0</id>
+<posX>820</posX>
+<posY>478</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Genre Label</description>
+<type>label</type>
+<label>#Emulators2.Label.genre</label>
+<id>0</id>
+<posX>568</posX>
+<posY>516</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Genre</description>
+<type>fadelabel</type>
+<label>#Emulators2.CurrentItem.genre</label>
+<id>0</id>
+<posX>820</posX>
+<posY>516</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<description>Last Played Label</description>
+<type>label</type>
+<label>#Emulators2.Label.lastplayed</label>
+<id>0</id>
+<posX>568</posX>
+<posY>558</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<description>Last Played Value</description>
+<type>fadelabel</type>
+<label>#Emulators2.CurrentItem.latestplaydate - #Emulators2.CurrentItem.latestplaytime</label>
+<id>0</id>
+<posX>820</posX>
+<posY>558</posY>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="textBoxDetails">
+<type>textboxscrollup</type>
+<description>Summary (list)</description>
+<id>1025</id>
+<posX>568</posX>
+<posY>625</posY>
+<height>210</height>
+<label>#Emulators2.CurrentItem.description</label>
+<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+<onleft>1026</onleft>
+<onright>1026</onright>
+<onup>1026</onup>
+<ondown>1026</ondown>
+<lineSpacing>0.92</lineSpacing>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001) + !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>frame</description>
+<type>image</type>
+<id>0</id>
+<posX>795</posX>
+<posY>881</posY>
+<width>1041</width>
+<height>73</height>
+<texture>movie_detail_frame.png</texture>
+<visible>!Control.IsVisible(50)+ !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<type>imagelist</type>
+<id>0</id>
+<posX>896</posX>
+<posY>903</posY>
+<width>315</width>
+<height>29</height>
+<textureWidth>32</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblack.png</subitem>
+<subitem>starblue.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>10</imagesToDraw>
+<percentage>#Emulators2.CurrentItem.grade</percentage>
+<visible>!Control.IsVisible(50)+ !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control Style="InfoLabel">
+<description>Score</description>
+<type>label</type>
+<label>#Emulators2.CurrentItem.grade</label>
+<id>0</id>
+<posX>1275</posX>
+<posY>897</posY>
+<width>185</width>
+<align>right</align>
+<font>fontB14</font>
+<visible>!Control.IsVisible(50) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!-- Description -->
+<control Style="textBoxDetails">
+<description>Description</description>
+<type>textboxscrollup</type>
+<id>0</id>
+<posX>568</posX>
+<posY>432</posY>
+<height>525</height>
+<font>TitanLight14</font>
+<lineSpacing>0.90</lineSpacing>
+<label>#Emulators2.CurrentItem.description</label>
+<visible>Control.HasFocus(10001)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!-- Fanart -->
+<control>
+<description>Info Bar</description>
+<type>image</type>
+<id>0</id>
+<width>1820</width>
+<height>84</height>
+<posX>52</posX>
+<posY>958</posY>
+<texture>info_bar.png</texture>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<type>imagelist</type>
+<id>1</id>
+<posX>87</posX>
+<posY>1000</posY>
+<width>315</width>
+<height>29</height>
+<textureWidth>32</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblue2.png</subitem>
+<subitem>starblack2.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>10</imagesToDraw>
+<percentage>#Emulators2.CurrentItem.grade</percentage>
+<visible>Control.HasFocus(10003)</visible>2
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>	
+</control>
+<control Style="smallTitle">
+<type>fadelabel</type>
+<description>Title (Fanart View)</description>
+<id>1</id>
+<posX>510</posX>
+<posY>1017</posY>
+<label>#Emulators2.CurrentItem.title</label>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<type>label</type>
+<description>Year and Category (Fanart View)</description>
+<id>1</id>
+<posX>1830</posX>
+<posY>1000</posY>
+<width>475</width>
+<font>TitanLight12</font>
+<align>right</align>
+<textcolor>FF000000</textcolor>
+<label>#Emulators2.CurrentItem.year - #Emulators2.CurrentItem.genre</label>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<control>
+<description>Rating Value</description>
+<type>label</type>
+<id>0</id>
+<posX>419</posX>
+<posY>997</posY>
+<label>#Emulators2.CurrentItem.grade / 10</label>
+<font>fontB12</font>
+<textcolor>000000</textcolor>
+<visible>Control.HasFocus(10003)</visible>
+<animation effect="fade" time="400">Visible</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+</control>
+<!--Images/ Goodmerge List-->
+<control>
+<description>Title Screen</description>
+<type>image</type>
+<id>603</id>
+<posX>568</posX>
+<posY>447</posY>
+<width>340</width>
+<height>240</height>
+<texture>#Emulators2.CurrentItem.titlescreenpath</texture>
+<visible>control.hasfocus(10002)</visible>
+<animation effect="fade" time="250" delay="0">WindowClose</animation>
+<animation effect="fade" time="250" reversible="false">visible</animation>
+</control>
+<control>
+<description>Ingame Screen</description>
+<type>image</type>
+<id>604</id>
+<posX>568</posX>
+<posY>710</posY>
+<width>340</width>
+<height>240</height>
+<texture>#Emulators2.CurrentItem.ingamescreenpath</texture>
+<visible>control.hasfocus(10002)</visible>
+<animation effect="fade" time="250" delay="0">WindowClose</animation>
+<animation effect="fade" time="250" reversible="false">visible</animation>
+</control>
+<control>
+<keepaspectratio>yes</keepaspectratio>
+<description>Back Cover</description>
+<type>image</type>
+<id>602</id>
+<posX>940</posX>
+<posY>447</posY>
+<width>340</width>
+<height>240</height>
+<align>center</align>
+<valign>middle</valign>
+<texture>#Emulators2.CurrentItem.backcoverpath</texture>
+<visible>control.hasfocus(10002)</visible>
+<animation effect="fade" time="250" delay="0">WindowClose</animation>
+<animation effect="fade" time="250" reversible="false">visible</animation>
+</control>
+<control>
+<visible>!control.hasfocus(50)+string.equals(#Emulators2.CurrentItem.goodmerge,yes) + control.hasfocus(10002)</visible>
+<description>Goodmerge List</description>
+<type>listcontrol</type>
+<id>51</id>
+<width>350</width>
+<posX>1500</posX>
+<posY>447</posY>
+<height>503</height>
+<onup>10002</onup>
+<ondown>10002</ondown>
+<onleft>10001</onleft>
+<onright>6</onright>
+<textXOff>-30</textXOff>
+<textXOff2>0</textXOff2>
+<spinWidth>46</spinWidth>
+<spinHeight>33</spinHeight>
+<spinPosX>1113</spinPosX>
+<spinPosY>632</spinPosY>
+<spinAlign>Right</spinAlign>
+<spinColor>ffffffff</spinColor>
+<spinCanFocus>no</spinCanFocus>
+<scrollOffset>1</scrollOffset>
+<animation effect="fade" time="250" delay="0">WindowClose</animation>
+<animation effect="fade" time="250" reversible="false">visible</animation>
+</control>
+</controls>
+</window>

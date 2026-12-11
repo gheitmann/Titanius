@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<!-- Technical Details -->
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>364</posY>
+<width>325</width>
+<label>#(L(157)) #(L(289)):</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>364</posY>
+<width>500</width>
+<label>#MovingPictures.LocalMedia.videocodec</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>396</posY>
+<label>169</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>396</posY>
+<width>500</width>
+<label>#MovingPictures.LocalMedia.videoresolution     (#MovingPictures.LocalMedia.videowidth × #MovingPictures.LocalMedia.videoheight)</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>428</posY>
+<label>#(L(6004)):</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>428</posY>
+<label>#MovingPictures.LocalMedia.videoaspectratio</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>460</posY>
+<label>174</label>
+<label>#(L(300010)):</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>460</posY>
+<label>#MovingPictures.LocalMedia.videoframerate fps</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>493</posY>
+<label>#SkinTranslation.Translations.video.bitrate.Label</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>493</posY>
+<label>#MovingPictures.LocalMedia.videobitrate.localized</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>541</posY>
+<label>#(L(292)) #(L(289)):</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>541</posY>
+<label>#MovingPictures.LocalMedia.audiocodec</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>573</posY>
+<label>337</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>573</posY>
+<label>#MovingPictures.LocalMedia.audiochannels</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>605</posY>
+<label>#SkinTranslation.Translations.audio.bitrate.Label</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>605</posY>
+<label>#MovingPictures.LocalMedia.audiobitrate.localized</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>653</posY>
+<label>#SkinTranslation.Translations.release.date.Label</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>653</posY>
+<label>#MovingPictures.SelectedMovie.release_date.localized.long</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>685</posY>
+<width>325</width>
+<label>#SkinTranslation.Translations.date.added.Label</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>685</posY>
+<label>#MovingPictures.SelectedMovie.date_added.localized.long</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>732</posY>
+<label>#(L(363)) #(L(289)):</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>732</posY>
+<label>#MovingPictures.LocalMedia.filesize.localized</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>fadelabel</type>
+<id>1</id>
+<posX>1450</posX>
+<posY>732</posY>
+<label>(#DriveFreeSpace.D.AvailableSpace.Data #(L(156)))</label>
+<width>400</width>
+<visible>Control.HasFocus(10002) + plugin.isenabled(DriveFreeSpace)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>764</posY>
+<label>#(L(864)):</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>764</posY>
+<label>#MovingPictures.LocalMedia.videoformat</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1070</posX>
+<posY>796</posY>
+<label>1278</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>1350</posX>
+<posY>796</posY>
+<label>#MovingPictures.UserMovieSettings.watched (#MovingPictures.SelectedMovie.LastWatched)</label>
+<width>500</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>585</posX>
+<posY>861</posY>
+<label>#SkinTranslation.Translations.global.search.Searchphrase.Label</label>
+<width>325</width>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoValueDetails">
+<type>fadelabel</type>
+<id>1</id>
+<posX>770</posX>
+<posY>861</posY>
+<width>1070</width>
+<label>#MovingPictures.SelectedMovie.plotkeywords</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- Source/Path -->
+<control Style="InfoLabelDetails">
+<type>label</type>
+<id>1</id>
+<posX>585</posX>
+<posY>893</posY>
+<label>Info URL:</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>fadelabel</type>
+<id>1</id>
+<posX>770</posX>
+<posY>893</posY>
+<width>1070</width>
+<font>TitanLight12</font>
+<textcolor>FFffffff</textcolor>
+<label>#MovingPictures.SelectedMovie.details_url : (#MovingPictures.SelectedMovie.primary_source)</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control Style="InfoLabelDetails">
+<type>label</type>
+<id>1</id>
+<posX>585</posX>
+<posY>925</posY>
+<label>#(L(363)) #(L(300058)):</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>fadelabel</type>
+<id>1</id>
+<posX>770</posX>
+<posY>925</posY>
+<width>1070</width>
+<font>TitanLight12</font>
+<textcolor>FFffffff</textcolor>
+<label>#MovingPictures.LocalMedia.fullpath</label>
+<visible>Control.HasFocus(10002)</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

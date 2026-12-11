@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="booleansettings">
+    <entry name="#skin.background.useHover">False</entry>
+    <entry name="#skin.tvguide.usecolorsforbuttons">False</entry>
+    <entry name="#skin.enable.latest.myVideo">True</entry>
+    <entry name="#skin.enable.latest.MovingPictures">True</entry>
+    <entry name="#skin.enable.latest.Series">True</entry>
+    <entry name="#skin.enable.animated.background">True</entry>
+    <entry name="#skin.enable.background.overlay">True</entry>
+    <entry name="#skin.enable.background.panel">True</entry>
+    <entry name="#skin.enable.Alternative.NowPlaying.overlay">True</entry>
+    <entry name="#skin.enable.submenu.MovingPictures">True</entry>
+    <entry name="#skin.enable.MovingPictures.category.images">True</entry>
+    <entry name="#skin.enable.Play.Icon">True</entry>
+    <entry name="#skin.enable.submenu.Music">True</entry>
+    <entry name="#skin.enable.submenu.TV">True</entry>
+    <entry name="#skin.enable.submenu.OnlineVideos">False</entry>
+    <entry name="#skin.enable.clearArt">True</entry>
+    <entry name="#skin.enable.latest.myFilms">False</entry>
+    <entry name="#skin.enable.latest.Music">True</entry>
+    <entry name="#skin.enable.latest.Weather">True</entry>
+    <entry name="#skin.tvguide.showgenrekey">False</entry>
+    <entry name="#skin.tvguide.usecolorsforgenre">False</entry>
+    <entry name="#skin.tvguide.useborderhighlight">True</entry>
+    <entry name="#skin.enable.Homepage.Indicator">True</entry>
+    <entry name="#skin.enable.Hovers">True</entry>
+    <entry name="#skin.enable.background.overlay.plugins">True</entry>
+    <entry name="#skin.enable.submenu.browsetheweb">False</entry>
+    <entry name="#skin.enable.submenu.series">False</entry>
+    <entry name="#skin.enable.submenu.trakt">False</entry>
+    <entry name="#skin.enable.latest.Pictures">True</entry>
+    <entry name="#skin.enable.CD Art">True</entry>
+    <entry name="#skin.enable.ClearLogo">True</entry>
+    <entry name="#skin.enable.ClearArt">True</entry>
+    <entry name="#skin.enable.music.banner">True</entry>
+    <entry name="#skin.enable.latest.MyFilms">False</entry>
+    <entry name="#skin.enable.moving.buttons">True</entry>
+    <entry name="#skin.enable.rounded.edges">True</entry>
+    <entry name="#skin.enable.slide.animation">True</entry>
+    <entry name="#skin.enable.recording.thumb">False</entry>
+    <entry name="#skin.enable.episode.thumb">True</entry>
+  </section>
+  <section name="stringsettings">
+    <entry name="#skin.basichome.moviePlugin">Moving Pictures</entry>
+    <entry name="#skin.mymusic.info">ArtistInfo</entry>
+    <entry name="#skin.tvguide.rows"> 7</entry>
+    <entry name="#skin.layout.movingpictures.thumbview">default</entry>
+    <entry name="#skin.layout.movingpictures.details">default</entry>
+    <entry name="#skin.layout.tvseries.widebanner">default</entry>
+    <entry name="#plugin.movingpictures.categories">Alle films,Onbekeken films,Recent toegevoegde films,Genres,Classificatie,Jaar,Begint met</entry>
+    <entry name="#plugin.tvseries.categories">Alle,Favorieten,Online favorieten,Onbekeken,Kanalen,Genres,Inhoudswaardering,Weergave tags,Laatste,Recent toegevoegd</entry>
+    <entry name="#skin.basichome.background">default</entry>
+    <entry name="#colon">:</entry>
+    <entry name="#skin.mini.tvguide.rows"> 8</entry>
+  </section>
+  <section name="theme">
+    <entry name="name">Skin default</entry>
+  </section>
+  <section name="tvguidecolors">
+    <entry name="guidecolorchannelbutton">FF404040</entry>
+    <entry name="guidecolorchannelbuttonselected">FF00B9FF</entry>
+    <entry name="guidecolorgroupbutton">FF404040</entry>
+    <entry name="guidecolorgroupbuttonselected">FF00ADFF</entry>
+    <entry name="guidecolorprogramselected">FF00B9FF</entry>
+    <entry name="guidecolorprogramended">FF323232</entry>
+    <entry name="guidecolorborderhighlight">FF00B7FF</entry>
+    <entry name="defaultgenre">FFC0C0C0,FF353535</entry>
+    <entry name="genre0">FF18D22E,FF18D22E</entry>
+    <entry name="genre1">FFFF69B4,FFFF69B4</entry>
+    <entry name="genre2">FFFA1919,FFFA1919</entry>
+    <entry name="genre3">FF800000,FF800000</entry>
+    <entry name="genre4">FF2169EE,FF2169EE</entry>
+    <entry name="genre5">FFFFD700,FFFFD700</entry>
+    <entry name="genre6">FF006400,FF006400</entry>
+  </section>
+</profile>

@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>35</id>
+<defaultcontrol>4</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<disabletopbar>no</disabletopbar>
+<define>#useRandomGamesUserFanart:Yes</define>
+<define>#useRandomMoviesUserFanart:Yes</define>
+<define>#useRandomMoviesScraperFanart:Yes</define>
+<define>#useRandomMovingPicturesFanart:Yes</define>
+<define>#useRandomMusicUserFanart:Yes</define>
+<define>#useRandomMusicScraperFanart:Yes</define>
+<define>#useRandomPicturesUserFanart:Yes</define>
+<define>#useRandomPluginsUserFanart:Yes</define>
+<define>#useRandomScoreCenterUserFanart:Yes</define>
+<define>#useRandomTVUserFanart:Yes</define>
+<define>#useRandomTVSeriesFanart:Yes</define>
+<define>#header.label:2143</define>
+<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+<controls>
+<control>
+<description>DEFAULT BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<include condition="#(eq(#skin.basichome.background,'default'))">BasicHome.BackgroundSelected.xml</include>
+<include condition="#(eq(#skin.basichome.background,'FanartHandler'))">BasicHome.FanartSelected.xml</include>
+<include condition="#(eq(#skin.enable.background.overlay,'True'))">BasicHome.BackgroundSelected.overlay.xml</include>
+<include condition="#(eq(#skin.enable.background.panel,'True'))">BasicHome.Background.panel..xml</include>
+<control>
+<description>Overlay</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>493</height>
+<texture>Basichome_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<import>include.BasicHomeButton.TV.xml</import>
+<import>include.BasicHomeButton.Music.xml</import>
+<include condition="#(eq(#skin.basichome.moviePlugin,'MyVideo'))">include.BasicHomeButton.myvideo.xml</include>
+<include condition="#(eq(#skin.basichome.moviePlugin,'Moving Pictures'))">include.BasicHomeButton.movingpictures.xml</include>
+<include condition="#(eq(#skin.basichome.moviePlugin,'MyFilms'))">include.BasicHomeButton.myfilms.xml</include>
+<include condition="#(   and(    and(   not(plugin.isenabled('World Weather')),not(plugin.isenabled('World Weather Lite'))   )))">include.BasicHomeButton.worldweather.dummy.xml</include>
+<include condition="#(and(plugin.isenabled('InfoService'),plugin.isenabled('World News')))">include.BasicHomeButton.WorldNews.xml</include>
+<include condition="#(and(not(plugin.isenabled('World News')),plugin.isenabled('InfoService')))">include.BasicHomeButton.infoservice.xml</include>
+<include condition="#(and(plugin.isenabled('World News'),not(plugin.isenabled('InfoService'))))">include.BasicHomeButton.WorldNews.xml</include>
+<include condition="#(   and(    and(   not(plugin.isenabled('InfoService')),not(plugin.isenabled('World News'))   )))">include.BasicHomeButton.infoservice.dummy.xml</include>
+<include condition="#(plugin.isenabled('BrowseTheWeb'))">include.BasicHomeButton.browsetheweb.xml</include>
+<include condition="#(not(plugin.isenabled('BrowseTheWeb')))">include.BasicHomeButton.browsetheweb.dummy.xml</include>
+<include condition="#(plugin.isenabled('Extensions'))">include.BasicHomeButton.extensions.xml</include>
+<include condition="#(not(plugin.isenabled('Extensions')))">include.BasicHomeButton.extensions.dummy.xml</include>
+<include condition="#(plugin.isenabled('Emulators 2'))">include.BasicHomeButton.Emulators2.xml</include>
+<include condition="#(not(plugin.isenabled('Emulators 2')))">include.BasicHomeButton.Pictures.xml</include>
+<include condition="#(plugin.isenabled('Trakt'))">include.BasicHomeButton.trakt.xml</include>
+<include condition="#(not(plugin.isenabled('Trakt')))">include.BasicHomeButton.Trakt.dummy.xml</include>
+<include condition="#(not(plugin.isenabled('OnlineVideos')))">include.BasicHomeButton.Radio.xml</include>
+<include condition="#(plugin.isenabled('OnlineVideos'))">include.BasicHomeButton.onlinevideos.xml</include>
+<include condition="#(plugin.isenabled('MP-TV Series'))">include.BasicHomeButton.tvseries.xml</include>
+<include condition="#(not(plugin.isenabled('MP-TV Series')))">include.BasicHomeButton.tvseries.dummy.xml</include>
+<include condition="#(and(plugin.isenabled('World Weather'),plugin.isenabled('World Weather Lite')))">include.BasicHomeButton.worldweather.xml</include>
+<include condition="#(and(not(plugin.isenabled('World Weather')),plugin.isenabled('World Weather Lite')))">include.BasicHomeButton.worldweatherlite.xml</include>
+<include condition="#(and(plugin.isenabled('World Weather'),not(plugin.isenabled('World Weather Lite'))))">include.BasicHomeButton.worldweather.xml</include>
+<include condition="#(plugin.isenabled('My Score Center'))">include.BasicHomeButton.Scorecenter.xml</include>
+<include condition="#(not(plugin.isenabled('My Score Center')))">include.BasicHomeButton.Plugins.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestMusicFacade.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestMovingPicturesFacade.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestMyVideosFacade.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestMyFilmsFacade.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestPicturesFacade.xml</include>
+<include condition="#(plugin.isenabled('Latest Media Handler'))">BasicHome.LatestSeriesFacade.xml</include>
+<import>BasicHome.weather.xml</import>
+<import>BasicHome.submenus.xml</import>
+<import>BasicHome.LatestMovingPictures.xml</import>
+<import>BasicHome.LatestMyVideos.xml</import>
+<import>BasicHome.LatestMyFilms.xml</import>
+<import>BasicHome.LatestSeries.xml</import>
+<import>BasicHome.LatestMusic.xml</import>
+<import>BasicHome.LatestPictures.xml</import>
+<control>
+<description>BasicHome DUMMY</description>
+<type>button</type>
+<id>919199970</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>0</width>
+<height>0</height>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<onright>4</onright>
+<visible>plugin.isenabled(dummy)</visible>
+</control>
+<control>
+<description>BasicHome DUMMY</description>
+<type>button</type>
+<id>919199910</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>0</width>
+<height>0</height>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<onleft>4</onleft>
+<visible>plugin.isenabled(dummy)</visible>
+</control>
+<control>
+<description>BasicHome DUMMY</description>
+<type>button</type>
+<id>919198710</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>0</width>
+<height>0</height>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<onleft>4</onleft>
+<visible>plugin.isenabled(dummy)</visible>
+</control>
+<control>
+<description>BasicHome DUMMY</description>
+<type>button</type>
+<id>919199710</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>0</width>
+<height>0</height>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<onright>5</onright>
+<visible>plugin.isenabled(dummy)</visible>
+</control>
+<control>
+<description>BasicHome DUMMY</description>
+<type>button</type>
+<id>919199940</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>0</width>
+<height>0</height>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<onleft>5</onleft>
+<visible>plugin.isenabled(dummy)</visible>
+</control>
+<control>
+<description>exit menu button</description>
+<id>0</id>
+<type>image</type>
+<posX>886</posX>
+<posY>1050</posY>
+<width>149</width>
+<height>30</height>
+<texture>basichome_exitmenu.png</texture>
+<shouldCache>true</shouldCache>
+<visible>!control.isvisible(13) + !control.isvisible(71)</visible>
+<animation effect="slide" start="0,60" end="0,0" tween="quadratic" easing="in" time="250" delay="0">visible</animation>
+<animation effect="slide" start="0,0" end="0,60" tween="quadratic" easing="in" time="250" delay="0">hidden</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Second page indicator</description>
+<id>0</id>
+<type>image</type>
+<posX>1890</posX>
+<posY>529</posY>
+<width>30</width>
+<height>149</height>
+<texture>basichome_nextpage_right.png</texture>
+<shouldCache>true</shouldCache>
+<visible>![control.isvisible(13)|control.isvisible(71)|control.isvisible(91)|control.isvisible(200)|control.isvisible(300)|control.isvisible(400)|control.isvisible(500)|control.isvisible(600)|control.isvisible(700)]</visible>
+<animation effect="slide" start="60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="0">visible</animation>
+<animation effect="slide" start="0,0" end="60,0" tween="quadratic" easing="in" time="250" delay="0">hidden</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>First page indicator</description>
+<id>0</id>
+<type>image</type>
+<posX>0</posX>
+<posY>529</posY>
+<width>30</width>
+<height>149</height>
+<texture>basichome_nextpage_left.png</texture>
+<shouldCache>true</shouldCache>
+<visible>![control.isvisible(13)|control.isvisible(71)|control.isvisible(94)|control.isvisible(2)|control.isvisible(3)|control.isvisible(4)|control.isvisible(5)|control.isvisible(6)|control.isvisible(7)]</visible>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="0">visible</animation>
+<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="0">hidden</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- RSS -->
+<control>
+<description>RSS Background page 1</description>
+<type>image</type>
+<id>19</id>
+<posX>52</posX>
+<posY>958</posY>
+<width>1820</width>
+<height>84</height>
+<texture>BasicHomeSubBG.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="-1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.background.panel,false)+![control.HasFocus(200)|control.HasFocus(300)|control.HasFocus(400)|control.HasFocus(500)|control.HasFocus(600)|control.HasFocus(700)|control.HasFocus(70)|control.HasFocus(71)|control.HasFocus(72)|control.HasFocus(73)|control.HasFocus(74)|control.HasFocus(224)|control.HasFocus(225)|control.HasFocus(229)|control.HasFocus(230)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>RSS Background page 2</description>
+<type>image</type>
+<id>0</id>
+<posX>52</posX>
+<posY>958</posY>
+<width>1820</width>
+<height>84</height>
+<texture>BasicHomeSubBG.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>[control.HasFocus(200)|control.HasFocus(300)|control.HasFocus(400)|control.HasFocus(500)|control.HasFocus(600)|control.HasFocus(700)|control.HasFocus(70)|control.HasFocus(71)|control.HasFocus(72)|control.HasFocus(73)|control.HasFocus(74)|control.HasFocus(224)|control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<include condition="#(and(plugin.isenabled('InfoService'),plugin.isenabled('World News')))">include.RSS.Ticker.WorldNews.xml</include>
+<include condition="#(and(not(plugin.isenabled('World News')),plugin.isenabled('InfoService')))">include.RSS.Ticker.InfoService.xml</include>
+<include condition="#(and(plugin.isenabled('World News'),not(plugin.isenabled('InfoService'))))">include.RSS.Ticker.WorldNews.xml</include>
+<control>
+<description>Pagine Indicator Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>390</posY>
+<width>184</width>
+<height>49</height>
+<texture>page_indicator_background.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)</visible>
+</control>
+<control>
+<description>Home ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>940</posX>
+<posY>397</posY>
+<width>41</width>
+<height>36</height>
+<texture>icon_home_small.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+![player.hasaudio|player.hasvideo]</visible>
+</control>
+<control>
+<description>Home ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>940</posX>
+<posY>397</posY>
+<width>41</width>
+<height>36</height>
+<texture>icon_home_small.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,false)+[player.hasaudio|player.hasvideo]</visible>
+</control>
+<control>
+<description>Page 1 icon</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>390</posY>
+<width>184</width>
+<height>49</height>
+<texture>right_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+![player.hasaudio|player.hasvideo]+![control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)| control.hasfocus(700)| control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>Page 1 icon</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>390</posY>
+<width>184</width>
+<height>49</height>
+<texture>right_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,false)+[player.hasaudio|player.hasvideo]+ ![control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)|control.hasfocus(700)|control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203)]</visible>
+</control>
+<control>
+<description>Page 2 icon</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>390</posY>
+<width>184</width>
+<height>49</height>
+<texture>left_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+![player.hasaudio|player.hasvideo]+[control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)|control.hasfocus(700)|control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>Page 2 icon</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>390</posY>
+<width>184</width>
+<height>49</height>
+<texture>left_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,false)+[player.hasaudio|player.hasvideo]+[control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)|control.hasfocus(700)|control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>Pagine Indicator Background</description>
+<type>image</type>
+<id>0</id>
+<posX>63</posX>
+<posY>115</posY>
+<width>184</width>
+<height>49</height>
+<texture>page_indicator_background.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)+[player.hasaudio|player.hasvideo]+!control.isvisible(91919280)</visible>
+</control>
+<control>
+<description>Home ICON (Now Playing)</description>
+<type>image</type>
+<id>0</id>
+<posX>133</posX>
+<posY>122</posY>
+<width>41</width>
+<height>36</height>
+<texture>icon_home_small.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)+[player.hasaudio|player.hasvideo]+!control.isvisible(91919280)</visible>
+</control>
+<control>
+<description>Page 1 icon (Now Playing)</description>
+<type>image</type>
+<id>0</id>
+<posX>63</posX>
+<posY>115</posY>
+<width>184</width>
+<height>49</height>
+<texture>right_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="500">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)+[player.hasaudio|player.hasvideo]+!control.isvisible(91919280)+![control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)|control.hasfocus(700)|control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.hasfocus(224)|control.hasfocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>Page 2 icon (Now Playing)</description>
+<type>image</type>
+<id>0</id>
+<posX>63</posX>
+<posY>115</posY>
+<width>184</width>
+<height>49</height>
+<texture>left_page.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Homepage.Indicator,true)+string.equals(#skin.enable.Alternative.NowPlaying.overlay,true)+[player.hasaudio|player.hasvideo]+!control.isvisible(91919280)+[control.hasfocus(200)|control.hasfocus(300)|control.hasfocus(400)|control.hasfocus(500)|control.hasfocus(600)|control.hasfocus(700)|control.hasfocus(70)|control.hasfocus(71)|control.hasfocus(72)|control.hasfocus(73)|control.hasfocus(74)|control.hasfocus(224)|control.hasfocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<include condition="#(eq(#skin.enable.Alternative.NowPlaying.overlay,'True'))">common.overlay.basichome.xml</include>
+<include condition="#(eq(#skin.enable.Alternative.NowPlaying.overlay,'False'))">common.overlay.xml</include>
+<import>BasicHome.exitmenu.xml</import>
+<import>BasicHome.exitmenu.page2.xml</import>
+<control>
+<description>MP ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>56</posX>
+<posY>28</posY>
+<width>80</width>
+<height>80</height>
+<texture>MP_logo.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<import>common.time.xml</import>
+<import>common.fanart.scraper.xml</import>
+</controls>
+</window>

@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- German (GER) -->
+<!-- Last Updated: 12th Februari 2014 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- #SkinTranslation.Translations.FIELD.Label -->
+<strings>
+<!-- # -->
+<!-- A -->
+<string Field="all.movies">Alle Filme</string>
+<string Field="all.series">Alle Series</string>
+<string Field="album.info">Album Informationen</string>
+<string Field="artist.info">Künstler Informationen</string>
+<string Field="audio.bitrate">Audio Bitrate:</string>
+<!-- B -->
+<string Field="background.overlay">Hintergrund dimmen</string>
+<string Field="browsetheweb.submenu">Internet</string>
+<string Field="background.panel">Hintergrund Panel</string>
+<string Field="background">Hintergrund:</string>
+<!-- C -->
+<string Field="choose.background">Hintergrund wählen</string>
+<string Field="choose.banner.layout">Auswahl Widebanner Layout: </string>
+<string Field="choose.details.layout">Auswahl Detail Layout: </string>
+<string Field="choose.thumbs.layout">Auswahl ThumbView Layout:</string>
+<string Field="clearart">Clear Art</string>
+<string Field="cd.art">Spinning Disk Image</string>
+<string Field="clear.logo">Clear Logo</string>
+<string Field="music.banner">Music Banners</string>
+<!-- D -->
+<string Field="date.added">Aufgenommen:</string>
+<!-- E -->
+<string Field="enable.slide.animation">Enable slide animation with video playback (the effect may be stuttering when the refresh rate of the movie is lower than your TV)</string>
+<!-- F -->
+<string Field="fanart.scraping">FanArt Download:</string>
+<string Field="file.location">Speicherort der Datei:</string>
+<!-- G -->
+<string Field="games">Spiele</string>
+<string Field="global.search.Searchphrase">Stichwort: </string>
+<!-- H -->
+<string Field="homepage.indicator">Seitenanzeige</string>
+<!-- I -->
+<!-- L -->
+<string Field="lyrics">Liedtext</string>
+<!-- M -->
+<string Field="mail">E-Mail</string>
+<string Field="media.movies">Filme</string>
+<string Field="more.settings">noch mehr skin Einstellungen</string>
+<string Field="movie.detail.layout">Filmdetails anzeigen: </string>
+<string Field="movie.plugin">Filmplugin:</string>
+<string Field="moving.background">Bewegter Hintergrund</string>
+<string Field="moving.buttons">Moving buttons</string>
+<string Field="moving.pictures.category">Filmkategorie anzeigen</string>
+<string Field="music.settings">Musik Einstellungen</string>
+<string Field="music.submenu">Musik Untermenü</string>
+<string Field="my.scorecenter">Sportergebnisse</string>
+<!-- N -->
+<string Field="nowplaying.alternative">Aktuelle Wiedergabe (groß)</string>
+<!-- O -->
+<string Field="onlinevideos">Online Videos</string>
+<string Field="onlinevideos.submenu">Online Videos Untermenü</string>
+<string Field="summary">Zusammenfassung</string>
+<!-- P -->
+<string Field="plugin.options">Plugin Options</string>
+<!-- R -->
+<string Field="recently.added">Vor kurzem hinzugefügt</string>
+<string Field="recently.music">Neue Musik</string>
+<string Field="recently.series">Neue Serien</string>
+<string Field="recently.movies">Neue Filme</string>
+<string Field="recently.pictures">Neue Bilder</string>
+<string Field="recommendations">Empfehlungen</string>
+<string Field="release.date">Erscheinungsdatum:</string>
+<string Field="rounded.edges">Rounded Covers</string>
+<!-- S -->
+<string Field="show.episode.thumbs">Show episode thumbs</string>
+<string Field="show.hovers">Hintergrund anzeigen</string>
+<string Field="show.play.icon">Anzeige "Play"-Symbol</string>
+<string Field="similar.tracks">Ähnliche Titel</string>
+<string Field="submenus">Untermenüs</string>
+<!-- T -->
+<string Field="technical.details">Technische Details</string>
+<string Field="thumbview.layout">Thumbview Layout: </string>
+<string Field="trending">Trend</string>
+<string Field="tv">Fernsehen</string>
+<string Field="tv.recording.thumb">Use TV recording thumb as wallpaper</string>
+<string Field="tv.submenu">TV Untermenü</string>
+<!-- U -->
+<!-- V -->
+<string Field="video.bitrate">Video Bitrate:</string>
+<!-- W -->
+<string Field="4.day.weather.forcast">4 Tage Wettervorhersage</string>
+<string Field="widerbanne.layout">Breite Banner Layout:</string>
+<!-- Y -->
+</strings>
+<!--Checksum:f70d1e78f9bca044674c184689444c51-->

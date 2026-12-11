@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>RSS items page 1</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>56</posX>
+<posY>999</posY>
+<width>1815</width>
+<height>30</height>
+<font>font14</font>
+<label>#infoservice.feed.titles</label>
+<align>center</align>
+<textcolor>99E3FF</textcolor>
+<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)+ ![control.HasFocus(200)|control.HasFocus(300)|control.HasFocus(400)|control.HasFocus(500)|control.HasFocus(600)|control.HasFocus(700)|control.HasFocus(70)|control.HasFocus(71)|control.HasFocus(72)|control.HasFocus(73)|control.HasFocus(74)|control.HasFocus(224)|control.HasFocus(225)|control.HasFocus(229)|control.HasFocus(230)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+<scrollStartDelaySec>0</scrollStartDelaySec>
+ <animation effect="slide" start="-1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="fade" time="250" condition="!control.isvisible(16)">Conditional</animation>
+</control>
+<control>
+<description>RSS items page 2</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>56</posX>
+<posY>999</posY>
+<width>1815</width>
+<height>30</height>
+<font>font14</font>
+<label>#infoservice.feed.titles</label>
+<align>center</align>
+<textcolor>99E3FF</textcolor>
+<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)+[control.HasFocus(200)|control.HasFocus(300)|control.HasFocus(400)|control.HasFocus(500)|control.HasFocus(600)|control.HasFocus(700)|control.HasFocus(70)|control.HasFocus(71)|control.HasFocus(72)|control.HasFocus(73)|control.HasFocus(74)|control.HasFocus(224)|control.HasFocus(229)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+<scrollStartDelaySec>0</scrollStartDelaySec>
+ <animation effect="slide" start="1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<animation effect="fade" time="250" condition="!control.isvisible(73)">Conditional</animation>
+</control>
+</controls>
+</window>

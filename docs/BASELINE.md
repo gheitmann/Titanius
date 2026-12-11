@@ -1,0 +1,56 @@
+# Baseline: TITANIUS 1.7.0.0 in MediaPortal 1.39
+
+Messung am 11.12.2026 im isolierten x64-Testclient
+(`…\Testmedien\MediaPortal\runtime-test`, eigenes `MediaPortalDirs.xml`).
+Nichts davon berührt die echte Installation; die Testkonfiguration wurde
+anschließend auf den vorherigen Skin zurückgestellt.
+
+## Aufbau
+
+1. `tree/skin/TITANIUS` → `runtime-test\Data\Skin\TITANIUS`
+2. `Data\Config\MediaPortal.xml`: `skin/name = TITANIUS`, `startbasichome = yes`,
+   `lastactivemodule = 35` (BasicHome). Backup: `MediaPortal.xml.bak-titanius`.
+3. `Data\Cache\TITANIUS` gelöscht, Client mit `/windowed` gestartet, 90 s gewartet.
+4. Fenstertitel geprüft, Log ausgewertet, Client per `CloseMainWindow()` beendet.
+
+## Ergebnis
+
+Der Skin **lädt und startet**: Fenstertitel „MediaPortal - Basic home“,
+Logzeile `Main: Skin is TITANIUS using theme Skin default`, 525 XML ohne
+Parse-Fehler, TexturePacker baut den Cache.
+
+Damit ist belegt: 1.39 blockiert den Skin nicht vollständig — die Schäden sind
+punktuell, aber eindeutig messbar.
+
+### Fehlende Pflicht-Controls (`GUIWindow:OnWindowLoaded`)
+
+| Fenster | fehlende Control-IDs | Treffer im Log |
+|---|---|---|
+| `videoOverlay.xml` | 0, 1, 2, 3, 4, 5, 6, 7, 8 | 18 |
+| `musicOverlay.xml` | 0–12 | 26 |
+| `MyMusicPlayingNow.xml` | 30, 31, 112, 998, 999 | 10 |
+| `stdKeyboard.xml` | 2 | 2 |
+
+MediaPortal erwartet diese IDs (Fenster-Properties `_videoRectangle`,
+`_videoWindow`, `_labelPlayTime`, …). Fehlen sie, bleiben OSD/Overlay-Bereiche
+leer bzw. ohne Fortschritt/Zeit — der Skin „läuft“, ist aber nicht vollständig.
+
+### Weitere Logbefunde
+
+- `GUIWindowManager: Could not find window 87950` (2×) — Plugin-Fenster ohne
+  Skin-Datei (LatestMediaHandler-Kontext).
+- `GUIFontManager: Font with the name '-' does not exist` (4×) — Skin nutzt `-`
+  als Fontname.
+- `SkinTranslationsPlugin: Starting plugin … Translating skin` — die
+  2011er-DLL läuft in 1.39 noch.
+- TexturePacker-Warnungen „too large to be cached“ sind bei 1080p-Texturen
+  normal und kein Fehler.
+
+### Grenzen dieser Messung
+
+Getestet wurde der Start bis BasicHome. TV, Radio, Musik, Videos, Bilder,
+Einstellungen und Dialoge wurden **nicht** geöffnet; deren Zustand ist nur
+statisch bewertet (siehe `PLAN-1.39.md`, Testmatrix). Der Lauf ist die
+Referenz, gegen die der Port geprüft wird: Nach dem Port darf keine
+`missing control id`-Zeile und kein `Could not find window` für Core-Fenster
+mehr auftreten.

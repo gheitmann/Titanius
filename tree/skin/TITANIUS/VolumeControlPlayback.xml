@@ -1,0 +1,467 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	
+	<controls>
+
+		<!-- *** Volume Control Peak Channel0 *** -->
+		<control>
+			<description>VolumeControl Peak Left Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>413</posX>
+			<posY>185</posY>
+      <width>125</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDevicePeakChannel0Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>400</posX>
+			<posY>140</posY>
+			<width>150</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Peak Channel0 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>400</posX>
+			<posY>135</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDevicePeakChannel0Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Channel0 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>400</posX>
+			<posY>570</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDevicePeakChannel0Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<font>font10bold</font>
+		</control>
+
+		<!-- *** Volume Control Peak Channel1 *** -->
+		<control>
+			<description>VolumeControl Peak Channel1 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>543</posX>
+			<posY>185</posY>
+      <width>125</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDevicePeakChannel1Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>530</posX>
+			<posY>140</posY>
+			<width>150</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Peak Channel1 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>530</posX>
+			<posY>135</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDevicePeakChannel1Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Right Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>530</posX>
+			<posY>570</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDevicePeakChannel1Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<font>font10bold</font>
+		</control>
+
+		<!-- *** Volume Control Level Channel0 *** -->
+		<control>
+			<description>VolumeControl Level Channel0 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>688</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel0Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>675</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel0 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>670</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel0Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel0 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>670</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel0State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel0 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>670</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel0Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+
+		<!-- *** Volume Control Level Channel1 *** -->
+		<control>
+			<description>VolumeControl Level Channel1 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>788</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel1Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>775</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel1 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>770</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel1Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel1 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>770</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel1State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel1 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>770</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel1Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+
+		<!-- *** Volume Control Level Channel2 *** -->
+		<control>
+			<description>VolumeControl Level Channel2 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>888</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel2Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>875</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel2 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>870</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel2Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel2 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>870</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel2State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel2 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>870</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel2Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+
+		<!-- *** Volume Control Level Channel3 *** -->
+		<control>
+			<description>VolumeControl Level Channel3 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>988</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel3Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>975</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel3 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>970</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel3Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel3 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>970</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel3State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel3 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>970</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel3Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+
+		<!-- *** Volume Control Level Channel4 *** -->
+		<control>
+			<description>VolumeControl Level Channel4 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1088</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel4Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>1075</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel4 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1070</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel4Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Mute Channel4 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1070</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel4State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel4 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1070</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel4Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+
+		<!-- *** Volume Control Level Channel5 *** -->
+		<control>
+			<description>VolumeControl Level Channel5 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1188</posX>
+			<posY>185</posY>
+      <width>85</width>
+      <height>365</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel5Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>1175</posX>
+			<posY>140</posY>
+			<width>110</width>
+			<height>450</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_volume.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel5 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1170</posX>
+			<posY>125</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel5Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel5 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1170</posX>
+			<posY>145</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel5State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+
+		<control>
+			<description>VolumeControl Level Channel5 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1170</posX>
+			<posY>570</posY>
+			<width>120</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel5Level</label>
+			<font>font10bold</font>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+
+	</controls>
+</window>

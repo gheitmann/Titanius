@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>90</posX>
+      <posY>330</posY>
+      <width>430</width>
+      <height>620</height>
+      <shouldCache>true</shouldCache>
+      <texture>#OnlineVideos.Details.Poster</texture>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!--            :: INFOS ::           	 -->
+
+    <control Style="InfoLabelDetails">
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <description>Rating Value</description>
+      <type>fadelabel</type>
+      <label>Rating</label>
+      <id>0</id>
+      <posX>565</posX>
+      <posY>330</posY>
+      <width>240</width>
+      <align>left</align>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+    </control>
+
+    <control>
+      <type>image</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <id>0</id>
+      <posX>820</posX>
+      <posY>327</posY>
+      <width>340</width>
+      <height>30</height>
+      <align>left</align>
+      <texture>#OnlineVideos.Details.RatingImagePath</texture>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+    </control>
+
+    <control Style="InfoLabelDetails">
+      <description>Release Date Label</description>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.DateOfRelease.Label</label>
+      <id>0</id>
+      <posX>565</posX>
+      <posY>368</posY>
+      <width>260</width>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoValueSmall">
+      <description>Release Date Value</description>
+      <type>label</type>
+      <label>#OnlineVideos.Details.ReleaseDate</label>
+      <id>0</id>
+      <posX>820</posX>
+      <posY>368</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoLabelDetails">
+      <description>Genre Label</description>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.Genre.Label</label>
+      <id>0</id>
+      <posX>565</posX>
+      <posY>406</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoValueSmall">
+      <description>Genre</description>
+      <type>fadelabel</type>
+      <label>#OnlineVideos.Details.Genres</label>
+      <id>0</id>
+      <posX>820</posX>
+      <posY>406</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoLabelDetails">
+      <description>Actors label</description>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.Actors.Label</label>
+      <id>0</id>
+      <posX>565</posX>
+      <posY>446</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoValueSmall">
+      <description>Actors value</description>
+      <type>fadelabel</type>
+      <label>#OnlineVideos.Details.Actors</label>
+      <id>0</id>
+      <posX>820</posX>
+      <posY>446</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoLabelDetails">
+      <description>Director Label</description>
+      <type>label</type>
+      <label>#OnlineVideos.Translation.Directors.Label</label>
+      <id>0</id>
+      <posX>565</posX>
+      <posY>486</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="InfoValueSmall">
+      <description>Director</description>
+      <type>fadelabel</type>
+      <label>#OnlineVideos.Details.Directors</label>
+      <id>0</id>
+      <posX>820</posX>
+      <posY>486</posY>
+      <width>300</width>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>textboxscrollup</type>
+      <description>Plot value</description>
+      <id>0</id>
+      <posX>568</posX>
+      <posY>592</posY>
+      <width>555</width>
+      <height>330</height>
+      <visible>string.equals(#OnlineVideos.state,details)+string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <label>#OnlineVideos.Details.Plot</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="smallTitle">
+      <description>Title</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>510</posX>
+      <posY>1017</posY>
+      <label>#OnlineVideos.Details.Title</label>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="smallTitle">
+      <description>Buffered label</description>
+      <type>label</type>
+      <label>Buffered #OnlineVideos.buffered%</label>
+      <id>0</id>
+      <posX>1050</posX>
+      <posY>1017</posY>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil,Movie25) + string.equals(#OnlineVideos.IsBuffering, true)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

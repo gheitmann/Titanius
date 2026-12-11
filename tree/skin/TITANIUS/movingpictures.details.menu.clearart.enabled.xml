@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<!--            :: MAIN DETAILS ::            -->
+<control>
+<description>Button group</description>
+<type>group</type>
+<animation effect="fade" time="500" reversible="false">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<posX>620</posX>
+<posY>364</posY>
+<dimColor>ffffffff</dimColor>
+<layout>StackLayout(7, Vertical, true)</layout>
+<visible>[!Control.IsVisible(50)+!Control.IsVisible(51)] + !Control.HasFocus(10005)</visible>
+<control>
+<description>Play Button</description>
+<type>button</type>
+<id>6</id>
+<width>347</width>
+<height>53</height>
+<label>208</label>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<onup>97270</onup>
+<ondown>10001</ondown>
+<textureFocus>myvideos_play_focus.png</textureFocus>
+<textureNoFocus>myvideos_play_nofocus.png</textureNoFocus>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+</control>
+<control>
+<description>Plot</description>
+<type>button</type>
+<id>10001</id>
+<width>347</width>
+<height>53</height>
+<label>207</label>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<onup>6</onup>
+<ondown>10002</ondown>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+</control>
+<control>
+<description>Technical Details</description>
+<type>button</type>
+<id>10002</id>
+<width>347</width>
+<height>53</height>
+<label>#SkinTranslation.Translations.technical.details.Label</label>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<onup>10001</onup>
+<ondown>11899</ondown>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+</control>
+<control>
+<description>Trailer Button</description>
+<id>11899</id>
+<width>347</width>
+<height>53</height>
+<type>button</type>
+<label>5906</label>
+<onup>10002</onup>
+<ondown>11900</ondown>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+<visible>plugin.isenabled(Trailers)</visible>
+</control>
+<control>
+<description>Trailer Button (Online Videos)</description>
+<id>11900</id>
+<width>347</width>
+<height>53</height>
+<type>button</type>
+<hyperlink>4755</hyperlink>
+<hyperlinkParameter>site:YouTube|search:#MovingPictures.SelectedMovie.title #MovingPictures.SelectedMovie.year trailer|return:Locked</hyperlinkParameter>
+<label>5906</label>
+<onup>11899</onup>
+<ondown>10004</ondown>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+<visible>!plugin.isenabled(Trailers) + plugin.isenabled(OnlineVideos)</visible>
+</control>
+<control>
+<description>Subtitle Button</description>
+<id>10004</id>
+<width>347</width>
+<height>53</height>
+<type>button</type>
+<label>287</label>
+<onup>11900</onup>
+<ondown>97270</ondown>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<hyperlink>84623</hyperlink>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+<visible>plugin.isenabled(SubCentral)</visible>
+</control>
+<control>
+<description>Trakt Button</description>
+<type>button</type>
+<id>97270</id>
+<width>347</width>
+<height>53</height>
+<label>Trakt</label>
+<onleft>10005</onleft>
+<onright>10005</onright>
+<onup>10004</onup>
+<ondown>6</ondown>
+<textcolor>FF000000</textcolor>
+<textcolorNoFocus>ffffffff</textcolorNoFocus>
+<visible>plugin.isenabled(Trakt)</visible>
+</control>
+</control>
+</controls>
+</window>

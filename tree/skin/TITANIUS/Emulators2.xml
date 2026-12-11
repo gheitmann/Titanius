@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>7942</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.label:#Emulators2.plugintitle</define>
+<controls>
+<import>Emulators2.dummy.xml</import>
+<control>
+<description>DEFAULT BACKGROUND</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>FanArt Background</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>#Emulators2.CurrentItem.fanartpath</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="300">visible</animation>
+<animation effect="fade" time="300" delay="300">hidden</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(1230)</visible>
+</control>
+<control>
+<description>FanArt Background 2</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>#Emulators2.CurrentItem.fanartpath2</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="300">visible</animation>
+<animation effect="fade" time="300" delay="300">hidden</animation>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(1231)</visible>
+</control>
+<include condition="#(eq(#skin.enable.background.overlay.plugins,'True'))">BasicHome.BackgroundSelected.overlay.xml</include>
+<control>
+<description>background listview</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>fanart_overlay.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Home ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>66</posX>
+<posY>38</posY>
+<width>68</width>
+<height>60</height>
+<texture>icon_emulators.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<import>Emulators2.background.xml</import>
+<!--:::::::::::::::::::::::::::::
+    :: TOP BAR :: TIME :: LOCATION ::
+    ::::::::::::::::::::::::::::::-->
+<import>common.time.xml</import>
+<import>Emulators2.views.xml</import>
+<import>Emulators2.hiddenmenu.xml</import>
+<import>common.overlay.xml</import>
+<import>Emulators2.facade.xml</import>
+<import>Emulators2.details.xml</import>
+<!--::::::::::::::
+    :: SIDE BUTTONS :: (Not visible)
+    ::::::::::::::::::-->
+</controls>
+</window>

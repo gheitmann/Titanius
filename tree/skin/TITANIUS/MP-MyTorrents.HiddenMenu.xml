@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<id>200</id>
+<type>actiongroup</type>
+<description>action menu</description>
+<onexit>208</onexit>
+<buttonX>0</buttonX>
+<buttonY>-130</buttonY>
+<buttonwidth>106</buttonwidth>
+<buttonheight>720</buttonheight>
+<textureFocus></textureFocus>
+<textureNoFocus></textureNoFocus>
+<width>568</width>
+<height>900</height>
+<dimColor>00ffffff</dimColor>
+<!--control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>1</id>
+        <posX>116</posX>
+        <posY>100</posY>
+        <label>924</label>
+        <font>fontB16</font>
+        <textcolor>393939</textcolor>
+        <visible>!Control.HasFocus(208)+Control.IsVisible(208)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+      </control-->
+<control>
+<id>0</id>
+<type>image</type>
+<posY>0</posY>
+<posX>0</posX>
+<width>612</width>
+<height>1074</height>
+<texture>menu_bg.png</texture>
+<defaultControl>202</defaultControl>
+<visible>!Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+</control>
+<control>
+<description>button group</description>
+<type>group</type>
+<posX>53</posX>
+<posY>155</posY>
+<layout>StackLayout</layout>
+<textureNoFocus></textureNoFocus>
+<layout>StackLayout(0, Vertical, true)</layout>
+<visible>!Control.HasFocus(208)+Control.IsVisible(208)</visible>
+<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+<control>
+<description>View Torrents</description>
+<type>button</type>
+<id>202</id>
+<width>499</width>
+<height>69</height>
+<label>14002</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>207</onup>
+<ondown>210</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>Label Filter</description>
+<type>button</type>
+<id>210</id>
+<width>499</width>
+<height>69</height>
+<label>230</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>202</onup>
+<ondown>203</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>Sort By</description>
+<type>button</type>
+<id>203</id>
+<width>499</width>
+<height>69</height>
+<label>96</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>210</onup>
+<ondown>204</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>Search</description>
+<type>button</type>
+<id>204</id>
+<width>499</width>
+<height>69</height>
+<label>137</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>203</onup>
+<ondown>205</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>AutoGrabber</description>
+<type>button</type>
+<id>205</id>
+<width>499</width>
+<height>69</height>
+<label>AutoGrabber</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>204</onup>
+<ondown>206</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>RSS</description>
+<type>button</type>
+<id>206</id>
+<width>499</width>
+<height>69</height>
+<label>RSS</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>205</onup>
+<ondown>207</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>Log</description>
+<type>button</type>
+<id>207</id>
+<width>499</width>
+<height>69</height>
+<label>Log</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>206</onup>
+<ondown>99999</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+<control>
+<description>MPEICONFIGURE:4e2af33d-c719-4478-95f9-231f7ddd3e33</description>
+<type>button</type>
+<id>99999</id>
+<width>499</width>
+<height>69</height>
+<label>5</label>
+<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<onup>207</onup>
+<ondown>202</ondown>
+<onright>208</onright>
+<onleft>208</onleft>
+</control>
+</control>
+</control>
+</controls>
+</window>
+<!--Checksum:7a972dbda8f77f213aeb066daa2a2dfb-->

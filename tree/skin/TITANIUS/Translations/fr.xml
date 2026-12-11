@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English -->
+<!-- Last Updated: 4th Februari 2014 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- #SkinTranslation.Translations.FIELD.Label -->
+<strings>
+<!-- # -->
+<!-- A -->
+<string Field="all.movies">Tous les films</string>
+<string Field="all.series">Toutes les séries</string>
+<string Field="album.info">Informations album</string>
+<string Field="artist.info">Renseignements sur l'artiste</string>
+<string Field="audio.bitrate">Bitrate Audio:</string>
+<!-- B -->
+<string Field="background.overlay">Contexte gradation</string>
+<string Field="browsetheweb.submenu">Internet</string>
+<string Field="background.panel">Panneau de fond</string>
+<string Field="background">Contexte:</string>
+<!-- C -->
+<string Field="choose.background">Choisir l'arrière plan</string>
+<string Field="choose.banner.layout">Choisissez large mise en page de la bannière:</string>
+<string Field="choose.details.layout">Choisissez en détail la mise en page:</string>
+<string Field="choose.thumbs.layout">Choisissez ThumbView mise en page:</string>
+<string Field="clearart">Clear Art</string>
+<string Field="cd.art">Spinning Image du disque</string>
+<string Field="clear.logo">Clear Logo</string>
+<string Field="music.banner">Musique Banners</string>
+<!-- D -->
+<string Field="date.added">Date d'ajout:</string>
+<!-- E -->
+<string Field="enable.slide.animation">Activer l'animation de diapositives avec la lecture vidéo (l'effet peut être bégaiement lorsque le taux du film de rafraîchissement est inférieur à votre TV)</string>
+<!-- F -->
+<string Field="fanart.scraping">Téléchargement FanArt:</string>
+<string Field="file.location">Lieu du dossier:</string>
+<!-- G -->
+<string Field="games">Jeux</string>
+<string Field="global.search.Searchphrase">Mots-clés:</string>
+<!-- H -->
+<string Field="homepage.indicator">Indicateur de page</string>
+<!-- I -->
+<!-- L -->
+<string Field="lyrics">Paroles</string>
+<!-- M -->
+<string Field="mail">Email</string>
+<string Field="media.movies">Films</string>
+<string Field="more.settings">Même plus skinsettings</string>
+<string Field="movie.detail.layout">Détails du film Mise en page:</string>
+<string Field="moving.buttons">Déménagement boutons</string>
+<string Field="movie.plugin">Films plugin:</string>
+<string Field="moving.background">Mouvement de fond</string>
+<string Field="moving.pictures.category">Afficher la catégorie images</string>
+<string Field="music.settings">Music settings</string>
+<string Field="music.submenu">Musique sous-menu</string>
+<string Field="my.scorecenter">Résultats sportifs</string>
+<!-- N -->
+<string Field="nowplaying.alternative">Now Playing (Big)</string>
+<!-- O -->
+<string Field="onlinevideos">Online Videos</string>
+<string Field="onlinevideos.submenu">Online Videos sous-menu</string>
+<string Field="summary">Résumé</string>
+<!-- P -->
+<string Field="plugin.options">Options de plugin</string>
+<!-- R -->
+<string Field="recently.added">Récemment Ajouté</string>
+<string Field="recently.music">La musique récente</string>
+<string Field="recently.series">Série récente</string>
+<string Field="recently.movies">Films récents</string>
+<string Field="recently.pictures">Photos récentes</string>
+<string Field="recommendations">Recommandations</string>
+<string Field="release.date">Date de sortie:</string>
+<string Field="rounded.edges">Couvertures arrondis</string>
+<!-- S -->
+<string Field="show.episode.thumbs">Show episode thumbs</string>
+<string Field="show.hovers">Milieux de tonalité</string>
+<string Field="show.play.icon">Affichage icône 'Play'</string>
+<string Field="similar.tracks">Morceaux similaires</string>
+<string Field="submenus">Les sous-menus</string>
+<!-- T -->
+<string Field="technical.details">Détails techniques</string>
+<string Field="thumbview.layout">Thumbview mise en page: </string>
+<string Field="trending">Tendances</string>
+<string Field="tv">Télévision</string>
+<string Field="tv.recording.thumb">Use TV recording thumb as wallpaper</string>
+<string Field="tv.submenu">Télévision sous-menu</string>
+<!-- U -->
+<!-- V -->
+<string Field="video.bitrate">Débit de la vidéo:</string>
+<!-- W -->
+<string Field="4.day.weather.forcast">Prévisions météo de 4 jours</string>
+<string Field="widebanner.layout">Large bannière mise en page: </string>
+<!-- Y -->
+</strings>

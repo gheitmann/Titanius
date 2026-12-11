@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- Russian (Ru) -->
+<!-- Last Updated: 5th May 2015 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- #SkinTranslation.Translations.FIELD.Label -->
+<strings>
+<!-- # -->
+<!-- A -->
+<string Field="all.movies">Все фильмы</string>
+<string Field="all.series">Все сериалы</string>
+<string Field="album.info">Данные альбома</string>
+<string Field="artist.info">Данные исполнителя</string>
+<string Field="audio.bitrate">Аудио битрейт:</string>
+<!-- B -->
+<string Field="background.overlay">Затемнение фона</string>
+<string Field="browsetheweb.submenu">Интернет</string>
+<string Field="background.panel">Фон кнопок меню</string>
+<string Field="background">Фон меню:</string>
+<!-- C -->
+<string Field="choose.background">Выбор фона</string>
+<string Field="choose.banner.layout">Выбор широкоформатного отображения:</string>
+<string Field="choose.details.layout">Подробности отображения:</string>
+<string Field="choose.thumbs.layout">Отображение миниатюр:</string>
+<string Field="clearart">Фоны</string>
+<string Field="cd.art">Логотипы дисков</string>
+<string Field="clear.logo">Логотипы</string>
+<string Field="music.banner">Музыкальные баннеры</string>
+<!-- D -->
+<string Field="date.added">Добавлено:</string>
+<!-- E -->
+<string Field="enable.slide.animation">Включить слайд-анимацию во время проигрывания видео (могут проявляться тормоза, если частота обновления видео ниже, чем у ТВ)</string>
+<!-- F -->
+<string Field="fanart.scraping">Загрузка фанарта:</string>
+<string Field="file.location">Расположение файла:</string>
+<!-- G -->
+<string Field="games">Игры</string>
+<string Field="global.search.Searchphrase">Ключевые слова:</string>
+<!-- H -->
+<string Field="homepage.indicator">Индикатор страниц</string>
+<!-- I -->
+<!-- L -->
+<string Field="lyrics">Тексты песен</string>
+<!-- M -->
+<string Field="mail">Email</string>
+<string Field="media.movies">Фильмы</string>
+<string Field="more.settings">Больше настроек скина</string>
+<string Field="movie.detail.layout">Отображение подробностей фильма: </string>
+<string Field="movie.plugin">Плагин фильмов:</string>
+<string Field="moving.background">Фон фильмов</string>
+<string Field="moving.buttons">Кнопки фильмов</string>
+<string Field="moving.pictures.category">Отображение изображений</string>
+<string Field="music.settings">Музыка (настройкики)</string>
+<string Field="music.submenu">Музыка (подменю)</string>
+<string Field="my.scorecenter">Спортивные результаты</string>
+<!-- N -->
+<string Field="nowplaying.alternative">Проигрываемое (Большое)</string>
+<!-- O -->
+<string Field="onlinevideos">Онлайн видео</string>
+<string Field="onlinevideos.submenu">Онлайн видео (подменю)</string>
+<string Field="summary">Общее</string>
+<!-- P -->
+<string Field="plugin.options">Плагин настроек</string>
+<!-- R -->
+<string Field="recently.added">Недавно добавленные</string>
+<string Field="recently.music">Новая музыка</string>
+<string Field="recently.series">Новые сериалы</string>
+<string Field="recently.movies">Новые фильмы</string>
+<string Field="recently.pictures">Новые изображения</string>
+<string Field="recommendations">Рекомендуемое</string>
+<string Field="release.date">Дата добавления:</string>
+<string Field="rounded.edges">Скруглённые обложки</string>
+<!-- S -->
+<string Field="show.episode.thumbs">Миниатюры эпизодов</string>
+<string Field="show.hovers">Обложки</string>
+<string Field="show.play.icon">Показать иконку 'Play'</string>
+<string Field="similar.tracks">Похожие трэки</string>
+<string Field="submenus">Подменю</string>
+<!-- T -->
+<string Field="technical.details">Технические данные</string>
+<string Field="thumbview.layout">Отображение миниатюр: </string>
+<string Field="trending">Тенденция</string>
+<string Field="tv">Телевидение</string>
+<string Field="tv.recording.thumb">Миниатюры TV записей как обои</string>
+<string Field="tv.submenu">Телевидение подменю</string>
+<!-- U -->
+<!-- V -->
+<string Field="video.bitrate">Видео битрейт:</string>
+<!-- W -->
+<string Field="4.day.weather.forcast">Прогноз погоды на 4 дня</string>
+<string Field="widebanner.layout">Широкоформатный баннер: </string>
+<!-- Y -->
+</strings>

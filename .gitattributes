@@ -1,0 +1,8 @@
+# Skin-Dateien byte-genau halten (CRLF, BOM, Kodierung)
+* -text
+*.png binary
+*.jpg binary
+*.ttf binary
+*.dll binary
+*.wav binary
+*.db binary

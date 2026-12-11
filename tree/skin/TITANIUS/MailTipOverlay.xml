@@ -1,0 +1,78 @@
+﻿<window>
+<id>79700</id>
+<defaultcontrol>4</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<controls>
+<control>
+<type>image</type>
+<id>0</id>
+<width>1920</width>
+<height>1080</height>
+<texture>semi_trans_back_general_menu.png</texture>
+<animation effect="fade" time="400">windowopen</animation>
+<animation effect="fade" time="400">windowclose</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posX>195</posX>
+<posY>135</posY>
+<width>1530</width>
+<height>813</height>
+<texture>keyboard_bg.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="0,200" end="0,0" tween="quadratic" easing="in" time="150" delay="0">WindowOpen</animation>
+</control>
+<!-- *** Mail Subject *** -->
+<control>
+<description>Mail Subject</description>
+<type>fadelabel</type>
+<id>10</id>
+<posX>300</posX>
+<posY>250</posY>
+<width>1230</width>
+<label>#MailTip.MailSubject</label>
+<font>fontB12</font>
+<textcolor>FF00b7ff</textcolor>
+</control>
+<!-- *** Mail Text *** -->
+<control>
+<description>Mail Text</description>
+<type>textbox</type>
+<id>4</id>
+<posX>300</posX>
+<posY>300</posY>
+<width>1300</width>
+<height>550</height>
+<spinWidth>16</spinWidth>
+<spinHeight>16</spinHeight>
+<spinPosX>1550</spinPosX>
+<spinPosY>815</spinPosY>
+<spinColor>ffffffff</spinColor>
+<textureUp>page_up_nofocus.png</textureUp>
+<textureDown>page_down_nofocus.png</textureDown>
+<textureUpFocus>page_up_focus.png</textureUpFocus>
+<textureDownFocus>page_down_focus.png</textureDownFocus>
+<image>icon-folder.png</image>
+<textcolor>ffffffff</textcolor>
+<textalign>left</textalign>
+<font>TitanLight10</font>
+<textcolor>000000</textcolor>
+<label>#MailTip.MailText</label>
+</control>
+<!-- *** Mail Provider *** -->
+<control>
+<description>Mail Provider Image</description>
+<type>image</type>
+<id>0</id>
+<posX>1555</posX>
+<posY>230</posY>
+<width>64</width>
+<height>64</height>
+<keepaspectratio>yes</keepaspectratio>
+<texture>#MailTip.MailboxProviderImage</texture>
+<align>right</align>
+</control>
+</controls>
+</window>

@@ -1,0 +1,15 @@
+# Upstream-Paket (139 MB, GitHub-Dateigrenze) und Arbeitskopien
+_incoming/
+source/
+*.mpe1
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Test-/Messartefakte
+report/*.tmp
+report/*.log
+*.bak
+*.bak-*

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+<control>
+<description>GROUP: RecentlyAdded Series</description>
+<type>group</type>
+<dimColor>0xffffffff</dimColor>
+<visible>control.isvisible(3000)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,true)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>latestMedia Series Label</description>
+<type>label</type>
+<id>1</id>
+<posX>878</posX>
+<posY>792</posY>
+<width>353</width>
+<align>center</align>
+<font>TitanLight16</font>
+<label>#SkinTranslation.Translations.recently.series.Label</label>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Selected Serie Name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>850</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.tvseries.selected.serieName</label>
+<font>fontB14</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Selected Serie Season/Episode</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>890</posY>
+<width>353</width>
+<align>center</align>
+<label>S#latestMediaHandler.tvseries.selected.seasonIndexE#latestMediaHandler.tvseries.selected.episodeIndex</label>
+<font>fontB12</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Selected Episode Name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>878</posX>
+<posY>932</posY>
+<width>353</width>
+<align>center</align>
+<label>#latestMediaHandler.tvseries.selected.episodeName</label>
+<font>TitanLight10</font>
+<scrollStartDelaySec>10</scrollStartDelaySec>
+<visible>control.isvisible(3000)</visible>
+</control>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>75</posX>
+<posY>752</posY>
+<width>210</width>
+<height>210</height>
+<texture mask="latest_icon_mask.png">Latest_icon.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Icon</description>
+<type>image</type>
+<id>0</id>
+<posX>150</posX>
+<posY>804</posY>
+<width>61</width>
+<height>57</height>
+<texture>icon_series.png</texture>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.tvseries.latest1.fanart</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.tvseries.selected.fanart1</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">#latestMediaHandler.tvseries.selected.fanart2</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<description>Background</description>
+<type>image</type>
+<id>0</id>
+<posX>868</posX>
+<posY>752</posY>
+<width>373</width>
+<height>210</height>
+<texture mask="LatestMedia_poster_mask.png">LatestMedia_poster_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>control.isvisible(3000)</visible>
+</control>
+<control>
+<type>imagelist</type>
+<id>0</id>
+<posX>110</posX>
+<posY>900</posY>
+<width>185</width>
+<height>29</height>
+<textureWidth>28</textureWidth>
+<textureHeight>27</textureHeight>
+<subitems>
+<subitem>starblue.png</subitem>
+<subitem>starwhite.png</subitem>
+</subitems>
+<orientation>horizontal</orientation>
+<align>left</align>
+<imagesToDraw>5</imagesToDraw>
+<percentage>#latestMediaHandler.tvseries.selected.roundedRating</percentage>
+<visible>control.isvisible(3000)</visible>
+<animation effect="fade" start="0" end="100" time="500" reversible="false" delay="400">Visible</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

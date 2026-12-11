@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>BasicHome Music NoFocus</description>
+<type>image</type>
+<id>0</id>
+<posX>60</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_button_music.png</texture>
+<shouldCache>true</shouldCache>
+ <animation effect="slide" start="-1920" end="0" time="500" reversible="false" condition="!Player.HasVideo | string.equals(#skin.enable.slide.animation,True)">VisibleChange</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(2) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.submenu.Music,True) + ![Control.IsVisible(100)|control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230)|control.HasFocus(1200) | control.HasFocus(1201) | control.HasFocus(1202) | control.HasFocus(1203) | control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005)]</visible>
+</control>
+<control>
+<description>BasicHome Music NoFocus</description>
+<type>image</type>
+<id>0</id>
+<posX>60</posX>
+<posY>484</posY>
+<width>593</width>
+<height>241</height>
+<texture>basichome_menu_item_label_overlay.png</texture>
+<shouldCache>true</shouldCache>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(2) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">string.equals(#skin.enable.submenu.Music,True) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16)|control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230) | control.isvisible(2000) | control.isvisible(5000)| control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005) | control.isvisible(6000) | control.isvisible(11000)]</visible>
+</control>
+<control>
+<description>BasicHome Music</description>
+<type>button</type>
+<id>2</id>
+<posX>30</posX>
+<posY>455</posY>
+<width>661</width>
+<height>309</height>
+<textureFocus>basichome_button_focus.png</textureFocus>
+<textureNoFocus>basichome_button_no_focus.png</textureNoFocus>
+<label>2</label>
+<font>TitanLight22</font>
+<textcolor>FFFFFF</textcolor>
+<textalign>center</textalign>
+<textcolorNoFocus>FFFFFFFF</textcolorNoFocus>
+<onup>222</onup>
+<ondown>3</ondown>
+<textYOff>86</textYOff>
+<onright>919199970</onright>
+<onleft>6</onleft>
+<hyperlink>501</hyperlink>
+<oninfo>#(skin.setfocus(35,1111))</oninfo>
+<animation time="250" effect="fade" delay="500">Visible</animation>
+<animation effect="zoom" start="100,100" end="98,98" time="625" pulse="true" condition="control.hasfocus(2) + string.equals(#skin.enable.moving.buttons,True)">conditional</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible allowhiddenfocus="true">string.equals(#skin.enable.submenu.Music,True) + ![control.hasfocus(12)|control.hasfocus(13)|control.hasfocus(14)|control.hasfocus(15)|control.hasfocus(16)|control.HasFocus(200) | control.HasFocus(300) | control.HasFocus(400) | control.HasFocus(500) | control.HasFocus(600) | control.HasFocus(700) | control.HasFocus(70) | control.HasFocus(71) | control.HasFocus(72) | control.HasFocus(73) | control.HasFocus(74) | control.HasFocus(224) | control.HasFocus(225) | control.HasFocus(229) | control.HasFocus(230) | control.isvisible(2000) | control.isvisible(5000)| control.HasFocus(20001) | control.HasFocus(20002) | control.HasFocus(20003) | control.HasFocus(20004) | control.HasFocus(20005) | control.isvisible(6000) | control.isvisible(11000)]</visible>
+</control>
+<control>
+<description>submenu indicator Music</description>
+<id>0</id>
+<type>image</type>
+<posX>600</posX>
+<posY>680</posY>
+<width>22</width>
+<height>20</height>
+<texture>basichome_submenu_indicator.png</texture>
+<shouldCache>true</shouldCache>
+<visible>control.HasFocus(2)</visible>
+<animation time="250" effect="fade" delay="1000">Visible</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

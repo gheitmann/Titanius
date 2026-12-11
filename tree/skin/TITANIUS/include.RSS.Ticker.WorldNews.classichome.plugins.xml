@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+<control>
+<description>RSS items</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>56</posX>
+<posY>999</posY>
+<width>1815</width>
+<height>30</height>
+<font>font14</font>
+<label>#WorldNews.NewsTicker</label>
+<align>center</align>
+<textcolor>99E3FF</textcolor>
+<visible>!Control.IsVisible(12)</visible>
+<scrollStartDelaySec>0</scrollStartDelaySec>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+</controls>
+</window>

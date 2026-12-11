@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>0</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>no</disabletopbar>
+<define>#header.label:Home</define>
+<controls>
+<!--            :: BACKGROUNDS ::           	 -->
+<control>
+<description>BackGround</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>BG</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>hover_extensions.png</texture>
+<shouldCache>true</shouldCache>
+<visible>string.equals(#skin.enable.Hovers,true)</visible>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>background listview</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>fanart_overlay.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<include condition="#(eq(#skin.enable.background.overlay,'True'))">BasicHome.BackgroundSelected.overlay.xml</include>
+<control>
+<description>background listview</description>
+<type>image</type>
+<id>0</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>panel_list.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!--            :: Listview Lines ::            -->
+<control>
+<description>List Lines</description>
+<type>image</type>
+<id>1</id>
+<posX>1222</posX>
+<posY>385</posY>
+<width>607</width>
+<height>506</height>
+<texture>list_lines.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Hover</description>
+<type>image</type>
+<id>1</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>975</width>
+<height>563</height>
+<texture>hover_extensions.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Menu</description>
+<type>menu</type>
+<id>50</id>
+<posX>1165</posX>
+<posY>330</posY>
+<height>700</height>
+<width>698</width>
+<horizontal>no</horizontal>
+<textcolor>ffffffff</textcolor>
+<textColorNoFocus>ff6aa5cb</textColorNoFocus>
+<buttonTextXOff>60</buttonTextXOff>
+<buttonTextYOff>3</buttonTextYOff>
+<buttonHeight>56</buttonHeight>
+<buttonWidth>790</buttonWidth>
+<buttonOffset>0</buttonOffset>
+<buttonFont>TitanLight16</buttonFont>
+<spaceBetweenButtons>0</spaceBetweenButtons>
+<numberOfButtons>11</numberOfButtons>
+<textureButtonFocus>listcontrol_item_selected.png</textureButtonFocus>
+<textureButtonNoFocus>-</textureButtonNoFocus>
+<hoverX>123</hoverX>
+<hoverY>360</hoverY>
+<hoverWidth>975</hoverWidth>
+<hoverHeight>563</hoverHeight>
+<hoverKeepAspectratio>no</hoverKeepAspectratio>
+<scrollTime>75</scrollTime>
+<scrollTimeMin>250</scrollTimeMin>
+<mouseScrollTime>250</mouseScrollTime>
+<mouseScrollTimeMin>250</mouseScrollTimeMin>
+<textureBackground>-</textureBackground>
+<onleft>13</onleft>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Hover overlay</description>
+<type>image</type>
+<id>1</id>
+<posX>123</posX>
+<posY>360</posY>
+<width>975</width>
+<height>563</height>
+<texture>dimmed_background_small.png</texture>
+<shouldCache>true</shouldCache>
+<visible>string.equals(#skin.enable.latest.Weather,true) + [plugin.isenabled(World Weather) | plugin.isenabled(World Weather Lite)]</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>GROUP: BasicHome 5 Day Weather Forecast</description>
+<type>group</type>
+<dimColor>0xffffffff</dimColor>
+<visible>!Control.IsVisible(12) + string.equals(#skin.enable.latest.Weather,true) + [plugin.isenabled(World Weather) | plugin.isenabled(World Weather Lite)]</visible>
+<animation effect="fade" start="0" end="100" time="250">visible</animation>
+<animation effect="fade" start="100" end="0" time="0">hidden</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<control>
+<description>Weather 5th name</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>890</posX>
+<posY>483</posY>
+<font>TitanLight12</font>
+<label>#WorldWeather.ForecastDay3Day</label>
+</control>
+<control>
+<description>Weather 5th value</description>
+<type>label</type>
+<id>0</id>
+<posX>890</posX>
+<posY>516</posY>
+<align>left</align>
+<label>#WorldWeather.ForecastDay3High</label>
+<font>fontB16</font>
+</control>
+<control>
+<description>Weather 5th image</description>
+<type>image</type>
+<id>0</id>
+<posX>210</posX>
+<posY>364</posY>
+<height>120</height>
+<width>120</width>
+<texture>#WorldWeather.ForecastDay3IconImage</texture>
+</control>
+<control>
+<description>Weather 4th name</description>
+<type>label</type>
+<id>0</id>
+<posX>670</posX>
+<posY>483</posY>
+<font>TitanLight12</font>
+<label>#WorldWeather.ForecastDay2Day</label>
+</control>
+<control>
+<description>Weather 4th value</description>
+<type>label</type>
+<id>0</id>
+<posX>670</posX>
+<posY>516</posY>
+<align>left</align>
+<label>#WorldWeather.ForecastDay2High</label>
+<font>fontB16</font>
+</control>
+<control>
+<description>Weather 4th image</description>
+<type>image</type>
+<id>0</id>
+<posX>410</posX>
+<posY>364</posY>
+<height>120</height>
+<width>120</width>
+<texture>#WorldWeather.ForecastDay2IconImage</texture>
+</control>
+<control>
+<description>Weather 3th name</description>
+<type>label</type>
+<id>0</id>
+<posX>430</posX>
+<posY>483</posY>
+<font>TitanLight12</font>
+<label>#WorldWeather.ForecastDay1Day</label>
+</control>
+<control>
+<description>Weather 3th value</description>
+<type>label</type>
+<id>0</id>
+<posX>430</posX>
+<posY>516</posY>
+<align>left</align>
+<label>#WorldWeather.ForecastDay1High</label>
+<font>fontB16</font>
+</control>
+<control>
+<description>Weather 3th image</description>
+<type>image</type>
+<id>0</id>
+<posX>665</posX>
+<posY>364</posY>
+<height>120</height>
+<width>120</width>
+<texture>#WorldWeather.ForecastDay1IconImage</texture>
+</control>
+<control>
+<description>Weather 2th name</description>
+<type>label</type>
+<id>0</id>
+<posX>220</posX>
+<posY>483</posY>
+<font>TitanLight12</font>
+<label>#WorldWeather.ForecastDay0Day</label>
+</control>
+<control>
+<description>Weather 2th value</description>
+<type>label</type>
+<id>0</id>
+<posX>220</posX>
+<posY>516</posY>
+<align>left</align>
+<label>#WorldWeather.ForecastDay0High</label>
+<font>fontB16</font>
+</control>
+<control>
+<description>Weather 2th image</description>
+<type>image</type>
+<id>0</id>
+<posX>872</posX>
+<posY>364</posY>
+<height>120</height>
+<width>120</width>
+<texture>#WorldWeather.ForecastDay0IconImage</texture>
+</control>
+</control>
+<control>
+<id>1</id>
+<type>image</type>
+<posX>0</posX>
+<posY>490</posY>
+<width>64</width>
+<height>199</height>
+<texture>hiddenmenu_tab.png</texture>
+<visible>!Control.HasFocus(12) + !Control.HasFocus(13) + !Control.HasFocus(14) + !Control.HasFocus(15) + !Control.HasFocus(16)</visible>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">VisibleChange</animation>
+</control>
+<import>myHome.exitmenu.xml</import>
+<import>common.overlay.xml</import>
+<import>common.time.xml</import>
+<control>
+<description>ICON</description>
+<type>image</type>
+<id>0</id>
+<posX>66</posX>
+<posY>38</posY>
+<width>62</width>
+<height>55</height>
+<texture>icon_home.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<include condition="#(and(plugin.isenabled('InfoService'),plugin.isenabled('World News')))">include.RSS.Ticker.WorldNews.classichome.plugins.xml</include>
+<include condition="#(and(not(plugin.isenabled('World News')),plugin.isenabled('InfoService')))">include.RSS.Ticker.InfoService.classichome.plugins.xml</include>
+<include condition="#(and(plugin.isenabled('World News'),not(plugin.isenabled('InfoService'))))">include.RSS.Ticker.WorldNews.classichome.plugins.xml</include>
+</controls>
+</window>
