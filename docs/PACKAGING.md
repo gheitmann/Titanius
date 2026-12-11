@@ -53,8 +53,14 @@ Versuch am 11.12.2026 in einer Wegwerf-Kopie von `runtime-test-x86`:
   synchronisierte Skin-Kopie mit sich selbst und war **kein**
   Installationsbeleg.
 - Der echte Lebenszyklus (Install → Update → Uninstall) muss mit
-  `MpeInstaller.exe` auf einer isolierten Installation laufen; das ist offen
-  und in `docs/TESTMATRIX.md` so vermerkt.
+  `MpeInstaller.exe` laufen. Der Installer fordert per Manifest
+  Administratorrechte; ein mittel-integerer Automatisierungsprozess kann
+  deshalb keine Klicks senden (UIPI blockiert `PostMessage`/`SendInput` an
+  Fenster mit höherer Integrität). Auch `schtasks /RL HIGHEST` und
+  `Start-Process -Verb RunAs` verlangen eine UAC-Bestätigung.
+  **Folge:** Die Installationsprobe ist der einzige Schritt, der manuell
+  (oder mit elevated Driver) ausgeführt werden muss; Paket und Beschreibung
+  sind geprüft, die Ausführung nicht.
 
 Damit gilt für das Paket: Struktur, Listen, Version, GUID und Abhängigkeiten
 sind geprüft; die Installer-Ausführung ist nicht belegt.

@@ -46,10 +46,12 @@ der Client neu. Alle fünf Themes laden und rendern, jeweils ohne Typfehler:
 - 2.592 Dateien, `UniqueFileList` = Gruppenliste, ZIP = 2.593 Einträge.
 - GUID und Skin-Version unverändert, `PlatformCompatibility = AnyCPU`.
 - Der echte Installer-Lebenszyklus (Install/Update/Uninstall über
-  `MpeInstaller.exe`) wurde **nicht** ausgeführt: Der API-Weg
-  (`PackageClass.Install`) schreibt außerhalb der MPE-Umgebung keine Dateien,
-  und `MpeInstaller` gegen die echte Installation zu starten ist ohne
-  ausdrückliche Freigabe nicht zulässig.
+  `MpeInstaller.exe`) wurde **nicht** ausgeführt: Der Installer läuft elevated,
+  UIPI blockiert automatisierte Klicks, und UAC-Aktionen (RunAs, geplante
+  Aufgabe mit `/RL HIGHEST`) verlangen eine Bestätigung durch den Nutzer.
+  Ein früherer MpeCore-Versuch hat nur einen leeren Eintrag in
+  `KnownExtensions.xml` hinterlassen; der wurde samt Ordner
+  `Installer\V2\57c02e19-…` entfernt (Backups neben den XML-Dateien).
 
 ## Grenzen
 

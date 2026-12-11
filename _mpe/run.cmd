@@ -1,0 +1,2 @@
+@echo off
+C:\OpenCode\Titanius\_mpe\MpeLifecycle2.exe "C:\OpenCode\Titanius\_lc\pkg17\MediaPortalExtension.xml" "C:\OpenCode\Titanius\_lc\pkg18\MediaPortalExtension.xml" "C:\ProgramData\Team MediaPortal\MediaPortal" "C:\OpenCode\Titanius\_incoming\TITANIUS-1.7.0.0.mpe1" "C:\OpenCode\Titanius\dist\TITANIUS-1.8.0.0-MP139.mpe1" "C:\Program Files\Team MediaPortal\MediaPortal" "C:\Windows\Fonts" > C:\OpenCode\Titanius\_mpe\out.txt 2>&1
