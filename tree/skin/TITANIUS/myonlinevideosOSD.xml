@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 <id>4759</id>
 <defaultcontrol>995</defaultcontrol>
@@ -254,7 +254,7 @@
 <textureCheckmark>osd_sub_button_focus.png</textureCheckmark>
 <textureCheckmarkNoFocus>osd_sub_button_nofocus.png</textureCheckmarkNoFocus>
 <label>-</label>
-<font>-</font>
+<font>font12</font>
 <onleft>995</onleft>
 <onright>221</onright>
 <onup>218</onup>
@@ -282,7 +282,7 @@
 <textureCheckmark>osd_audio_button_focus.png</textureCheckmark>
 <textureCheckmarkNoFocus>osd_audio_button_nofocus.png</textureCheckmarkNoFocus>
 <label>-</label>
-<font>-</font>
+<font>font12</font>
 </control>
 <control>
 <description>Video Menu</description>
@@ -302,7 +302,7 @@
 <textureCheckmark>osd_video_button_focus.png</textureCheckmark>
 <textureCheckmarkNoFocus>osd_video_button_nofocus.png</textureCheckmarkNoFocus>
 <label>-</label>
-<font>-</font>
+<font>font12</font>
 <onleft>995</onleft>
 <onright>221</onright>
 <onup>220</onup>
@@ -360,7 +360,7 @@
 <textureCheckmark>-</textureCheckmark>
 <textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
 <label>-</label>
-<font>-</font>
+<font>font12</font>
 <onleft>213</onleft>
 <onright>218</onright>
 <onup>215</onup>

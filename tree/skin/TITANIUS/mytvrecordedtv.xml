@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 <id>603</id>
 <defaultcontrol>11</defaultcontrol>
@@ -85,6 +85,9 @@
 <width>190</width>
 <height>190</height>
 <texture>#TV.RecordedTV.thumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>no</zoom>
 <visible>facadeview.list</visible>
 <animation effect="fade" time="250">WindowOpen</animation>
 <animation effect="fade" time="250">WindowClose</animation>

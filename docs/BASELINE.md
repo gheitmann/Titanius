@@ -67,6 +67,18 @@ Referenz, gegen die der Port geprüft wird: Nach dem Port darf keine
 `missing control id`-Zeile und kein `Could not find window` für Core-Fenster
 mehr auftreten.
 
+## Nachlauf nach Phase 1–4 (11.12.2026)
+
+Gleicher Client, gleiche Startbedingung (BasicHome), Skin mit allen bisherigen
+Änderungen:
+
+- 0 Typfehler (`ex:`), 0 fehlende Imports, 0 unbekannte Fonts.
+- Nur noch eine Font-Warnung: `waitcursor` — der Name kommt nicht aus dem Skin,
+  sondern aus der Engine (Mauszeiger-Fenster).
+- Die verbliebenen `missing control id`-Zeilen entsprechen dem Titan-Referenzlauf
+  (54) plus zwei zusätzliche MyMusic-IDs; keine neuen Fenster betroffen.
+- Log: `docs/logs/after-phase4-2026-12-11.log`.
+
 ## x86-Gegenprobe (gleicher Tag)
 
 Derselbe Skin im 32-Bit-Client `runtime-test-x86` (eigene `data`-Struktur,

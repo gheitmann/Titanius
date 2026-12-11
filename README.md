@@ -15,12 +15,16 @@ führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
   7 verbleibende Titan-Dateien sind Plugins/Legacy und dokumentiert.
 - **Phase 2 teilweise erledigt:** doppelte Control-ID 1 in
   `myMusicPlayingNow.hiddenmenu.xml` und Pause-Icon-ID behoben — 0 Typfehler
-  im Client. Die fehlenden Overlay-IDs sind auch im Referenzskin Titan offen;
-  OSD-Speed-Anzeigen aus 1.39 stehen noch aus.
+  im Client. Die fehlenden Overlay-IDs sind auch im Referenzskin Titan offen
+  und bleiben optionale Politur.
+- **Phase 3 teilweise erledigt:** Radio-Hiddenmenu ist mit Titan 1.39
+  strukturgleich (kein Port nötig); OSD-Speed-Anzeigen 2x–32x in Video- und
+  TV-OSD ergänzt; Aufnahme-Thumbnails mit `keepaspectratio`/`centered`/`zoom`;
+  12 leere Font-Angaben ersetzt. Offen: SkinSettings-Ausdrücke (MP1-5257).
 - **Phase 4 teilweise erledigt:** 21 Fontnamen definiert, `titan.version.xml`
-  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 30 Texturen aus den
-  1.39-Referenzskins übernommen. Offen: 45 Grafik-Lücken (Phase 4b) und
-  40 plugin-provided Assets (Baseline).
+  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 34 fehlende
+  Texturen auf vorhandene Titanius-Assets umgebogen. Offen: 8 echte
+  Grafik-Lücken und 40 plugin-provided Assets (Baseline).
 - Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
 - Port-Plan: `docs/PLAN-1.39.md`.
 

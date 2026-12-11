@@ -116,10 +116,22 @@ Warnungen gegenüber dem Titan-Referenzlauf.
 
 ### Phase 3 — 1.39-Verhalten (1 Tag)
 
-- **Radio (MP1-5253):** `myradio.hiddenmenu.xml` gegen Titan 1.39 diffen und
-  übernehmen (Prev/Next springen nicht mehr in die Senderliste); neue
-  MyRadio-Properties prüfen (`#Radio.Listen.Duration` u. a.); Radiorecorded-
-  Layout mit den 1.39-Änderungen abgleichen.
+**Stand (11.12.2026):**
+- **Radio (MP1-5253): geprüft, kein Port nötig.** `myradio.hiddenmenu.xml` hat
+  in Titanius und Titan 1.39 dieselben 20 Controls (IDs, Typen, Labels,
+  Texturen). Der 1.39-Commit war Formatierung; die Struktur ist identisch.
+- **OSD-Speed-Anzeigen: erledigt.** 10 Controls (2x/4x/8x/16x/32x vor und
+  zurück) aus Titan 1.39 in `videoOSD.xml` und `TVOSD.xml` ergänzt, IDs
+  9101–9110, Texturen `video+Nx.png`/`video-Nx.png` bereits vorhanden.
+- **Aufnahme-Liste: erledigt.** `#TV.RecordedTV.thumb` in `mytvrecordedtv.xml`
+  mit `keepaspectratio`, `centered`, `zoom` wie in Titan 1.39.
+- **Font-Reste: erledigt.** 12× `<font>-</font>` in OSD-Dateien durch `font12`
+  ersetzt; einzige verbleibende Warnung ist die Engine-interne
+  `waitcursor`-Meldung.
+- **Offen:** SkinSettings-Ausdrücke gegen MP1-5257 prüfen (Einstellungen
+  ändern, Skin neu laden, Werte lesen) und der Property-Inspector-Lauf
+  (`/SkinProperties`).
+
 - **Skin-Settings-Ausdrücke (MP1-5257):** Titanius nutzt SkinSettings intensiv
   (eigener Settings-Screen mit Live-Vorschau, Trakt.SkinSettings). Prüfen, ob
   Ausdrücke auf „stale properties“ bauen; Test: Einstellungen ändern, Skin
@@ -158,30 +170,20 @@ mit Grund in `report/reference-baseline.json`.
 **Stand (11.12.2026):** 21 Fontnamen in `fonts.xml` definiert (Avalon-Familie,
 Segoe UI Light für die drei Legacy-Namen), `titan.version.xml` ergänzt,
 `common.overlays.xml`-Importe aus MailTip/mvCentral entfernt; 30 Texturen aus
-Titan/DefaultWideHD übernommen. Verbleiben 85 Referenzen in der Baseline:
-40 plugin-provided (kommen mit dem Plugin-Paket) und **45 core-art-gap**.
+Titan/DefaultWideHD übernommen und 34 weitere auf vorhandene Titanius-Assets
+umgebogen (Liste: `report/art-mapping.json`). Verbleiben 48 Referenzen in der
+Baseline: 40 plugin-provided und **8 echte Grafik-Lücken**
+(`folder_focus`, `amazonlogo`, `coverart_logo`, `VisualizationTrackInfo`,
+`logo_gap`, `logo_gapless`, `logo_crossfade`, `Animations\Background_stage`,
+`BasicHomeBG\music_default.jpg`).
 
-**Phase 4b — Grafik-Pass (1 Tag, offen):** 45 Texturen fehlen im 2015er-Paket
-und in beiden 1.39-Referenzskins. Gruppen:
-
-- Fokus-/Button-Grafiken (topbar: `Basic_*`, `button_close_*`,
-  `button_tvdesktop_*`; Dialoge: `dialogue_ok_*`, `small_button_*`).
-- Icons/Status (`folder_focus`, `menu_list_focus`, `icon-folder`, `info`,
-  `empty`, `black.bmp`, `starwhite_rating`, `television_logo`,
-  `tv_is_recording.gif`).
-- Hintergründe/Panels (`settings_main_panel`, `settings_separator`,
-  `background_volume`, `album_background_*`, `recording_background_*`,
-  `playback_background`, `movies_count_bg_filmstrip`).
-- Viewports/Masken (`viewport_long`, `viewport_thumbs`,
-  `viewport_tv_guide_10rows`, `filmstrip_fanart_overlay`,
-  `video_filmstrip_fanart_mask`).
-- Visualisierung (`logo_gap`, `logo_gapless`, `logo_crossfade`,
-  `VisualizationTrackInfo`, `amazonlogo`, `coverart_logo`).
-
-Vorgehen: zuerst auf vorhandene Titanius-Äquivalente umbiegen
-(`black.png`, `button-focus.png`, `defaultFolder.png`, `greystar.png`,
-`dialog_yesno_*`), nur den Rest neu zeichnen. Jede Umbiegung ersetzt den
-Eintrag in der Baseline.
+**Phase 4b — Grafik-Rest (offen, klein):** 8 Lücken ohne Äquivalent:
+`folder_focus` (references.xml-Style), `amazonlogo` und `coverart_logo`
+(Cover-Art-Grabber), `VisualizationTrackInfo`, `logo_gap`, `logo_gapless`,
+`logo_crossfade` (Visualisierung) sowie `Animations\Background_stage`
+(MusicMenu). `BasicHomeBG\music_default.jpg` gehört zu MyRadioLastFM und läuft
+als plugin-provided. Entweder neu zeichnen oder die betroffenen Referenzen
+entfernen; jede Erledigung streicht den Baseline-Eintrag.
 
 ### Phase 5 — Themes, Community-Dateien, Übersetzungen (0,5–1 Tag)
 

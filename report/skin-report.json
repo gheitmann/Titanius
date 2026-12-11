@@ -8,12 +8,6 @@
     "BasicHomeBG\\music_default.jpg": [
       "MyRadioLastFM.xml"
     ],
-    "Basic_focus.png": [
-      "topbarhome.xml"
-    ],
-    "Basic_nofocus.png": [
-      "topbarhome.xml"
-    ],
     "ClickfinderPG_overlay.png": [
       "ClickfinderProgramGuideSetting.xml"
     ],
@@ -36,12 +30,6 @@
     "action_menu.png": [
       "FritzManager.xml"
     ],
-    "album_background_focus.png": [
-      "mytvpriorities.xml"
-    ],
-    "album_background_nofocus.png": [
-      "mytvpriorities.xml"
-    ],
     "amazonlogo.png": [
       "MyMusicCoverArtGrabberProgress.xml",
       "MyMusicCoverArtGrabberResults.xml"
@@ -62,44 +50,14 @@
     "bg_right.png": [
       "MyFilmsDialogImageSelect.xml"
     ],
-    "black.bmp": [
-      "DialogDateTime.xml"
-    ],
     "button-small-focus.png": [
       "MyFilmsDialogRating.xml"
-    ],
-    "button_close_focus.png": [
-      "MyFilmsDialogImageSelect.xml",
-      "topbarhome.xml"
-    ],
-    "button_close_nofocus.png": [
-      "MyFilmsDialogImageSelect.xml",
-      "topbarhome.xml"
-    ],
-    "button_green_focus_165x32.png": [
-      "TVOSD.xml",
-      "myonlinevideosOSD.xml",
-      "videoOSD.xml"
-    ],
-    "button_green_nofocus_165x32.png": [
-      "TVOSD.xml",
-      "myonlinevideosOSD.xml",
-      "videoOSD.xml"
     ],
     "button_muteon_focus.png": [
       "VolumeControl.xml"
     ],
     "button_muteon_nofocus.png": [
       "VolumeControl.xml"
-    ],
-    "button_small_settings_nofocus02.png": [
-      "dialogTvGuide.xml"
-    ],
-    "button_tvdesktop_focus.png": [
-      "topbarhome.xml"
-    ],
-    "button_tvdesktop_nofocus.png": [
-      "topbarhome.xml"
     ],
     "button_volume_down_focus.png": [
       "VolumeControl.xml"
@@ -116,14 +74,6 @@
     "coverart_logo.png": [
       "MyMusicCoverArtGrabberProgress.xml"
     ],
-    "dialogue_ok_focus.png": [
-      "DialogDateTime.xml",
-      "MyScoreCenterNotify.xml"
-    ],
-    "dialogue_ok_nofocus.png": [
-      "DialogDateTime.xml",
-      "MyScoreCenterNotify.xml"
-    ],
     "dialogue_shutdown_focus.png": [
       "ClickfinderProgramGuideDialogSelect2.xml",
       "dialogProgress.xml"
@@ -132,31 +82,11 @@
       "ClickfinderProgramGuideDialogSelect2.xml",
       "dialogProgress.xml"
     ],
-    "empty.png": [
-      "mytvFullScreen.xml"
-    ],
-    "filmstrip_fanart_overlay.png": [
-      "common.window.radio.xml",
-      "common.window.radiotime.xml",
-      "common.window.video.xml"
-    ],
     "folder_focus.png": [
       "references.xml"
     ],
-    "hiddenmenu_item.png": [
-      "mytvschedulerServer.xml"
-    ],
     "hover_mytorrents.png": [
       "MP-MyTorrents.xml"
-    ],
-    "icon-folder.png": [
-      "MailTipOverlay.xml",
-      "references.xml"
-    ],
-    "info.png": [
-      "MyFilms.Info.xml",
-      "TVSeries.Info.xml",
-      "myonlinevideos.listview.details.xml"
     ],
     "lastfm_details_bg.png": [
       "MyRadioLastFM.xml"
@@ -176,12 +106,6 @@
     "logo_gapless.png": [
       "MyMusicFullScreenVisualization.xml"
     ],
-    "menu_list_focus.png": [
-      "references.xml"
-    ],
-    "movies_count_bg_filmstrip.png": [
-      "common.facade.video.xml"
-    ],
     "music_listview_mask.png": [
       "MyRadioLastFM.xml"
     ],
@@ -194,61 +118,14 @@
     "mvcSmartDJ.jpg": [
       "mvcentral.smartdj.selected.fanart.xml"
     ],
-    "osd_video_button_focus.png": [
-      "TVOSD.xml",
-      "myonlinevideosOSD.xml",
-      "videoOSD.xml"
-    ],
-    "osd_video_button_nofocus.png": [
-      "TVOSD.xml",
-      "myonlinevideosOSD.xml",
-      "videoOSD.xml"
-    ],
-    "overlay_long.png": [
-      "ARGUS_Active.xml",
-      "common.fritz.xml",
-      "common.window.video.xml"
-    ],
     "playback_background.png": [
       "VideoSearch.details.xml"
-    ],
-    "recording_background_focus.png": [
-      "settings_tvEpg.xml",
-      "settings_tvSort.xml"
-    ],
-    "recording_background_nofocus.png": [
-      "settings_tvEpg.xml",
-      "settings_tvSort.xml"
     ],
     "recordings_thumb_shadow.png": [
       "ARGUS_Active.xml"
     ],
     "searchBlock.PNG": [
       "VideoSearch.xml"
-    ],
-    "settings_button_checkmark_focus.png": [
-      "settingsSkipSteps.xml"
-    ],
-    "settings_logo.png": [
-      "SettingsOSD.xml"
-    ],
-    "settings_main_panel.png": [
-      "settings_Display_BackLight.xml",
-      "settings_Display_DisplayControl.xml",
-      "settings_Display_DisplayOptions.xml",
-      "settings_Display_Equalizer.xml",
-      "settings_Display_Keypad.xml",
-      "settings_Display_Main.xml",
-      "settings_Display_Remote.xml"
-    ],
-    "settings_separator.png": [
-      "settings_General_DynamicRefreshRate.xml"
-    ],
-    "small_button_focus.png": [
-      "DialogFile.xml"
-    ],
-    "small_button_nofocus.png": [
-      "DialogFile.xml"
     ],
     "starwhite_rating.png": [
       "dialogGeneralRating.xml"
@@ -270,117 +147,62 @@
       "Trakt.RecentShouts.xml",
       "Trakt.Shouts.xml"
     ],
-    "tv_is_recording.gif": [
-      "myradioguide.10rows.xml"
-    ],
     "unwatched_icon.png": [
       "TVSeries.Info.xml"
-    ],
-    "video_filmstrip_fanart_mask.png": [
-      "common.facade.video.title.xml",
-      "common.facade.video.xml"
-    ],
-    "viewport_long.png": [
-      "common.fritz.xml",
-      "common.window.video.xml"
-    ],
-    "viewport_thumbs.png": [
-      "common.fritz.xml",
-      "common.window.video.xml"
-    ],
-    "viewport_tv_guide_10rows.png": [
-      "myradioguide.10rows.xml"
     ],
     "viewport_tv_recordings.png": [
       "ARGUS_Active.xml"
     ]
   },
   "baseline_textures": {
-    "Animations\\Background_stage.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "BasicHomeBG\\music_default.jpg": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "Basic_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "Basic_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "ClickfinderPG_overlay.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "EQ_bg.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "MusicPlayingNow_EQ.gif": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "Picture_cover.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "Star-Favorite_big.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "VisualizationTrackInfo.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "action_menu.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "album_background_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "album_background_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "amazonlogo.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "background_volume.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "bg.jpg": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "bg_facade_line_focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "bg_facade_line_nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "bg_right.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "black.bmp": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button-small-focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_close_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_close_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_green_focus_165x32.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_green_nofocus_165x32.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_muteon_focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_muteon_nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_small_settings_nofocus02.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_tvdesktop_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_tvdesktop_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "button_volume_down_focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_volume_down_nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_volume_up_focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "button_volume_up_nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "coverart_logo.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "dialogue_ok_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "dialogue_ok_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "dialogue_shutdown_focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "dialogue_shutdown_nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "empty.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "filmstrip_fanart_overlay.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "folder_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "hiddenmenu_item.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "hover_mytorrents.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "icon-folder.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "info.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "lastfm_details_bg.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "list-focus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "list-nofocus.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "logo_crossfade.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "logo_gap.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "logo_gapless.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "menu_list_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "movies_count_bg_filmstrip.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "music_listview_mask.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "music_nowplaying_bg.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "music_thumb_big_overlay_reflect.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "mvcSmartDJ.jpg": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "osd_video_button_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "osd_video_button_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "overlay_long.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "playback_background.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "recording_background_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "recording_background_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "recordings_thumb_shadow.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "searchBlock.PNG": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "settings_button_checkmark_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "settings_logo.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "settings_main_panel.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "settings_separator.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "small_button_focus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "small_button_nofocus.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "starwhite_rating.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "status_green.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "status_red.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "television_logo.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "tetris\\border.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "traktActivityLike.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "tv_is_recording.gif": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "unwatched_icon.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket",
-    "video_filmstrip_fanart_mask.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "viewport_long.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "viewport_thumbs.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "viewport_tv_guide_10rows.png": "core-art-gap: im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "viewport_tv_recordings.png": "plugin-provided: asset kommt mit dem jeweiligen Plugin-Paket"
+    "Animations\\Background_stage.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "BasicHomeBG\\music_default.jpg": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "ClickfinderPG_overlay.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "EQ_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "MusicPlayingNow_EQ.gif": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "Picture_cover.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "Star-Favorite_big.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "VisualizationTrackInfo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "action_menu.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "amazonlogo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "background_volume.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "bg.jpg": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "bg_facade_line_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "bg_facade_line_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "bg_right.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button-small-focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_muteon_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_muteon_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_volume_down_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_volume_down_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_volume_up_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "button_volume_up_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "coverart_logo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "dialogue_shutdown_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "dialogue_shutdown_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "folder_focus.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "hover_mytorrents.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "lastfm_details_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "list-focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "list-nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "logo_crossfade.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "logo_gap.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "logo_gapless.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
+    "music_listview_mask.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "music_nowplaying_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "music_thumb_big_overlay_reflect.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "mvcSmartDJ.jpg": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "playback_background.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "recordings_thumb_shadow.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "searchBlock.PNG": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "starwhite_rating.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "status_green.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "status_red.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "television_logo.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "tetris\\border.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "traktActivityLike.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "unwatched_icon.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
+    "viewport_tv_recordings.png": "plugin-provided: Asset kommt mit dem Plugin-Paket"
   },
   "unexpected_textures": {},
   "unknown_fonts": {},
