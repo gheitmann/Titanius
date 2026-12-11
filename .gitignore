@@ -19,3 +19,6 @@ _test/
 
 # Wegwerf-Installationsproben
 _lifecycle/
+
+# Isolierte MPEI-Lebenszyklusprobe
+_lc/

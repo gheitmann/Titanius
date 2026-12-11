@@ -42,10 +42,15 @@ Liste. `package.py` bricht ab, wenn beide Listen nicht gleich lang sind.
 Versuch am 11.12.2026 in einer Wegwerf-Kopie von `runtime-test-x86`:
 
 - Laden aus dem entpackten Paket funktioniert, `Install` meldet Erfolg.
-- **Es werden jedoch keine Dateien geschrieben**, solange die MPE-Umgebung
-  fehlt: `%Skin%`/`%Config%`/`%Fonts%`/`%Base%` löst `MpeCore` nicht gegen den
-  übergebenen Ordner auf. Ein früherer Abgleich „2.545 byte-gleich“ verglich
-  nur die bereits synchronisierte Skin-Kopie mit sich selbst und ist **kein**
+- **Es werden jedoch keine Dateien geschrieben.** Auch mit umgebogenen
+  Pfaden (`MpeInstaller.PathProviders["MediaPortalPaths"].Paths` auf eine
+  Wegwerf-Kopie), gesetzter `GeneralInfo.Location` (XML-Ordner oder `.mpe1`)
+  und explizit angehakten Gruppen (`GroupItem.Checked = true`) bleibt der
+  Zielbaum leer. `PackageClass.Install` ist damit **kein** headless
+  Installationstest; die Methode verhält sich nur im Zusammenspiel mit dem
+  MPE-Installer-Wizard erwartungsgemäß.
+- Ein früherer Abgleich „2.545 byte-gleich“ verglich nur die bereits
+  synchronisierte Skin-Kopie mit sich selbst und war **kein**
   Installationsbeleg.
 - Der echte Lebenszyklus (Install → Update → Uninstall) muss mit
   `MpeInstaller.exe` auf einer isolierten Installation laufen; das ist offen
