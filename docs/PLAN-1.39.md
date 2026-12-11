@@ -227,13 +227,14 @@ funktionierenden 1.39-Skin; Phasen 3–5 machen ihn „vollständig“.
 
 ## 5. Risiken und offene Entscheidungen
 
-1. **Rechte/Nachfolge:** powermarcel10 ist seit 2015 nicht mehr aktiv. Eine
-   Veröffentlichung braucht klare Attribution und einen eigenen
-   Versionszweig („TITANIUS 1.8 – 1.39-Port“), nicht das Vortäuschen eines
-   Autoren-Updates. **Entscheidung nötig.**
-2. **Tote Plugins:** MyWebradio (5670–5673), Shoutcast (2345), lastFM,
-   Skype4MP — Dateien behalten (schaden nicht) oder entfernen (schlanker)?
-   **Entscheidung nötig.**
+1. **Rechte/Nachfolge — entschieden:** Das Projekt liegt als **privates**
+   Repository `gheitmann/Titanius`; keine öffentliche Veröffentlichung als
+   Autoren-Update. Attribution steht in `README.md`/`NOTICE.md`. Eine spätere
+   Weitergabe außerhalb des Repos wird vorher mit dem Autor geklärt.
+2. **Tote Plugins — entschieden:** MyWebradio (5670–5673), Shoutcast (2345),
+   lastFM, Skype4MP **bleiben im Paket**. Sie werden nicht gelöscht, sondern
+   dokumentiert (welche Fenster ohne Plugin leer bleiben) und bei Bedarf
+   später aktualisiert. Kein Feature-Abbau.
 3. **Systemfonts:** Die drei Avalon-TTFs werden systemweit installiert
    (Verhalten von 2015). Alternative: skin-lokale Fonts prüfen; sonst bleibt
    ein Windows-Font-Eintrag als Altlast.
@@ -245,8 +246,8 @@ funktionierenden 1.39-Skin; Phasen 3–5 machen ihn „vollständig“.
 
 ## 6. Sofort nächste Schritte
 
-1. Entscheidung zu Rechten und toten Plugins.
-2. Phase 1 ansetzen: ID-Fixes (topbar, DialogPreview, Trakt) + die vier
+1. Phase 1 ansetzen: ID-Fixes (topbar, DialogPreview, Trakt) + die vier
    fehlenden Kernfenster aus Titan 1.39.
-3. Danach ein Client-Lauf, der genau diese Fenster öffnet — Beleg gegen die
-   Baseline aus `BASELINE.md`.
+2. Danach ein Client-Lauf in **x64 und x86**, der genau diese Fenster öffnet —
+   Beleg gegen die Baseline aus `BASELINE.md`.
+3. Tote Plugins nur dokumentieren, nicht entfernen (Entscheidung oben).
