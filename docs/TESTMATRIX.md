@@ -87,3 +87,24 @@ uninstall: files=0 fonts=0 plugin=True
   keine Fonts mehr; die vorhandene `plugins\process\SkinTranslations.dll`
   (Datum 13.10.) wurde gesichert und wiederhergestellt, nicht gelöscht.
 - Keine Reste in `thumbs`/`cache`, GUID nicht mehr in `InstalledExtensions.xml`.
+
+### GUI-Installation über den Wizard (11.12.2026, 1.8.0.2)
+
+Der Wizard lief erst, nachdem die fehlenden `<Sections>` (Welcome Screen,
+Install Section, Setup Complete) aus 1.7 wieder im Paket waren — ohne Sections
+hatte er keine Seite und schloss sich sofort.
+
+```
+skin\TITANIUS            2548 Dateien
+DialogUserRating.xml     vorhanden
+SkinSettings.xml         vorhanden
+themes                   vorhanden
+Avalon-Fonts            3
+SkinTranslations.dll     geschrieben (Zeitstempel 11.12.)
+InstalledExtensions       TITANIUS 1.8 (MP 1.39) 1.8.0.2
+```
+
+Zusätzlich: `Force to uninstall on update = no` (sonst versucht der Wizard die
+Vorversion zu deinstallieren und bricht bei leerer Uninstall-Liste ab) und
+`DoUpdateInStartUp = false` in `InstallerSettings.xml` (der Auto-Update-Check
+fragt den Katalog per http ab und scheitert an 308).
