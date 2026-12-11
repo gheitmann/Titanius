@@ -1,0 +1,3 @@
+isElevated=True
+install: files=2548 ratingDialog=True fonts=3 plugin=True registered=2629
+uninstall: files=0 fonts=0 plugin=True

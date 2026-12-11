@@ -67,3 +67,23 @@ der Client neu. Alle fünf Themes laden und rendern, jeweils ohne Typfehler:
   sind statisch geprüft (IDs, Controls, XML) und im Client ohne Fehler geladen.
 - SkinSettings-Ausdrücke (MP1-5257) sind nicht automatisiert geprüft.
 - Kein Screenshot-Vergleich; Belege sind Logzeilen und Dateizahlen.
+
+### Echte Installation (elevated Probe, 11.12.2026)
+
+`tools/MpeReal.cs` lief mit `Start-Process -Verb RunAs` gegen die reale
+Installation (`ProgramData\...\MediaPortal`, `Program Files\...\MediaPortal`,
+`C:\Windows\Fonts`):
+
+```
+isElevated=True
+install: files=2548 ratingDialog=True fonts=3 plugin=True registered=2629
+uninstall: files=0 fonts=0 plugin=True
+```
+
+- 2.548 Skin-Dateien, `DialogUserRating.xml`, 3 Avalon-TTFs und
+  `SkinTranslations.dll` wurden geschrieben; `registered=2629` zeigt die
+  Uninstall-Liste.
+- Nach `UnInstall()` ist der Skin-Ordner vollständig entfernt (0 Dateien),
+  keine Fonts mehr; die vorhandene `plugins\process\SkinTranslations.dll`
+  (Datum 13.10.) wurde gesichert und wiederhergestellt, nicht gelöscht.
+- Keine Reste in `thumbs`/`cache`, GUID nicht mehr in `InstalledExtensions.xml`.
