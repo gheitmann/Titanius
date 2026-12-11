@@ -27,9 +27,9 @@ LOG = os.path.join(CLIENT, "Data", "Log", "MediaPortal.log")
 def close_client() -> None:
     subprocess.run(
         ["powershell.exe", "-NoProfile", "-Command",
-         "(Get-Process MediaPortal -ErrorAction SilentlyContinue).CloseMainWindow() | Out-Null; "
-         "Start-Sleep -Seconds 6; (Get-Process MediaPortal -ErrorAction SilentlyContinue | Measure-Object).Count"],
-        capture_output=True, text=True)
+         "Get-Process MediaPortal -ErrorAction SilentlyContinue | Stop-Process -Force; "
+         "Start-Sleep -Seconds 3; (Get-Process MediaPortal -ErrorAction SilentlyContinue | Measure-Object).Count"],
+        capture_output=True, text=True, errors="replace")
 
 
 def main() -> None:
@@ -39,8 +39,9 @@ def main() -> None:
     if not os.path.exists(BACKUP):
         shutil.copy2(CONFIG, BACKUP)
     text = open(BACKUP, encoding="utf-8").read()
+    skin = os.environ.get("MP_SKIN", "TITANIUS")
     text = re.sub(r'<entry name="name">[^<]*</entry>',
-                  '<entry name="name">TITANIUS</entry>', text, count=1)
+                  f'<entry name="name">{skin}</entry>', text, count=1)
     text = re.sub(r'<entry name="startbasichome">[^<]*</entry>',
                   '<entry name="startbasichome">no</entry>', text)
     text = re.sub(r'<entry name="lastactivemodule">[^<]*</entry>',

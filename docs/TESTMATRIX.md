@@ -108,3 +108,48 @@ Zusätzlich: `Force to uninstall on update = no` (sonst versucht der Wizard die
 Vorversion zu deinstallieren und bricht bei leerer Uninstall-Liste ab) und
 `DoUpdateInStartUp = false` in `InstallerSettings.xml` (der Auto-Update-Check
 fragt den Katalog per http ab und scheitert an 308).
+
+### Laufzeitmatrix mit dem installierten Stand (11.12.2026)
+
+Client: `runtime-test` (x64, MediaPortal 1.39), Skin aus der echten
+Installation synchronisiert (2.548 Dateien).
+
+| Fenster | Skin geladen | Typfehler | missing control ids |
+|---|---|---|---|
+| 1 Home | TITANIUS | 0 | 0 |
+| 2 Pictures | TITANIUS | 0 | 60 |
+| 4 Settings | TITANIUS | 0 | 56 |
+| 6 Videos | TITANIUS | 0 | 56 |
+| 501 Music Songs | TITANIUS | 0 | 68 |
+| 510 Now Playing | TITANIUS | 0 | 60 |
+| 4587 DialogPreview (neue ID) | TITANIUS | 0 | 60 |
+| 30 Radio | not_found | 0 | 62 |
+| 600 TV Guide | not_found | 0 | 62 |
+| 3 / 5 | not_found | 0 | – |
+
+- 30 und 600 sind **keine** Skin-Fehler: derselbe Client meldet mit dem
+  mitgelieferten Titan dieselben `not_found`-Zeilen (Live-TV/Radio im
+  Testclient nicht erreichbar).
+- 3 und 5 existieren in keinem der beiden Skins.
+- Die 56–68 `missing control id`-Warnungen sind Engine-Erwartungen für
+  Overlays (Video/Music/Keyboard); Titan erzeugt im selben Lauf 54–60.
+
+### Themes
+
+`tools/run_themes.py` schreibt das Theme in `SkinSettings.xml` (Section
+`theme`, gelesen über `SKSettings`, **nicht** `MediaPortal.xml`):
+
+| Theme | geladen | Typfehler |
+|---|---|---|
+| As blue as blue can be | ja | 0 |
+| Blue for boys pink for girls | ja | 0 |
+| Box Fire! | ja | 0 |
+| Grey with holes | ja | 0 |
+| The aliens are coming! | ja | 0 |
+
+### Fenster-ID-Abdeckung
+
+Titanius definiert **263** Fenster-IDs, Titan 167. Nur in Titan vorhanden sind
+6 Plugin-Fenster (Shoutcast 2345, myweather 2600, tvgemist 6799,
+PowerControl 7983, MP1StudioSettings 8917, Pandora 82341) — Plugins sind nicht
+Teil des Skins.
