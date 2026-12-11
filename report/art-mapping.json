@@ -35,5 +35,13 @@
  "viewport_long.png": "video_thumb_mask.png",
  "viewport_thumbs.png": "video_thumb_mask.png",
  "viewport_tv_guide_10rows.png": "panel_tv_guide_11rows.png",
- "recording_background_nofocus.png": "recordings_thumb_focus.png"
+ "recording_background_nofocus.png": "recordings_thumb_focus.png",
+ "folder_focus.png": "defaultFolderBig.png",
+ "amazonlogo.png": "missing_coverart.png",
+ "coverart_logo.png": "missing_coverart.png",
+ "VisualizationTrackInfo.png": "info_bar.png",
+ "logo_gap.png": "logo_play.png",
+ "logo_gapless.png": "logo_play.png",
+ "logo_crossfade.png": "logo_play.png",
+ "Animations/Background_stage.png": "background.png"
 }

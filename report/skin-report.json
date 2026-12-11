@@ -2,9 +2,6 @@
   "skin": "C:\\OpenCode\\Titanius\\tree\\skin\\TITANIUS",
   "xml_count": 535,
   "unresolved_textures": {
-    "Animations\\Background_stage.png": [
-      "MusicMenu.xml"
-    ],
     "BasicHomeBG\\music_default.jpg": [
       "MyRadioLastFM.xml"
     ],
@@ -24,15 +21,8 @@
       "Emulators2.details.xml",
       "Emulators2.views.xml"
     ],
-    "VisualizationTrackInfo.png": [
-      "MyMusicFullScreenVisualization.xml"
-    ],
     "action_menu.png": [
       "FritzManager.xml"
-    ],
-    "amazonlogo.png": [
-      "MyMusicCoverArtGrabberProgress.xml",
-      "MyMusicCoverArtGrabberResults.xml"
     ],
     "background_volume.png": [
       "VolumeControlPlayback.xml",
@@ -71,9 +61,6 @@
     "button_volume_up_nofocus.png": [
       "VolumeControl.xml"
     ],
-    "coverart_logo.png": [
-      "MyMusicCoverArtGrabberProgress.xml"
-    ],
     "dialogue_shutdown_focus.png": [
       "ClickfinderProgramGuideDialogSelect2.xml",
       "dialogProgress.xml"
@@ -81,9 +68,6 @@
     "dialogue_shutdown_nofocus.png": [
       "ClickfinderProgramGuideDialogSelect2.xml",
       "dialogProgress.xml"
-    ],
-    "folder_focus.png": [
-      "references.xml"
     ],
     "hover_mytorrents.png": [
       "MP-MyTorrents.xml"
@@ -96,15 +80,6 @@
     ],
     "list-nofocus.png": [
       "ClickfinderProgramGuideSetting.xml"
-    ],
-    "logo_crossfade.png": [
-      "MyMusicFullScreenVisualization.xml"
-    ],
-    "logo_gap.png": [
-      "MyMusicFullScreenVisualization.xml"
-    ],
-    "logo_gapless.png": [
-      "MyMusicFullScreenVisualization.xml"
     ],
     "music_listview_mask.png": [
       "MyRadioLastFM.xml"
@@ -155,16 +130,13 @@
     ]
   },
   "baseline_textures": {
-    "Animations\\Background_stage.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "BasicHomeBG\\music_default.jpg": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "ClickfinderPG_overlay.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "EQ_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "MusicPlayingNow_EQ.gif": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "Picture_cover.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "Star-Favorite_big.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
-    "VisualizationTrackInfo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "action_menu.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
-    "amazonlogo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "background_volume.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "bg.jpg": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "bg_facade_line_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
@@ -177,17 +149,12 @@
     "button_volume_down_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "button_volume_up_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "button_volume_up_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
-    "coverart_logo.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "dialogue_shutdown_focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "dialogue_shutdown_nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
-    "folder_focus.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "hover_mytorrents.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "lastfm_details_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "list-focus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "list-nofocus.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
-    "logo_crossfade.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "logo_gap.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
-    "logo_gapless.png": "offen (Phase 4b): im 2015er-Paket und in den 1.39-Referenzskins nicht vorhanden",
     "music_listview_mask.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "music_nowplaying_bg.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",
     "music_thumb_big_overlay_reflect.png": "plugin-provided: Asset kommt mit dem Plugin-Paket",

@@ -104,7 +104,8 @@ def main() -> None:
         item = ET.SubElement(file_items, "FileItem", InstallType="CopyFile",
                              SystemFile="false", Modified="true")
         ET.SubElement(item, "Param1")
-        ET.SubElement(item, "UpdateOption").text = "AlwaysOverwrite"
+        option = "NeverOverwrite" if name.lower() == "skinsettings.xml" else "AlwaysOverwrite"
+        ET.SubElement(item, "UpdateOption").text = option
         ET.SubElement(item, "LocalFileName").text = local
         uid = uuid.uuid5(NS, local)
         ET.SubElement(item, "ZipFileName").text = f"Installer{{CopyFile}}\\{{{uid}}}-{name}"

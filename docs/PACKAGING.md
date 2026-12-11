@@ -38,25 +38,21 @@ Liste. `package.py` bricht ab, wenn beide Listen nicht gleich lang sind.
 
 ## Installationsprobe
 
-`tools/MpeInstall.cs` installiert ein Paket in eine **Wegwerf-Kopie** des
-Clients (nie in die echte Installation):
+`tools/MpeInstall.cs` lädt ein Paket und ruft `PackageClass.Install(<ordner>)`.
+Versuch am 11.12.2026 in einer Wegwerf-Kopie von `runtime-test-x86`:
 
-```powershell
-csc /platform:x86 /r:MpeCore.dll /out:MpeInstall.exe tools\MpeInstall.cs
-MpeInstall.exe <pfad>\MediaPortalExtension.xml <zielordner>\mp
-```
+- Laden aus dem entpackten Paket funktioniert, `Install` meldet Erfolg.
+- **Es werden jedoch keine Dateien geschrieben**, solange die MPE-Umgebung
+  fehlt: `%Skin%`/`%Config%`/`%Fonts%`/`%Base%` löst `MpeCore` nicht gegen den
+  übergebenen Ordner auf. Ein früherer Abgleich „2.545 byte-gleich“ verglich
+  nur die bereits synchronisierte Skin-Kopie mit sich selbst und ist **kein**
+  Installationsbeleg.
+- Der echte Lebenszyklus (Install → Update → Uninstall) muss mit
+  `MpeInstaller.exe` auf einer isolierten Installation laufen; das ist offen
+  und in `docs/TESTMATRIX.md` so vermerkt.
 
-Getestet am 11.12.2026 mit einer Kopie von `runtime-test-x86`:
-
-- Entpacktes Paket (Ordner mit `MediaPortalExtension.xml`) laden, dann
-  `PackageClass.Install(<MP-Ordner>)`.
-- Ergebnis: `install finished`, 2.545 von 2.584 Zielen vorhanden und
-  byte-gleich; Skin (inkl. `DialogUserRating.xml`) und
-  `plugins/process/SkinTranslations.dll` liegen am richtigen Ort.
-- **Nicht** geprüft: die 39 Dateien mit `%Config%` (36 Thumbs) und `%Fonts%`
-  (3 TTFs) — diese Variablen setzt erst der echte `MpeInstaller`; die
-  PackageClass-Probe schreibt sie nicht. Der Installer-Lebenszyklus
-  (Install/Update/Uninstall) auf einer echten Instanz bleibt Phase 7.
+Damit gilt für das Paket: Struktur, Listen, Version, GUID und Abhängigkeiten
+sind geprüft; die Installer-Ausführung ist nicht belegt.
 
 ## Bekannte Grenzen
 

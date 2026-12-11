@@ -22,13 +22,17 @@ führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
   TV-OSD ergänzt; Aufnahme-Thumbnails mit `keepaspectratio`/`centered`/`zoom`;
   12 leere Font-Angaben ersetzt. Offen: SkinSettings-Ausdrücke (MP1-5257).
 - **Phase 4 teilweise erledigt:** 21 Fontnamen definiert, `titan.version.xml`
-  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 34 fehlende
-  Texturen auf vorhandene Titanius-Assets umgebogen. Offen: 8 echte
-  Grafik-Lücken und 40 plugin-provided Assets (Baseline).
+  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 42 fehlende
+  Texturen auf vorhandene Titanius-Assets umgebogen. Offen: nur noch
+  40 plugin-provided Assets in der Baseline, keine eigenen Lücken.
+- **Phase 5 erledigt:** alle fünf Themes laden (`using theme …`), 0 Typfehler.
 - **Phase 6 erledigt:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` gebaut
-  (2.584 Dateien, 141 MB, SHA-256 `d654fd42…42ef5ef`), GUID und Skin-Version
-  unverändert, AnyCPU, MP-1.39-Abhängigkeit gesetzt. Pipeline und Prüfungen in
-  `docs/PACKAGING.md`.
+  (2.592 Dateien, 141,9 MB, SHA-256 `88ae9ead…bb53d6`), GUID und Skin-Version
+  unverändert, AnyCPU, MP-1.39-Abhängigkeit gesetzt, `SkinSettings.xml` mit
+  `NeverOverwrite`. Pipeline und Prüfungen in `docs/PACKAGING.md`.
+- **Phase 7 teilweise:** Fenster BasicHome, MyPictures, Settings, MyVideos,
+  MyMusic, PlayingNow geöffnet, 0 Typfehler; TV/Radio brauchen einen Client mit
+  TV-Service. Installer-Lebenszyklus offen (`docs/TESTMATRIX.md`).
 - Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
 - Port-Plan: `docs/PLAN-1.39.md`.
 

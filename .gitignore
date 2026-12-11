@@ -16,3 +16,6 @@ report/*.log
 
 # Isolierter MPEI-Installtest
 _test/
+
+# Wegwerf-Installationsproben
+_lifecycle/

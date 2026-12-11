@@ -1818,6 +1818,13 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/amazonlogo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b83f647b-d966-571e-a7eb-32e54dd90eeb}-amazonlogo.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\amazonlogo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>tree/skin/TITANIUS/Media/Animations/AnVu/VU1.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{a85ac3b1-6d19-5ca8-a172-69d681e4e8a6}-VU1.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\Animations\AnVu\VU1.png</DestinationFilename>
@@ -1919,6 +1926,13 @@
               <LocalFileName>tree/skin/TITANIUS/Media/Animations/AnVu/VU9.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{8f57c63b-c413-5daa-bec4-80376842f79a}-VU9.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\Animations\AnVu\VU9.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/Animations/Background_stage.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7b68bc45-2843-5ac3-a33e-4519a9205665}-Background_stage.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\Animations\Background_stage.png</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
@@ -4177,6 +4191,13 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/coverart_logo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6add84da-e377-50f8-89eb-ad5c199aecca}-coverart_logo.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\coverart_logo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>tree/skin/TITANIUS/Media/defaultAlbum.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{ff38e765-f9f9-53a5-9f46-66bf953e3872}-defaultAlbum.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\defaultAlbum.png</DestinationFilename>
@@ -4642,6 +4663,13 @@
               <LocalFileName>tree/skin/TITANIUS/Media/filmstrip_overlay_recordings.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{bf55e5b4-61ad-5e37-8980-36fca23e7f1d}-filmstrip_overlay_recordings.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\filmstrip_overlay_recordings.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/folder_focus.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{98beb315-4913-55ed-a4b6-db0ea0beb8b7}-folder_focus.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\folder_focus.png</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
@@ -5794,9 +5822,30 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/logo_crossfade.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9e598e10-89dd-5cbb-a498-42f2deaf6db9}-logo_crossfade.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\logo_crossfade.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>tree/skin/TITANIUS/Media/logo_fastforward.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{7d73997e-ccb9-5c5b-a2e7-26f0a2fcbb03}-logo_fastforward.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\logo_fastforward.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/logo_gap.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b402d8b7-86b0-5fb1-a43f-eb559f516224}-logo_gap.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\logo_gap.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/logo_gapless.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e7d6b2fa-d529-5441-b297-42717cdccfa6}-logo_gapless.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\logo_gapless.png</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
@@ -13879,6 +13928,13 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>tree/skin/TITANIUS/Media/VisualizationTrackInfo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{48e83e38-c42a-5179-b5db-b655270db0c0}-VisualizationTrackInfo.png</ZipFileName>
+              <DestinationFilename>%Skin%\TITANIUS\Media\VisualizationTrackInfo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>tree/skin/TITANIUS/Media/volume.states.mute.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{617f06a1-cd74-51b6-b066-fb5e5a44935c}-volume.states.mute.png</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\Media\volume.states.mute.png</DestinationFilename>
@@ -16699,7 +16755,7 @@
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
-              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <UpdateOption>NeverOverwrite</UpdateOption>
               <LocalFileName>tree/skin/TITANIUS/SkinSettings.xml</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{5b07e68c-b4d3-5b1c-bab6-2f570d867a3c}-SkinSettings.xml</ZipFileName>
               <DestinationFilename>%Skin%\TITANIUS\SkinSettings.xml</DestinationFilename>
@@ -20036,6 +20092,13 @@
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/amazonlogo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b83f647b-d966-571e-a7eb-32e54dd90eeb}-amazonlogo.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\amazonlogo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
         <LocalFileName>tree/skin/TITANIUS/Media/Animations/AnVu/VU1.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{a85ac3b1-6d19-5ca8-a172-69d681e4e8a6}-VU1.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\Animations\AnVu\VU1.png</DestinationFilename>
@@ -20137,6 +20200,13 @@
         <LocalFileName>tree/skin/TITANIUS/Media/Animations/AnVu/VU9.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{8f57c63b-c413-5daa-bec4-80376842f79a}-VU9.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\Animations\AnVu\VU9.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/Animations/Background_stage.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7b68bc45-2843-5ac3-a33e-4519a9205665}-Background_stage.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\Animations\Background_stage.png</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
@@ -22395,6 +22465,13 @@
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/coverart_logo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6add84da-e377-50f8-89eb-ad5c199aecca}-coverart_logo.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\coverart_logo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
         <LocalFileName>tree/skin/TITANIUS/Media/defaultAlbum.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{ff38e765-f9f9-53a5-9f46-66bf953e3872}-defaultAlbum.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\defaultAlbum.png</DestinationFilename>
@@ -22860,6 +22937,13 @@
         <LocalFileName>tree/skin/TITANIUS/Media/filmstrip_overlay_recordings.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{bf55e5b4-61ad-5e37-8980-36fca23e7f1d}-filmstrip_overlay_recordings.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\filmstrip_overlay_recordings.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/folder_focus.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{98beb315-4913-55ed-a4b6-db0ea0beb8b7}-folder_focus.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\folder_focus.png</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
@@ -24012,9 +24096,30 @@
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/logo_crossfade.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9e598e10-89dd-5cbb-a498-42f2deaf6db9}-logo_crossfade.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\logo_crossfade.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
         <LocalFileName>tree/skin/TITANIUS/Media/logo_fastforward.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{7d73997e-ccb9-5c5b-a2e7-26f0a2fcbb03}-logo_fastforward.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\logo_fastforward.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/logo_gap.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b402d8b7-86b0-5fb1-a43f-eb559f516224}-logo_gap.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\logo_gap.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/logo_gapless.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e7d6b2fa-d529-5441-b297-42717cdccfa6}-logo_gapless.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\logo_gapless.png</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
@@ -32097,6 +32202,13 @@
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>tree/skin/TITANIUS/Media/VisualizationTrackInfo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{48e83e38-c42a-5179-b5db-b655270db0c0}-VisualizationTrackInfo.png</ZipFileName>
+        <DestinationFilename>%Skin%\TITANIUS\Media\VisualizationTrackInfo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
         <LocalFileName>tree/skin/TITANIUS/Media/volume.states.mute.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{617f06a1-cd74-51b6-b066-fb5e5a44935c}-volume.states.mute.png</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\Media\volume.states.mute.png</DestinationFilename>
@@ -34917,7 +35029,7 @@
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <UpdateOption>NeverOverwrite</UpdateOption>
         <LocalFileName>tree/skin/TITANIUS/SkinSettings.xml</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{5b07e68c-b4d3-5b1c-bab6-2f570d867a3c}-SkinSettings.xml</ZipFileName>
         <DestinationFilename>%Skin%\TITANIUS\SkinSettings.xml</DestinationFilename>

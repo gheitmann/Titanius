@@ -206,14 +206,16 @@ entfernen; jede Erledigung streicht den Baseline-Eintrag.
 - Pipeline: `tools/build_template.py` → `tools/MpeIndex` (MpeCore regeneriert
   die `UniqueFileList`) → `tools/package.py`; dokumentiert in
   `docs/PACKAGING.md`.
-- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.257.081 Bytes,
-  SHA-256 `d654fd42…42ef5ef`, 2.584 Dateien + Beschreibung = 2.585 ZIP-Einträge.
+- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.868.291 Bytes,
+  SHA-256 `88ae9ead…bb53d6`, 2.592 Dateien + Beschreibung = 2.593 ZIP-Einträge.
 - GUID `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` unverändert, Version 1.8.0.0,
   `PlatformCompatibility = AnyCPU`, Abhängigkeiten 1.4.0.0–1.999.999.999
   (WarnOnly) plus Skin 1.4.0.0.
-- Installationsprobe in einer Wegwerf-Kopie: 2.545/2.584 Ziele byte-gleich,
-  Skin und Prozess-Plugin korrekt; die 39 `%Config%`/`%Fonts%`-Dateien
-  schreibt erst der echte MpeInstaller (Phase 7).
+- `SkinSettings.xml` wird mit `NeverOverwrite` ausgeliefert, damit
+  Nutzereinstellungen beim Update erhalten bleiben.
+- Installer-Ausführung noch nicht belegt: `PackageClass.Install` schreibt
+  außerhalb der MPE-Umgebung keine Dateien; der echte Lebenszyklus gehört zu
+  Phase 7 (siehe `docs/PACKAGING.md`, `docs/TESTMATRIX.md`).
 
 - Neues MPEI mit MPE Maker/MpeCore bauen: gleiche Extension-GUID,
   Version **1.8.0.0** (neue Fenster, neues Verhalten), Min-Version 1.39.0.0.
@@ -235,6 +237,14 @@ entfernen; jede Erledigung streicht den Baseline-Eintrag.
 Update und Deinstallation auf einer sauberen 1.39-Instanz.
 
 ### Phase 7 — Testmatrix und Release (2–3 Tage)
+
+**Stand (11.12.2026): teilweise erledigt, siehe `docs/TESTMATRIX.md`.**
+- Fenster direkt gestartet: BasicHome, MyPictures, Settings, MyVideos,
+  MyMusic, MyMusicPlayingNow — alle geöffnet, 0 Typfehler.
+- TV Home, MyRadio, TV Guide: `Could not find window` — TV-Plugin/Service im
+  Testclient deaktiviert; offen für einen Client mit TV-Service.
+- Themes: 5/5 laden, `using theme …`, 0 Typfehler.
+- MPEI-Lebenszyklus (Install/Update/Uninstall über `MpeInstaller`) offen.
 
 Jede Zeile wird im isolierten Client geöffnet, Log geprüft, Screenshot abgelegt:
 
