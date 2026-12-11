@@ -27,12 +27,13 @@ führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
   40 plugin-provided Assets in der Baseline, keine eigenen Lücken.
 - **Phase 5 erledigt:** alle fünf Themes laden (`using theme …`), 0 Typfehler.
 - **Phase 6 erledigt:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` gebaut
-  (2.592 Dateien, 141,9 MB, SHA-256 `88ae9ead…bb53d6`), GUID und Skin-Version
+  (2.592 Dateien, 141,9 MB, SHA-256 `10ef8799…98848`), GUID und Skin-Version
   unverändert, AnyCPU, MP-1.39-Abhängigkeit gesetzt, `SkinSettings.xml` mit
   `NeverOverwrite`. Pipeline und Prüfungen in `docs/PACKAGING.md`.
 - **Phase 7 teilweise:** Fenster BasicHome, MyPictures, Settings, MyVideos,
-  MyMusic, PlayingNow geöffnet, 0 Typfehler; TV/Radio brauchen einen Client mit
-  TV-Service. Installer-Lebenszyklus offen (`docs/TESTMATRIX.md`).
+  MyMusic, PlayingNow sowie mit aktivem TvPlugin TV Home, MyRadio und TV Guide
+  geöffnet, jeweils 0 Typfehler; echte TV-Wiedergabe braucht einen Client mit
+  laufendem TV-Service. Installer-Lebenszyklus offen (`docs/TESTMATRIX.md`).
 - Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
 - Port-Plan: `docs/PLAN-1.39.md`.
 

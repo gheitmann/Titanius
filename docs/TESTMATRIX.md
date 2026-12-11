@@ -15,14 +15,18 @@ danach wird die Konfiguration zurückgestellt.
 | 6 | MyVideos | geöffnet | 0 |
 | 501 | MyMusic (Songs) | geöffnet | 0 |
 | 510 | MyMusicPlayingNow | geöffnet | 0 |
-| 1 | TV Home | **nicht geöffnet** — `Could not find window 1` | 0 |
-| 30 | MyRadio | **nicht geöffnet** — `Could not find window 30` | 0 |
-| 600 | TV Guide | **nicht geöffnet** — `Could not find window 600` | 0 |
+| 1 | TV Home | geöffnet (TvPlugin aktiviert) | 0 |
+| 30 | MyRadio | geöffnet (TvPlugin aktiviert) | 0 |
+| 600 | TV Guide | geöffnet (TvPlugin aktiviert) | 0 |
 
-TV und Radio sind im Testclient deaktiviert (kein TV-Service, TvPlugin aus), um
-Fokus-/Verbindungsfehler bei den übrigen Tests zu vermeiden. Die drei Fenster
-brauchen einen Client mit laufendem TV-Service; das ist der einzige offene
-Runtime-Punkt.
+TV, Radio und TV-Guide wurden im zweiten Durchlauf mit aktivem `TvPlugin`
+getestet: Die Fenster laden und rendern den Skin, auch ohne verbundenen
+TV-Service. Dabei fiel ein echter Typfehler auf: in `tvOSD.xml` lag die ID 32
+doppelt (Textbox „On tv NOW and NEXT“ und Button „Channel Button Down“); die
+Textbox wurde auf 9032 umnummeriert. Danach alle drei Fenster mit 0 Typfehlern.
+
+Offen bleibt nur ein Client mit **laufendem** TV-Service für echte
+TV-Wiedergabe (Umschalten, Aufnahme, Timeshift).
 
 ## Themes
 

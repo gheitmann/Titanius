@@ -1,0 +1,323 @@
+[2026-12-11 09:44:44,295] [Log    ] [MPMain   ] [INFO ] - Main: MediaPortal SetProcessDPIAware 1
+[2026-12-11 09:44:44,309] [Log    ] [MPMain   ] [INFO ] - Main: MediaPortal x64 v1.39.0.0 is starting up on Windows 11 Home x64 [10.0.26340.0]
+[2026-12-11 09:44:44,311] [Log    ] [MPMain   ] [INFO ] - Windows Media Player: [12.0.26100.10147]
+[2026-12-11 09:44:44,312] [Log    ] [MPMain   ] [INFO ] - Build: 1.39.0.0
+[2026-12-11 09:44:44,312] [Log    ] [MPMain   ] [INFO ] - Main: Minimum number of worker threads to 32/16
+[2026-12-11 09:44:44,314] [Log    ] [MPMain   ] [INFO ] - Main: Using Directories:
+[2026-12-11 09:44:44,315] [Log    ] [MPMain   ] [INFO ] - Base - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal
+[2026-12-11 09:44:44,315] [Log    ] [MPMain   ] [INFO ] - Log - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Log
+[2026-12-11 09:44:44,316] [Log    ] [MPMain   ] [INFO ] - Skin - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin
+[2026-12-11 09:44:44,316] [Log    ] [MPMain   ] [INFO ] - Language - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language
+[2026-12-11 09:44:44,316] [Log    ] [MPMain   ] [INFO ] - Database - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Database
+[2026-12-11 09:44:44,316] [Log    ] [MPMain   ] [INFO ] - Plugins - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins
+[2026-12-11 09:44:44,317] [Log    ] [MPMain   ] [INFO ] - Thumbs - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Thumbs
+[2026-12-11 09:44:44,317] [Log    ] [MPMain   ] [INFO ] - Cache - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache
+[2026-12-11 09:44:44,317] [Log    ] [MPMain   ] [INFO ] - Weather - C:\ProgramData\Team MediaPortal\MediaPortal\skin\DefaultWide HD\Media\Weather
+[2026-12-11 09:44:44,317] [Log    ] [MPMain   ] [INFO ] - Config - C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Config
+[2026-12-11 09:44:44,318] [Log    ] [MPMain   ] [INFO ] - Main: Assembly creation time: 13.10.2026 09:24:54 (UTC)
+[2026-12-11 09:44:44,319] [Log    ] [MPMain   ] [INFO ] - Main: Set current directory to: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal
+[2026-12-11 09:44:44,326] [Log    ] [MPMain   ] [INFO ] - Loading selected language: English
+[2026-12-11 09:44:44,345] [Log    ] [MPMain   ] [INFO ] - Loading localized Strings - Path: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language Culture: en  Language: English Prefix: False
+[2026-12-11 09:44:44,350] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 09:44:44,392] [Log    ] [MPMain   ] [INFO ] - Main: Skin is TITANIUS using theme Skin default
+[2026-12-11 09:44:44,395] [Log    ] [MPMain   ] [INFO ] - Main: TV service is stopped, so we try start it...
+[2026-12-11 09:44:44,396] [Log    ] [SplashScreen] [INFO ] - SplashScreen: Splash screen is using screen: \\.\DISPLAY1 (Position: 0,0 Dimensions: 3440x1440)
+[2026-12-11 09:44:44,403] [Log    ] [MPMain   ] [INFO ] - TvService seems to be already starting up. Der Dienst TVService kann nicht auf dem Computer . geöffnet werden.
+[2026-12-11 09:44:44,427] [Log    ] [SplashScreen] [INFO ] - Version: Application 1.39
+[2026-12-11 09:44:44,427] [Log    ] [SplashScreen] [INFO ] - Edition/Codename: Endurance
+[2026-12-11 09:45:29,520] [Error  ] [MPMain   ] [ERROR] - MediaPortal: WaitForStatus Der Vorgang wurde nicht abgeschlossen, da der Timeout abgelaufen ist.
+[2026-12-11 09:45:29,544] [Log    ] [MPMain   ] [INFO ] - Main: Startup of the TV service failed - current status: Stopped
+[2026-12-11 09:45:29,544] [Log    ] [MPMain   ] [INFO ] - Main: TV service is in status Stopped - proceeding...
+[2026-12-11 09:45:29,568] [Log    ] [MPMain   ] [INFO ] - Main: MP is using screen: \\.\DISPLAY1 (Position: 0,0 Dimensions: 3440x1440)
+[2026-12-11 09:45:29,568] [Log    ] [MPMain   ] [INFO ] - Main: Checking for running MediaPortal instance
+[2026-12-11 09:45:29,568] [Log    ] [MPMain   ] [INFO ] - Main: Deleting old log\capture.log
+[2026-12-11 09:45:29,572] [Log    ] [MPMain   ] [INFO ] - Main: Checking skin version
+[2026-12-11 09:45:29,584] [Log    ] [MPMain   ] [INFO ] - Main: Init playlist player
+[2026-12-11 09:45:29,586] [Log    ] [MPMain   ] [INFO ] - Main: Init players
+[2026-12-11 09:45:29,609] [Log    ] [MPMain   ] [INFO ] - Thumbs: MediaPortal is using high quality thumbnails
+[2026-12-11 09:45:29,694] [Log    ] [MPMain   ] [INFO ] - D3D: GPU 'AMD Radeon RX 6650 XT' is using driver version '32.0.21045.29003'
+[2026-12-11 09:45:29,695] [Log    ] [MPMain   ] [INFO ] - D3D: Vertex shader version: 3.0
+[2026-12-11 09:45:29,695] [Log    ] [MPMain   ] [INFO ] - D3D: Pixel shader version: 3.0
+[2026-12-11 09:45:29,695] [Log    ] [MPMain   ] [INFO ] - D3D: Device Caps: ExecuteSystemMemory, ExecuteVideoMemory, TLVertexSystemMemory, TLVertexVideoMemory, TextureVideoMemory, DrawPrimTLVertex, CanRenderAfterFlip, TextureNonLocalVideoMemory, DrawPrimitives2, DrawPrimitives2Extended, HWTransformAndLight, CanBlitSysToNonLocal, HWRasterization, PureDevice
+[2026-12-11 09:45:29,696] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization in hardware
+[2026-12-11 09:45:29,696] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization, transformation, lighting in hardware
+[2026-12-11 09:45:29,696] [Log    ] [MPMain   ] [INFO ] - D3D: GPU supports rasterization, transformations, lighting, and shading in hardware
+[2026-12-11 09:45:29,696] [Log    ] [MPMain   ] [INFO ] - D3D: GPU unconditionally supports textures with dimensions that are not powers of two
+[2026-12-11 09:45:29,700] [Log    ] [MPMain   ] [INFO ] - Loading references from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\references.xml
+[2026-12-11 09:45:29,701] [Log    ] [MPMain   ] [INFO ] - Original skin size: 1920x1080
+[2026-12-11 09:45:29,712] [Log    ] [MPMain   ] [INFO ] - D3D: FindBestWindowedMode: 3440x1440
+[2026-12-11 09:45:29,717] [Log    ] [MPMain   ] [INFO ] - D3D: BuildPresentParams CalcMaxClientArea from: 1936x1119
+[2026-12-11 09:45:29,717] [Log    ] [MPMain   ] [INFO ] - D3D: BuildPresentParams screen WorkingArea from: 120x0
+[2026-12-11 09:45:29,718] [Log    ] [MPMain   ] [INFO ] - D3D: Creating DirectX9Ex device
+[2026-12-11 09:45:29,770] [Log    ] [MPMain   ] [INFO ] - D3D: Current refreshrate = 100Hz 
+[2026-12-11 09:45:29,776] [Log    ] [MPMain   ] [INFO ] - GraphicContext: MP will render at 100 FPS, use animations = False
+[2026-12-11 09:45:29,778] [Log    ] [MPMain   ] [INFO ] - Main: Activation request received
+[2026-12-11 09:45:29,795] [Log    ] [MPMain   ] [INFO ] - TexturePacker:Dispose()
+[2026-12-11 09:45:29,797] [Log    ] [MPMain   ] [INFO ] - Startup: Load keymap.xml
+[2026-12-11 09:45:29,798] [Log    ] [MPMain   ] [INFO ] - Load key mapping from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Config\keymap.xml
+[2026-12-11 09:45:29,801] [Log    ] [MPMain   ] [INFO ] - Startup: Caching Graphics
+[2026-12-11 09:45:29,825] [Log    ] [MPMain   ] [INFO ] - Startup: Loading Fonts
+[2026-12-11 09:45:29,829] [Log    ] [MPMain   ] [INFO ] - Load fonts from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\fonts.xml
+[2026-12-11 09:45:29,996] [Log    ] [MPMain   ] [INFO ] - [MediaInfoDatabaseSqlLite][open] Opening the database...
+[2026-12-11 09:45:29,997] [Log    ] [MPMain   ] [INFO ] - SQLiteClient: Using SQLite 3.53.3
+[2026-12-11 09:45:30,007] [Log    ] [MPMain   ] [INFO ] - [MediaInfoDatabaseSqlLite][open] Database opened.
+[2026-12-11 09:45:30,008] [Log    ] [MPMain   ] [INFO ] - [NotifyMessageServiceSqLite][open] Opening the database...
+[2026-12-11 09:45:30,010] [Log    ] [MPMain   ] [INFO ] - [NotifyMessageServiceSqLite][open] Database opened.
+[2026-12-11 09:45:30,016] [Log    ] [MPMain   ] [WARN ] - GraphicContext: NO screen calibration file found for resolution 1904x1071!
+[2026-12-11 09:45:30,040] [Log    ] [MPMain   ] [INFO ] - Startup: Loading and Starting Window Plugins
+[2026-12-11 09:45:30,048] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\APODPlugin.dll' file version: 1.0.7.0
+[2026-12-11 09:45:30,058] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\BingImage.dll' file version: 1.0.0.0
+[2026-12-11 09:45:30,061] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\BouncyCastle.Crypto.dll' file version: 1.9.0+0f827cc3e7
+[2026-12-11 09:45:30,085] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Common.GUIPlugins.dll' file version: 1.39.0.0
+[2026-12-11 09:45:30,096] [Log    ] [MPMain   ] [INFO ] - Loading references from: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\references.xml
+[2026-12-11 09:45:30,097] [Log    ] [MPMain   ] [INFO ] - Original skin size: 1920x1080
+[2026-12-11 09:45:30,170] [Log    ] [MPMain   ] [INFO ] - GUIControlFactory.Create: Die Länge darf nicht kleiner als 0 (null) sein.
+Parametername: length
+
+   bei System.String.Substring(Int32 startIndex, Int32 length)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateSingleString(String strCondition)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateBooleanExpression(String expression)
+   bei MediaPortal.GUI.Library.GUIControlFactory.GetConditionalVisibility(XmlNode element, GUIControl control, Int32& condition, Boolean& allowHiddenFocus)
+   bei MediaPortal.GUI.Library.GUIControlFactory.UpdateControlWithXmlData(GUIControl control, Type controlType, XmlNode pControlNode, IDictionary`2 defines, String filename)
+   bei MediaPortal.GUI.Library.GUIControlFactory.Create(Int32 dwParentId, XmlNode pControlNode, IDictionary`2 defines, String filename)
+
+
+[2026-12-11 09:45:30,171] [Log    ] [MPMain   ] [INFO ] - Parent: 2901 Id: 0
+[2026-12-11 09:45:30,195] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:30,224] [Log    ] [MPMain   ] [INFO ] - GUIControlFactory.Create: Die Länge darf nicht kleiner als 0 (null) sein.
+Parametername: length
+
+   bei System.String.Substring(Int32 startIndex, Int32 length)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateSingleString(String strCondition)
+   bei MediaPortal.GUI.Library.GUIInfoManager.TranslateBooleanExpression(String expression)
+   bei MediaPortal.GUI.Library.GUIControlFactory.GetConditionalVisibility(XmlNode element, GUIControl control, Int32& condition, Boolean& allowHiddenFocus)
+   bei MediaPortal.GUI.Library.GUIControlFactory.UpdateControlWithXmlData(GUIControl control, Type controlType, XmlNode pControlNode, IDictionary`2 defines, String filename)
+   bei MediaPortal.GUI.Library.GUIControlFactory.Create(Int32 dwParentId, XmlNode pControlNode, IDictionary`2 defines, String filename)
+
+
+[2026-12-11 09:45:30,225] [Log    ] [MPMain   ] [INFO ] - Parent: 2901 Id: 0
+[2026-12-11 09:45:30,226] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:30,314] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx20.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,316] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1999
+[2026-12-11 09:45:30,388] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx26.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,389] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1998
+[2026-12-11 09:45:30,458] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx21.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,459] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1997
+[2026-12-11 09:45:30,510] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx23.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,511] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1996
+[2026-12-11 09:45:30,593] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx22.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,595] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1994
+[2026-12-11 09:45:30,699] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx24.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,700] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1993
+[2026-12-11 09:45:30,784] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx27.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:30,785] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1990
+[2026-12-11 09:45:30,789] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 09:45:30,789] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 1 (window property: _videoWindow)
+[2026-12-11 09:45:30,789] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 09:45:30,789] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 09:45:30,790] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 09:45:30,790] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 09:45:30,790] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 09:45:30,790] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 09:45:30,791] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 09:45:30,791] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 09:45:30,792] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 1 (window property: _videoWindow)
+[2026-12-11 09:45:30,792] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 09:45:30,792] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 09:45:30,793] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 09:45:30,793] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 09:45:30,793] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 09:45:30,793] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 09:45:30,793] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\videoOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 09:45:30,800] [Log    ] [MPMain   ] [INFO ] - MusicDatabase: Opening database
+[2026-12-11 09:45:30,802] [Log    ] [MPMain   ] [INFO ] - MusicDatabase: Database opened
+[2026-12-11 09:45:30,831] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 112 (window property: ImgCoverArt)
+[2026-12-11 09:45:30,831] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 999 (window property: VUMeterLeft)
+[2026-12-11 09:45:30,832] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 998 (window property: VUMeterRight)
+[2026-12-11 09:45:30,832] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 30 (window property: btnLastFMLove)
+[2026-12-11 09:45:30,832] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 31 (window property: btnLastFMBan)
+[2026-12-11 09:45:30,840] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 112 (window property: ImgCoverArt)
+[2026-12-11 09:45:30,840] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 999 (window property: VUMeterLeft)
+[2026-12-11 09:45:30,841] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 998 (window property: VUMeterRight)
+[2026-12-11 09:45:30,841] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 30 (window property: btnLastFMLove)
+[2026-12-11 09:45:30,841] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\MyMusicPlayingNow.xml' is missing control id 31 (window property: btnLastFMBan)
+[2026-12-11 09:45:31,126] [Log    ] [MPMain   ] [INFO ] - GUIMusicPlaylist: Loading default playlist default.m3u
+[2026-12-11 09:45:31,174] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx28.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:31,175] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1982
+[2026-12-11 09:45:31,180] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Cornerstone.dll' file version: 1.9.0.0
+[2026-12-11 09:45:31,197] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Cornerstone.MP.dll' file version: 1.9.0.0
+[2026-12-11 09:45:31,199] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Dialogs.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,312] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\stdKeyboard.xml' is missing control id 2 (window property: _background)
+[2026-12-11 09:45:31,314] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\stdKeyboard.xml' is missing control id 2 (window property: _background)
+[2026-12-11 09:45:31,347] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIDisc.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,350] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIGlobalSearch.dll' file version: 2.1.0.12
+[2026-12-11 09:45:31,354] [Log    ] [MPMain   ] [INFO ] - [GlobalSearch] Using language en
+[2026-12-11 09:45:31,362] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIHome.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,382] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIMusic.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,441] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 09:45:31,441] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 1 (window property: _thumbImage)
+[2026-12-11 09:45:31,442] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 09:45:31,442] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 09:45:31,442] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 09:45:31,443] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 09:45:31,443] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 09:45:31,443] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 09:45:31,444] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 09:45:31,444] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 9 (window property: _videoWindow)
+[2026-12-11 09:45:31,445] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 10 (window property: _imageNormal)
+[2026-12-11 09:45:31,445] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 11 (window property: _imageGapless)
+[2026-12-11 09:45:31,445] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 12 (window property: _imageCrossfade)
+[2026-12-11 09:45:31,446] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 0 (window property: _videoRectangle)
+[2026-12-11 09:45:31,447] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 1 (window property: _thumbImage)
+[2026-12-11 09:45:31,447] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 2 (window property: _labelPlayTime)
+[2026-12-11 09:45:31,447] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 3 (window property: _imagePlayLogo)
+[2026-12-11 09:45:31,447] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 4 (window property: _imagePauseLogo)
+[2026-12-11 09:45:31,448] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 5 (window property: _labelInfo)
+[2026-12-11 09:45:31,448] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 6 (window property: _labelBigPlayTime)
+[2026-12-11 09:45:31,448] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 7 (window property: _imageFastForward)
+[2026-12-11 09:45:31,449] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 8 (window property: _imageRewind)
+[2026-12-11 09:45:31,449] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 9 (window property: _videoWindow)
+[2026-12-11 09:45:31,449] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 10 (window property: _imageNormal)
+[2026-12-11 09:45:31,450] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 11 (window property: _imageGapless)
+[2026-12-11 09:45:31,450] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\musicOverlay.xml' is missing control id 12 (window property: _imageCrossfade)
+[2026-12-11 09:45:31,452] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUINotifier.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,460] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIPictures.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,483] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUISettings.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,504] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUISudoku.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,511] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUITetris.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,516] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUITopbar.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,542] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIVideos.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,548] [Log    ] [MPMain   ] [INFO ] - opening video database
+[2026-12-11 09:45:31,566] [Log    ] [MPMain   ] [INFO ] - video database opened
+[2026-12-11 09:45:31,640] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\GUIWikipedia.dll' file version: 1.39.0.0
+[2026-12-11 09:45:31,643] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\HTPCInfo.dll' file version: 2.0.0.0
+[2026-12-11 09:45:31,647] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\IMDb+.dll' file version: 2.1.0.581
+[2026-12-11 09:45:31,934] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\InfoService.dll' file version: 1.9.0.81-4d5ccf8
+[2026-12-11 09:45:31,946] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 09:45:32,310] [Log    ] [MPMain   ] [INFO ] - TexturePacker: Loaded C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Cache\TITANIUS\packedgfx25.png texture:2048x2048 miplevels:1
+[2026-12-11 09:45:32,310] [Log    ] [MPMain   ] [INFO ] - TexturePacker: fontengine add texure:1972
+[2026-12-11 09:45:32,315] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\LogoManager.dll' file version: 1.0.5.63
+[2026-12-11 09:45:32,330] [Log    ] [MPMain   ] [INFO ] - LogoManager: Found and initialized supported TV service provider: "MediaPortal TVE3 engine". 
+[2026-12-11 09:45:32,599] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MailKit.dll' file version: 3.6.0.0
+[2026-12-11 09:45:32,612] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MailTip.dll' file version: 2.0.0.0
+[2026-12-11 09:45:32,616] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MediaTip.dll' file version: 2.0.0.0
+[2026-12-11 09:45:32,617] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MimeKit.dll' file version: 3.6.0.0
+[2026-12-11 09:45:32,628] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MovingPictures.dll' file version: 1.9.7.249
+[2026-12-11 09:45:32,674] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MPEIPlugin.dll' file version: 1.5.0.43
+[2026-12-11 09:45:32,682] [Log    ] [MPMain   ] [INFO ] - [MPEI] Loading settings
+[2026-12-11 09:45:32,776] [Log    ] [MPMain   ] [INFO ] - [MPEI] Using language en
+[2026-12-11 09:45:32,819] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MP-TVSeries.dll' file version: 4.5.1.764
+[2026-12-11 09:45:33,145] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\mvCentral.dll' file version: 1.0.8.453
+[2026-12-11 09:45:33,409] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\MyLyrics.dll' file version: 2.2.1.288
+[2026-12-11 09:45:33,417] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\NLog.dll' file version: 1.0.0.505
+[2026-12-11 09:45:33,422] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\OnlineVideos.MediaPortal1.dll' file version: 2.9.2.0 (git master b3f2fcfb8b3f67cd521ee18c33697cff8b6cf489)
+[2026-12-11 09:45:33,453] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myonlinevideosOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:33,457] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myonlinevideosOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:33,467] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\PowerControl.dll' file version: 1.0.0.0
+[2026-12-11 09:45:33,470] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\ShowTimes.dll' file version: 1.5.3.0
+[2026-12-11 09:45:33,475] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\SleepControl.dll' file version: 1.0.0.0
+[2026-12-11 09:45:33,479] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\SubCentral.dll' file version: 1.2.7
+[2026-12-11 09:45:33,521] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Found TsReader.ax from 13.10.2026 located at C:\Program Files\Team MediaPortal\MediaPortal\TsReader.ax
+[2026-12-11 09:45:33,725] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Buffers.dll' file version: 4.6.28619.01 @BuiltBy: dlab14-DDVSOWINAGE069 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/7601f4f6225089ffb291dc7d58293c7bbf5c5d4f
+[2026-12-11 09:45:33,731] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Memory.dll' file version: 4.6.31308.01 @BuiltBy: cloudtest-841353dfc000000 @Branch: release/2.1-MSRC @SrcCode: https://github.com/dotnet/corefx/tree/32b491939fbd125f304031c35038b1e14b4e3958
+[2026-12-11 09:45:33,733] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Numerics.Vectors.dll' file version: 4.6.26515.06 @BuiltBy: dlab-DDVSOWINAGE059 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/30ab651fcb4354552bd4891619a0bdd81e0ebdbf
+[2026-12-11 09:45:33,738] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Runtime.CompilerServices.Unsafe.dll' file version: 6.0.0+4822e3c3aa77eb82b2fb33c9321f923cf11ddde6
+[2026-12-11 09:45:33,741] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\System.Threading.Tasks.Extensions.dll' file version: 4.6.28619.01 @BuiltBy: dlab14-DDVSOWINAGE069 @Branch: release/2.1 @SrcCode: https://github.com/dotnet/corefx/tree/7601f4f6225089ffb291dc7d58293c7bbf5c5d4f
+[2026-12-11 09:45:33,744] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\Trailers.dll' file version: 1.3.5.126
+[2026-12-11 09:45:33,784] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\TraktPlugin.dll' file version: 6.0.7.474
+[2026-12-11 09:45:34,027] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\TvPlugin.dll' file version: 1.39.0.0
+[2026-12-11 09:45:34,031] [Log    ] [MPMain   ] [INFO ] - RadioHome:OnAdded
+[2026-12-11 09:45:34,049] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\TVCropSettings.xml' is missing control id 2 (window property: btnClose)
+[2026-12-11 09:45:34,050] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\TVCropSettings.xml' is missing control id 2 (window property: btnClose)
+[2026-12-11 09:45:34,058] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\mytvFullScreen.xml' is missing control id 200 (window property: guiNotifier)
+[2026-12-11 09:45:34,060] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\mytvFullScreen.xml' is missing control id 200 (window property: guiNotifier)
+[2026-12-11 09:45:34,101] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\mytvguide.xml' is missing control id 98 (window property: videoBackground)
+[2026-12-11 09:45:34,107] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\mytvguide.xml' is missing control id 98 (window property: videoBackground)
+[2026-12-11 09:45:34,228] [Log    ] [MPMain   ] [INFO ] - TvCropManager: Started
+[2026-12-11 09:45:34,302] [Log    ] [MPMain   ] [INFO ] - TVHome:OnAdded
+[2026-12-11 09:45:34,311] [Log    ] [MPMain   ] [INFO ] - Remote control:master server :Gereon-PC
+[2026-12-11 09:45:34,316] [Log    ] [MPMain   ] [INFO ] - TVHome:OnLoaded
+[2026-12-11 09:45:34,380] [Log    ] [MPMain   ] [INFO ] - newsearch ctor
+[2026-12-11 09:45:34,381] [Log    ] [MPMain   ] [INFO ] - newsearch init
+[2026-12-11 09:45:34,381] [Log    ] [MPMain   ] [INFO ] - newsearch init result:True
+[2026-12-11 09:45:34,382] [Log    ] [MPMain   ] [INFO ] - newsearch ctor
+[2026-12-11 09:45:34,385] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\dialogTVNotifyYesNo.xml' is missing control id 12 (window property: imgLogo)
+[2026-12-11 09:45:34,387] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\dialogTVNotifyYesNo.xml' is missing control id 12 (window property: imgLogo)
+[2026-12-11 09:45:34,392] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:34,395] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml' is missing control id 10 (window property: imgTvChannelLogo)
+[2026-12-11 09:45:34,396] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml' is missing control id 100 (window property: lblCurrentTime)
+[2026-12-11 09:45:34,399] [Log    ] [MPMain   ] [INFO ] - xml:C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml image id:350 width:0 height:0 gfx:-
+[2026-12-11 09:45:34,401] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml' is missing control id 10 (window property: imgTvChannelLogo)
+[2026-12-11 09:45:34,401] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvOSD.xml' is missing control id 100 (window property: lblCurrentTime)
+[2026-12-11 09:45:34,420] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 603
+[2026-12-11 09:45:34,428] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvZAPOSD.xml' is missing control id 100 (window property: lblCurrentTime)
+[2026-12-11 09:45:34,430] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\tvZAPOSD.xml' is missing control id 100 (window property: lblCurrentTime)
+[2026-12-11 09:45:34,452] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\VoiceMemo.dll' file version: 1.0.0.0
+[2026-12-11 09:45:34,455] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\VolumeControl.dll' file version: 1.0.0.0
+[2026-12-11 09:45:34,458] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldClock.dll' file version: 2.0.0.0
+[2026-12-11 09:45:34,461] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldNews.dll' file version: 2.0.2.0
+[2026-12-11 09:45:34,464] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldPlaces.dll' file version: 2.1.1.0
+[2026-12-11 09:45:34,469] [Log    ] [MPMain   ] [INFO ] - PluginManager: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\windows\WorldWeatherLite.dll' file version: 1.3.4.0
+[2026-12-11 09:45:34,488] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 09:45:34,489] [Log    ] [MPMain   ] [INFO ] - Loading localized Strings - Path: C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Language Culture: en  Language: English Prefix: False
+[2026-12-11 09:45:34,490] [Log    ] [MPMain   ] [INFO ] - Loading strings file: strings_en.xml
+[2026-12-11 09:45:34,819] [Log    ] [MPMain   ] [INFO ] - Checking external players plugins compatibility
+[2026-12-11 09:45:34,824] [Log    ] [MPMain   ] [INFO ] - Startup: Initialize Window Manager...
+[2026-12-11 09:45:34,826] [Log    ] [MPMain   ] [INFO ] - Startup: Starting Window Manager
+[2026-12-11 09:45:34,828] [Log    ] [MPMain   ] [WARN ] - GUIFontManager: Font with the name 'waitcursor' does not exist
+[2026-12-11 09:45:34,829] [Log    ] [MPMain   ] [INFO ] - Startup: Activating Window Manager
+[2026-12-11 09:45:34,852] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myHome.xml' is missing control id 200 (window property: lblDate)
+[2026-12-11 09:45:34,853] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myHome.xml' is missing control id 201 (window property: lblTime)
+[2026-12-11 09:45:34,873] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myHome.xml' is missing control id 200 (window property: lblDate)
+[2026-12-11 09:45:34,873] [Log    ] [MPMain   ] [WARN ] - GUIWindow:OnWindowLoaded: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\Data\Skin\TITANIUS\myHome.xml' is missing control id 201 (window property: lblTime)
+[2026-12-11 09:45:34,904] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Found quartz.dll from 06.12.2026 located at C:\Windows\System32\quartz.dll
+[2026-12-11 09:45:34,905] [Log    ] [FilterChecker] [INFO ] - FilterChecker: Version of installed quartz.dll: 10.0.26100.9949
+[2026-12-11 09:45:35,122] [Log    ] [MPMain   ] [INFO ] - Main: Video memory left: 4095 MB
+[2026-12-11 09:45:35,173] [Log    ] [MPMain   ] [INFO ] - Main: Running
+[2026-12-11 09:45:35,182] [Log    ] [MPMain   ] [INFO ] - Main: Starting up
+[2026-12-11 09:45:35,188] [Log    ] [MPMain   ] [INFO ] - Main: Initializing Input Devices
+[2026-12-11 09:45:35,220] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\ApolloPlugin.dll' / Version: 1.1.0.2
+[2026-12-11 09:45:35,224] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\BackdropMenuEditor.dll' / Version: 1.39.0.37
+[2026-12-11 09:45:35,228] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\DayNight.Backgrounds.dll' / Version: 0.2.0.0
+[2026-12-11 09:45:35,231] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\FanartHandler.dll' / Version: 4.0.5.442
+[2026-12-11 09:45:35,239] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\LatestMediaHandler.dll' / Version: 2.5.0.100
+[2026-12-11 09:45:35,246] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\MP1SkinStudio.LiveBridge.dll' / Version: 1.3.0.0
+[2026-12-11 09:45:35,250] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\ProcessPlugins.dll' / Version: 1.39.0.0
+[2026-12-11 09:45:35,258] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\SkinTranslations.dll' / Version: 0.7.0.0
+[2026-12-11 09:45:35,261] [Log    ] [MPMain   ] [INFO ] - PluginManager: Plugin: 'C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test\MediaPortal\Plugins\process\TestWindowLauncher.dll' / Version: 0.0.0.0
+[2026-12-11 09:45:36,139] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbSeries.  Using hard-coded English default.
+[2026-12-11 09:45:36,140] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbSeasons.  Using hard-coded English default.
+[2026-12-11 09:45:36,140] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: SeriesThumbEpisodes.  Using hard-coded English default.
+[2026-12-11 09:45:36,141] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbArtist.  Using hard-coded English default.
+[2026-12-11 09:45:36,142] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbAlbum.  Using hard-coded English default.
+[2026-12-11 09:45:36,143] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: MvCThumbTrack.  Using hard-coded English default.
+[2026-12-11 09:45:36,143] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: Show.  Using hard-coded English default.
+[2026-12-11 09:45:36,144] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: LabelHighestRated.  Using hard-coded English default.
+[2026-12-11 09:45:36,145] [Log    ] [MPMain   ] [INFO ] - LatestMediaHandler Translation: Translation not found for field: LabelLatestWatched.  Using hard-coded English default.
+[2026-12-11 09:45:36,668] [Log    ] [MPMain   ] [INFO ] - MP1 Skin Studio Live: bridge ready, PID 39112; no skin files are modified.
+[2026-12-11 09:45:36,672] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Starting plugin
+[2026-12-11 09:45:36,677] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Using language: en-US
+[2026-12-11 09:45:36,678] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Using language: en
+[2026-12-11 09:45:36,680] [Log    ] [MPMain   ] [INFO ] - SkinTranslationsPlugin: Translating skin...
+[2026-12-11 09:45:36,687] [Log    ] [RefreshWorker.LatestMediaHandler.LatestPictureHandler] [INFO ] - Picture database opened...
+[2026-12-11 09:45:36,692] [Log    ] [BassAudio] [INFO ] - BASS: Initialize BASS environment ...
+[2026-12-11 09:45:36,710] [Log    ] [BassAudio] [INFO ] - BASS: Loading Settings
+[2026-12-11 09:45:36,714] [Log    ] [MPMain   ] [INFO ] - Main: Initializing volume handler
+[2026-12-11 09:45:36,715] [Log    ] [BassAudio] [INFO ] - BASS: Loading audio decoder add-ins...
+[2026-12-11 09:45:36,729] [Log    ] [BassAudio] [INFO ] - BASS: Loaded 16 Audio Decoders.
+[2026-12-11 09:45:36,751] [Log    ] [MPMain   ] [INFO ] - Mixer: default audio device: FxSound Speakers (FxSound Audio Enhancer)
+[2026-12-11 09:45:36,759] [Log    ] [BassAudio] [INFO ] - BASS: Initializing BASS environment done.
+[2026-12-11 09:45:36,825] [Log    ] [65       ] [INFO ] - [MPEI] _timer_Elapsed()
+[2026-12-11 09:45:36,827] [Log    ] [65       ] [INFO ] - [MPEI] DownloadUpdateXmlInfo() Next download of updates scheduled for 12.12.2026 09:44:23
+[2026-12-11 09:45:37,034] [Log    ] [MPMain   ] [INFO ] - Main: Overriding size from 1952x1198 to 1952x1148 (Skin resized to 1936x1089)
+[2026-12-11 09:45:37,072] [Log    ] [MPMain   ] [INFO ] - Main: Activation request received
+[2026-12-11 09:45:37,079] [Log    ] [MPMain   ] [INFO ] - Main: WM_POWERBROADCAST (PBT_POWERSETTINGCHANGE)
+[2026-12-11 09:45:37,080] [Log    ] [MPMain   ] [INFO ] - Main: The display is on
+[2026-12-11 09:45:37,083] [Log    ] [MPMain   ] [INFO ] - Main: WM_POWERBROADCAST (PBT_POWERSETTINGCHANGE)
+[2026-12-11 09:45:37,084] [Log    ] [MPMain   ] [INFO ] - Main: User is providing input to the session
+[2026-12-11 09:45:37,095] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+[2026-12-11 09:45:37,098] [Log    ] [MPMain   ] [INFO ] - DayNight: TITANIUS:False:automatic:night
+[2026-12-11 09:45:37,101] [Log    ] [MPMain   ] [INFO ] - GUIMusicPlaylist: Loading of default playlist cancelled - user changed playlist during loading
+[2026-12-11 09:45:37,102] [Log    ] [MPMain   ] [INFO ] - D3D: Stopping splash screen thread
+[2026-12-11 09:45:38,385] [Log    ] [MPMain   ] [INFO ] - Main: Deactivation request received
+[2026-12-11 09:45:51,701] [Log    ] [66       ] [INFO ] - TestWindowLauncher: no window id configured

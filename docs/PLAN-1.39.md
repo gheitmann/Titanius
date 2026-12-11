@@ -206,8 +206,8 @@ entfernen; jede Erledigung streicht den Baseline-Eintrag.
 - Pipeline: `tools/build_template.py` → `tools/MpeIndex` (MpeCore regeneriert
   die `UniqueFileList`) → `tools/package.py`; dokumentiert in
   `docs/PACKAGING.md`.
-- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.868.291 Bytes,
-  SHA-256 `88ae9ead…bb53d6`, 2.592 Dateien + Beschreibung = 2.593 ZIP-Einträge.
+- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.868.295 Bytes,
+  SHA-256 `10ef8799…98848`, 2.592 Dateien + Beschreibung = 2.593 ZIP-Einträge.
 - GUID `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` unverändert, Version 1.8.0.0,
   `PlatformCompatibility = AnyCPU`, Abhängigkeiten 1.4.0.0–1.999.999.999
   (WarnOnly) plus Skin 1.4.0.0.
@@ -240,9 +240,9 @@ Update und Deinstallation auf einer sauberen 1.39-Instanz.
 
 **Stand (11.12.2026): teilweise erledigt, siehe `docs/TESTMATRIX.md`.**
 - Fenster direkt gestartet: BasicHome, MyPictures, Settings, MyVideos,
-  MyMusic, MyMusicPlayingNow — alle geöffnet, 0 Typfehler.
-- TV Home, MyRadio, TV Guide: `Could not find window` — TV-Plugin/Service im
-  Testclient deaktiviert; offen für einen Client mit TV-Service.
+  MyMusic, MyMusicPlayingNow sowie mit aktivem TvPlugin TV Home, MyRadio und
+  TV Guide — alle geöffnet, 0 Typfehler (dabei `tvOSD.xml` ID-32-Dublette
+  behoben).
 - Themes: 5/5 laden, `using theme …`, 0 Typfehler.
 - MPEI-Lebenszyklus (Install/Update/Uninstall über `MpeInstaller`) offen.
 
