@@ -1,15 +1,14 @@
-# Quelle und Rechte
+# Source and rights
 
-- Skin, Grafiken, Layouts, Texte: **powermarcel10**, TITANIUS 1.7.0.0
-  (18.07.2015), veröffentlicht im MediaPortal-Extensions-Repository und im
-  MediaPortal-Forum (Thread 123990).
-- Elternskin: **Titan**, MediaPortal-Team (MediaPortal/MediaPortal-1,
-  `mediaportal/MediaPortal.Base/skin/Titan`), sowie **DefaultWideHD** als
-  1.39-Referenz.
-- Community-Beiträge in `community/` stammen aus den jeweiligen
-  Forum-Beiträgen (ixdvc, D3ltoroxp, zekaja, RabinoVich) und sind dort
-  verlinkt.
-- Dieses Repository ist **privat** und dient der Kompatibilitätsarbeit an
-  MediaPortal 1.39. Es enthält keine MP-Assemblies und keine fremden
-  Installer. Eine Veröffentlichung als Paket außerhalb dieses Repos bedarf
-  der Klärung mit dem ursprünglichen Autor.
+- Skin, graphics, layouts, texts: **powermarcel10**, TITANIUS 1.7.0.0
+  (18.07.2015), published in the MediaPortal extensions repository and in the
+  MediaPortal forum (thread 123990).
+- Parent skin: **Titan**, MediaPortal team (MediaPortal/MediaPortal-1,
+  `mediaportal/MediaPortal.Base/skin/Titan`), as well as **DefaultWideHD** as
+  the 1.39 reference.
+- Community contributions in `community/` come from the respective forum
+  posts (ixdvc, D3ltoroxp, zekaja, RabinoVich) and are linked there.
+- This repository is **private** and serves compatibility work on
+  MediaPortal 1.39. It contains no MP assemblies and no third-party
+  installers. Publication as a package outside this repo requires
+  clarification with the original author.

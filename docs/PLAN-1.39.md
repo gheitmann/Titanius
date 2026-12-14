@@ -1,310 +1,309 @@
-# Plan: TITANIUS vollständig auf MediaPortal 1.39 bringen
+# Plan: Bringing TITANIUS fully onto MediaPortal 1.39
 
-Stand 11.12.2026. Grundlage: Quelleninventar (`SOURCES.md`), statischer Befund
-(`report/skin-report.json`) und Runtime-Baseline (`BASELINE.md`).
+As of 11.12.2026. Basis: source inventory (`SOURCES.md`), static findings
+(`report/skin-report.json`) and runtime baseline (`BASELINE.md`).
 
-## 1. Ziel und Definition of Done
+## 1. Goal and Definition of Done
 
-**Ziel:** TITANIUS 1.7.0.0 so ertüchtigen, dass er auf MediaPortal 1.39
-(x86 und x64) vollständig funktioniert — ohne dass bestehende Gestaltung,
-Themes und Plugin-Unterstützung verloren gehen.
+**Goal:** enable TITANIUS 1.7.0.0 so that it works fully on MediaPortal 1.39
+(x86 and x64) — without losing the existing design, themes and plugin support.
 
-„Vollständig“ heißt, alle Punkte sind belegt:
+"Fully" means every item is proven:
 
-- [ ] Kein `missing control id` im Log für Core-Fenster (Start, TV, Radio,
-      Musik, Videos, Bilder, Einstellungen, Dialoge, OSD/Overlays).
-- [ ] Kein `Could not find window` für ein Core-Fenster; fehlende
-      Plugin-Fenster sind namentlich als „Plugin nicht installiert“ erklärt.
-- [ ] Jede Window-ID entspricht der 1.39-Referenz; keine Kollision
-      (insbesondere Topbar vs. Volume-Overlay, DialogPreview vs. DialogMenu).
-- [ ] Texturen, Fonts und Imports vollständig auflösbar (oder bewusst in einer
-      Baseline mit Begründung).
-- [ ] Radio (1.39-Neufassung), TV, Musik, Videos, Bilder, Settings und Dialoge
-      im Testclient geöffnet und per Screenshot belegt.
-- [ ] MPEI installiert, aktualisiert und deinstalliert auf einer sauberen
-      1.39-Installation; GUID unverändert; Paketindex vollständig.
-- [ ] **x86 und x64:** dasselbe Paket startet und rendert in beiden Clients;
-      alle Binärdateien sind AnyCPU (`tools/check_binary_arch.py` grün).
-- [ ] Kein Rückschritt bei Themes, Basichome-Editor-Verhalten und den
-      dokumentierten Plugin-Fenstern.
+- [ ] No `missing control id` in the log for core windows (home, TV, radio,
+      music, videos, pictures, settings, dialogs, OSD/overlays).
+- [ ] No `Could not find window` for a core window; missing plugin windows are
+      explained by name as "plugin not installed".
+- [ ] Every window ID matches the 1.39 reference; no collisions (especially
+      topbar vs. volume overlay, DialogPreview vs. DialogMenu).
+- [ ] Textures, fonts and imports fully resolvable (or deliberately kept in a
+      baseline with a justification).
+- [ ] Radio (1.39 rewrite), TV, music, videos, pictures, settings and dialogs
+      opened in the test client and evidenced by screenshot.
+- [ ] MPEI installs, updates and uninstalls on a clean 1.39 installation; GUID
+      unchanged; package index complete.
+- [ ] **x86 and x64:** the same package starts and renders in both clients;
+      all binaries are AnyCPU (`tools/check_binary_arch.py` green).
+- [ ] No regression in themes, BasicHome editor behaviour and the documented
+      plugin windows.
 
-## 2. Leitregeln (aus der Backdrop-Session)
+## 2. Guiding rules (from the backdrop session)
 
-1. **Der Elternskin ist die Wahrheit.** Titanius ist eine Titan-Ableitung.
-   Titan 1.39 (Repo-Tag `Release_1.39.0`) liefert die 1.39-Fassung jedes
-   geteilten Fensters. Nicht raten, sondern diffen.
-2. **DefaultWideHD ist die zweite Referenz.** Wo Titan etwas nicht hat
-   (neue Dialoge, Property-Muster), gilt DefaultWideHD 1.39.
-3. **Statisch vor Runtime.** Referenz-/ID-/XML-Checks laufen in Sekunden;
-   ein Client-Start kostet 60–90 s. Erst statisch grün, dann ein Lauf.
-4. **Ein Lauf, viele Aussagen.** Alle Fensterprüfungen eines Änderungssatzes
-   in einen Client-Lauf legen (Startfenster per `lastactivemodule`).
-5. **Nur belegte Erfolge.** Ein `clicked` im Skript ist kein Beweis; Beleg ist
-   die Logzeile, der Screenshot oder der Readback.
-6. **Paketindex mitbauen.** Nach Änderungen am Dateisatz `UniqueFileList`
-   neu erzeugen, sonst installiert der Native-Installer neue Dateien nicht.
-7. **GUID und Skin-Version bleiben.** `57c02e19-…-fc90d61b5eaf` und
-   `references.xml`-Version 1.4.0.0 nicht anfassen (beide 1.39-Referenzskins
-   führen 1.4.0.0).
+1. **The parent skin is the truth.** Titanius is a Titan derivative.
+   Titan 1.39 (repo tag `Release_1.39.0`) supplies the 1.39 version of every
+   shared window. Do not guess — diff.
+2. **DefaultWideHD is the second reference.** Where Titan lacks something
+   (new dialogs, property patterns), DefaultWideHD 1.39 applies.
+3. **Static before runtime.** Reference/ID/XML checks run in seconds; one
+   client start costs 60–90 s. Green statically first, then a run.
+4. **One run, many statements.** Put all window checks of a change set into a
+   single client run (starting window via `lastactivemodule`).
+5. **Only proven successes.** A `clicked` in the script is no proof; proof is
+   the log line, the screenshot or the readback.
+6. **Build the package index as well.** After changes to the file set
+   regenerate `UniqueFileList`, otherwise the native installer will not install
+   new files.
+7. **GUID and skin version stay.** Do not touch `57c02e19-…-fc90d61b5eaf` and
+   `references.xml` version 1.4.0.0 (both 1.39 reference skins carry 1.4.0.0).
 
-## 3. Phasen
+## 3. Phases
 
-### Phase 0 — Projekt und Beweisbasis (0,5 Tag)
+### Phase 0 — Project and evidence base (0.5 day)
 
-- Neues Repo `Titanius-1.39` anlegen (getrennt von Backdrop und von
+- Create the new repo `Titanius-1.39` (separate from backdrop and from
   `C:\OpenCode\MediaPortal`).
-- Pristine-Import als Tag `v1.7.0.0`: `tree/`, `_incoming/TITANIUS-1.7.0.0.mpe1`,
+- Pristine import as tag `v1.7.0.0`: `tree/`, `_incoming/TITANIUS-1.7.0.0.mpe1`,
   `community/`, `docs/`.
-- `tools/skin_report.py` (vorhanden) als CI-Check; Ausgabe
-  `report/skin-report.json` versionieren.
-- Testclient-Skript an Titanius anpassen (`sync-skin.ps1` kopiert künftig
-  `tree/skin/TITANIUS` statt Backdrop).
+- `tools/skin_report.py` (already present) as a CI check; version the
+  `report/skin-report.json` output.
+- Adapt the test client script to Titanius (`sync-skin.ps1` will copy
+  `tree/skin/TITANIUS` instead of backdrop).
 
-**Gate:** Baseline-Report und Baseline-Log sind eingecheckt; ein zweiter Lauf
-liefert dieselben Zahlen.
+**Gate:** baseline report and baseline log are checked in; a second run
+yields the same numbers.
 
-### Phase 1 — Window-IDs und fehlende Core-Fenster (1–2 Tage)
+### Phase 1 — Window IDs and missing core windows (1–2 days)
 
-1. **ID-Korrekturen** (aus dem statischen Befund):
-   - `topbar.xml`, `topbarhome.xml`: 3004 → **3005** (3004 ist `VolumeOverlay`).
-   - `DialogPreview.xml`: 2012 → **4587** (2012 ist `DialogMenu`).
-   - Trakt-Dateien auf 1.39-IDs: 87277 (Related.Movies), 87278 (Related.Shows),
-     87279 (Settings.Account), 87260 (Shouts); `Trakt.Popular.xml` prüfen.
-2. **Fehlende Core-Fenster aus Titan 1.39 übernehmen und eindeutschen:**
+1. **ID fixes** (from the static findings):
+   - `topbar.xml`, `topbarhome.xml`: 3004 → **3005** (3004 is `VolumeOverlay`).
+   - `DialogPreview.xml`: 2012 → **4587** (2012 is `DialogMenu`).
+   - Trakt files to 1.39 IDs: 87277 (Related.Movies), 87278 (Related.Shows),
+     87279 (Settings.Account), 87260 (Shouts); check `Trakt.Popular.xml`.
+2. **Take over the missing core windows from Titan 1.39 and localize them to
+   German:**
    - `DialogUserRating.xml` (2022)
    - `myNotifier.xml` (3013) + `myNotifier.facade.xml` + `myNotifier.hiddenmenu.xml`
      + `MyHome.Main.MyNotifier.xml`
    - `PictureExifInfo.xml` (5000)
-   - `myweather.xml` (2600) — entscheiden: alter Weather-Screen oder bewusst
-     weglassen (1.39 nutzt WorldWeather/WorldWeatherLite)
+   - `myweather.xml` (2600) — decide: old weather screen or deliberately
+     omitted (1.39 uses WorldWeather/WorldWeatherLite)
    - `settings_Extras.xml` (97654), `tvgemist_main.xml`/`tvgemist_facade.xml` (6799)
    - `DialogNotify.generic.xml`, `DialogNotify.slideshow.xml`
    - `common.default.background.xml`, `common.default.background.overlay.xml`
-   - `BasicHome.Blank.xml` und die `BasicHome.Main.*`-Bausteine, soweit
-     Titanius sie nicht durch eigene Includes ersetzt.
-   Jeweils: Layout/ Farben an Titanius anpassen (Titan-Fonts, Titanius-Overlay),
-   nicht unverändert kopieren. Fehlende Medien aus Titan mitnehmen.
-3. **Dubletten bereinigen:** 27 doppelte IDs, davon sind die meisten gewollte
-   Versionsvarianten (`settingsScreen` vs. `settings_GUI_*`). Zu trennen sind
-   echte Kollisionen (2012, 3004). Ergebnis dokumentieren.
+   - `BasicHome.Blank.xml` and the `BasicHome.Main.*` building blocks, as far as
+     Titanius does not replace them with its own includes.
+   In each case: adapt layout/colours to Titanius (Titan fonts, Titanius
+   overlay), do not copy unchanged. Carry over missing media from Titan.
+3. **Clean up duplicates:** 27 duplicate IDs, most of which are intentional
+   version variants (`settingsScreen` vs. `settings_GUI_*`). The real
+   collisions (2012, 3004) have to be separated. Document the result.
 
-**Gate:** `skin_report.py` meldet 0 ID-Mismatches gegen 1.39; jede fehlende
-Titan-1.39-Datei ist vorhanden oder begründet ausgeschlossen (aktuell 7:
+**Gate:** `skin_report.py` reports 0 ID mismatches against 1.39; every missing
+Titan 1.39 file is either present or excluded with a reason (currently 7:
 `basichome.blank`, `mp1studiosettings`, `myweather`, `pandora`,
-`powercontrol`, `shoutcast`, `tvgemist` — Plugins bzw. Legacy).
+`powercontrol`, `shoutcast`, `tvgemist` — plugins or legacy).
 
-### Phase 2 — OSD, Overlays und Dialog-Controls (0,5–1 Tag)
+### Phase 2 — OSD, overlays and dialog controls (0.5–1 day)
 
-**Korrektur nach der Referenzmessung:** Die fehlenden Control-IDs in
-`videoOverlay`, `musicOverlay`, `MyMusicPlayingNow` und `stdKeyboard` sind
-keine Titanius-Lücke — der gebündelte Titan 1.39 erzeugt dieselben Warnungen.
-Verpflichtend ist deshalb nur, was Titanius schlechter macht als Titan:
+**Correction after the reference measurement:** the missing control IDs in
+`videoOverlay`, `musicOverlay`, `MyMusicPlayingNow` and `stdKeyboard` are not a
+Titanius gap — the bundled Titan 1.39 produces the same warnings. Mandatory is
+therefore only what Titanius does worse than Titan:
 
-- **Erledigt:** doppelte ID 1 in `myMusicPlayingNow.hiddenmenu.xml`
-  (Tab-Bild + Menü-Label) → Bild auf 9001; Pause-Icon in
-  `MyMusicPlayingNow.xml` von ID 1 auf 1901. Log danach: 0 Typfehler.
-- **Optional (Politur, aus DefaultWideHD):** die vom Engine erwarteten
-  Overlay-Controls (Video 0–8, Musik 0–12, MyMusic 30/31/112/998/999,
-  stdKeyboard 2) ergänzen, damit die Mini-OSDs vollständig sind. Nur machen,
-  wenn die Optik darunter nicht leidet; DefaultWideHD ist die Vorlage.
-- **Pflicht (aus Titan 1.39 übernehmen):** Geschwindigkeitsanzeigen
+- **Done:** duplicate ID 1 in `myMusicPlayingNow.hiddenmenu.xml`
+  (tab image + menu label) → image to 9001; pause icon in
+  `MyMusicPlayingNow.xml` from ID 1 to 1901. Log afterwards: 0 type errors.
+- **Optional (polish, from DefaultWideHD):** add the overlay controls the
+  engine expects (video 0–8, music 0–12, MyMusic 30/31/112/998/999,
+  stdKeyboard 2) so the mini OSDs are complete. Only do this if the visual
+  result does not suffer; DefaultWideHD is the template.
+- **Mandatory (take over from Titan 1.39):** speed indicators
   2x/4x/8x/16x/32x, `osd_pause_bg2.png`, `keepaspectratio`/`centered` in
-  Aufnahme-Listen, Untertitel-/Teletext-Sichtbarkeit beim Spulen.
+  recording lists, subtitle/teletext visibility while seeking.
 
-**Gate:** 0 Typfehler; OSD-Speed-Anzeigen im Client sichtbar; keine neuen
-Warnungen gegenüber dem Titan-Referenzlauf.
+**Gate:** 0 type errors; OSD speed indicators visible in the client; no new
+warnings compared with the Titan reference run.
 
-### Phase 3 — 1.39-Verhalten (1 Tag)
+### Phase 3 — 1.39 behaviour (1 day)
 
-**Stand (11.12.2026):**
-- **Radio (MP1-5253): geprüft, kein Port nötig.** `myradio.hiddenmenu.xml` hat
-  in Titanius und Titan 1.39 dieselben 20 Controls (IDs, Typen, Labels,
-  Texturen). Der 1.39-Commit war Formatierung; die Struktur ist identisch.
-- **OSD-Speed-Anzeigen: erledigt.** 10 Controls (2x/4x/8x/16x/32x vor und
-  zurück) aus Titan 1.39 in `videoOSD.xml` und `TVOSD.xml` ergänzt, IDs
-  9101–9110, Texturen `video+Nx.png`/`video-Nx.png` bereits vorhanden.
-- **Aufnahme-Liste: erledigt.** `#TV.RecordedTV.thumb` in `mytvrecordedtv.xml`
-  mit `keepaspectratio`, `centered`, `zoom` wie in Titan 1.39.
-- **Font-Reste: erledigt.** 12× `<font>-</font>` in OSD-Dateien durch `font12`
-  ersetzt; einzige verbleibende Warnung ist die Engine-interne
-  `waitcursor`-Meldung.
-- **Offen:** SkinSettings-Ausdrücke gegen MP1-5257 prüfen (Einstellungen
-  ändern, Skin neu laden, Werte lesen) und der Property-Inspector-Lauf
+**Status (11.12.2026):**
+- **Radio (MP1-5253): checked, no port needed.** In Titanius and Titan 1.39,
+  `myradio.hiddenmenu.xml` has the same 20 controls (IDs, types, labels,
+  textures). The 1.39 commit was formatting; the structure is identical.
+- **OSD speed indicators: done.** 10 controls (2x/4x/8x/16x/32x forward and
+  back) added from Titan 1.39 in `videoOSD.xml` and `TVOSD.xml`, IDs
+  9101–9110, textures `video+Nx.png`/`video-Nx.png` already present.
+- **Recording list: done.** `#TV.RecordedTV.thumb` in `mytvrecordedtv.xml`
+  with `keepaspectratio`, `centered`, `zoom` as in Titan 1.39.
+- **Font remnants: done.** 12× `<font>-</font>` in OSD files replaced by
+  `font12`; the only remaining warning is the engine-internal
+  `waitcursor` message.
+- **Open:** check SkinSettings expressions against MP1-5257 (change settings,
+  reload the skin, read values) and the property inspector run
   (`/SkinProperties`).
 
-- **Skin-Settings-Ausdrücke (MP1-5257):** Titanius nutzt SkinSettings intensiv
-  (eigener Settings-Screen mit Live-Vorschau, Trakt.SkinSettings). Prüfen, ob
-  Ausdrücke auf „stale properties“ bauen; Test: Einstellungen ändern, Skin
-  neu laden, Werte prüfen.
-- **MP1-5255 (Property-Inspector):** kein Skinfile nötig, aber im Testclient
-  einmal starten (`/SkinProperties`) und sicherstellen, dass der Skin dabei
-  nicht bricht.
-- **Basichome-Bausteine:** Titanius hat eigene Includes; die 1.39-Titan-
-  Struktur (`BasicHome.Main.*`, `common.window.home.xml`) nur übernehmen,
-  wo Titanius dadurch keine eigenen Features verliert.
+- **Skin settings expressions (MP1-5257):** Titanius uses SkinSettings
+  heavily (own settings screen with live preview, Trakt.SkinSettings). Check
+  whether expressions rely on "stale properties"; test: change settings,
+  reload the skin, check the values.
+- **MP1-5255 (property inspector):** no skin file needed, but start it once in
+  the test client (`/SkinProperties`) and make sure the skin does not break.
+- **BasicHome building blocks:** Titanius has its own includes; adopt the
+  1.39 Titan structure (`BasicHome.Main.*`, `common.window.home.xml`) only
+  where Titanius does not lose its own features in the process.
 
-**Gate:** Radio-Fenster und Settings im Client geöffnet, Log ohne Fehler,
-Screenshots abgelegt.
+**Gate:** radio window and settings opened in the client, log without errors,
+screenshots saved.
 
-### Phase 4 — Referenzen: Texturen, Fonts, Imports (1–2 Tage)
+### Phase 4 — References: textures, fonts, imports (1–2 days)
 
-- **115 unaufgelöste Texturen:** 29 sind in DefaultWideHD vorhanden,
-  4 in Titan, 85 nirgends.
-  - Vorhandene aus DWHD/Titan übernehmen (Lizenz: gleiche MP-Distribution).
-  - Rest den Plugin-Paketen zuordnen (MyFilms, Clickfinder, Emulators2,
-    FritzManager, ARGUS, TVSeries) — diese Grafiken gehören in das jeweilige
-    Plugin-Paket, nicht in den Skin. Im Skin als „plugin-provided“ baseline.
-  - Echte Skin-Grafiken (z. B. `black.bmp`, `Basic_focus.png`) selbst anlegen
-    oder auf Titanius-Äquivalente umbiegen.
-- **21 unbekannte Fontnamen:** `font13`, `font16`, `font18`, `font24`,
-  `Segoe Light40`, `mediastream16`, `fontB22`, `dingbats`, `menu` usw.
-  Entweder in `fonts.xml` definieren (Avalon-Familie) oder auf vorhandene
-  Titanius-Fonts mappen. `-` als Fontname entfernen.
-- **2 fehlende Imports:** `common.overlays.xml` (MailTip, mvCentral.Playlist)
-  und `titan.version.xml` (4 Settings-Dateien) — Dateien übernehmen oder
-  Imports reparieren.
+- **115 unresolved textures:** 29 are present in DefaultWideHD,
+  4 in Titan, 85 nowhere.
+  - Take over the existing ones from DWHD/Titan (licence: same MP distribution).
+  - Assign the rest to the plugin packages (MyFilms, Clickfinder, Emulators2,
+    FritzManager, ARGUS, TVSeries) — these graphics belong in the respective
+    plugin package, not in the skin. Baseline them in the skin as
+    "plugin-provided".
+  - Create genuine skin graphics yourself (e.g. `black.bmp`, `Basic_focus.png`)
+    or remap them to Titanius equivalents.
+- **21 unknown font names:** `font13`, `font16`, `font18`, `font24`,
+  `Segoe Light40`, `mediastream16`, `fontB22`, `dingbats`, `menu` etc.
+  Either define them in `fonts.xml` (Avalon family) or map them to existing
+  Titanius fonts. Remove `-` as a font name.
+- **2 missing imports:** `common.overlays.xml` (MailTip, mvCentral.Playlist)
+  and `titan.version.xml` (4 settings files) — take over the files or repair
+  the imports.
 
-**Gate:** `skin_report.py` läuft ohne unerwartete Referenz; jede Ausnahme steht
-mit Grund in `report/reference-baseline.json`.
+**Gate:** `skin_report.py` runs without unexpected references; every exception
+is listed with a reason in `report/reference-baseline.json`.
 
-**Stand (11.12.2026):** 21 Fontnamen in `fonts.xml` definiert (Avalon-Familie,
-Segoe UI Light für die drei Legacy-Namen), `titan.version.xml` ergänzt,
-`common.overlays.xml`-Importe aus MailTip/mvCentral entfernt; 30 Texturen aus
-Titan/DefaultWideHD übernommen und 34 weitere auf vorhandene Titanius-Assets
-umgebogen (Liste: `report/art-mapping.json`). Verbleiben 48 Referenzen in der
-Baseline: 40 plugin-provided und **8 echte Grafik-Lücken**
+**Status (11.12.2026):** 21 font names defined in `fonts.xml` (Avalon family,
+Segoe UI Light for the three legacy names), `titan.version.xml` added,
+`common.overlays.xml` imports removed from MailTip/mvCentral; 30 textures taken
+over from Titan/DefaultWideHD and another 34 remapped to existing Titanius
+assets (list: `report/art-mapping.json`). 48 references remain in the
+baseline: 40 plugin-provided and **8 genuine graphics gaps**
 (`folder_focus`, `amazonlogo`, `coverart_logo`, `VisualizationTrackInfo`,
 `logo_gap`, `logo_gapless`, `logo_crossfade`, `Animations\Background_stage`,
 `BasicHomeBG\music_default.jpg`).
 
-**Phase 4b — Grafik-Rest (offen, klein):** 8 Lücken ohne Äquivalent:
-`folder_focus` (references.xml-Style), `amazonlogo` und `coverart_logo`
-(Cover-Art-Grabber), `VisualizationTrackInfo`, `logo_gap`, `logo_gapless`,
-`logo_crossfade` (Visualisierung) sowie `Animations\Background_stage`
-(MusicMenu). `BasicHomeBG\music_default.jpg` gehört zu MyRadioLastFM und läuft
-als plugin-provided. Entweder neu zeichnen oder die betroffenen Referenzen
-entfernen; jede Erledigung streicht den Baseline-Eintrag.
+**Phase 4b — remaining graphics (open, small):** 8 gaps without an equivalent:
+`folder_focus` (references.xml style), `amazonlogo` and `coverart_logo`
+(cover-art grabber), `VisualizationTrackInfo`, `logo_gap`, `logo_gapless`,
+`logo_crossfade` (visualization) as well as `Animations\Background_stage`
+(MusicMenu). `BasicHomeBG\music_default.jpg` belongs to MyRadioLastFM and runs
+as plugin-provided. Either redraw them or remove the affected references; every
+completion removes the baseline entry.
 
-### Phase 5 — Themes, Community-Dateien, Übersetzungen (0,5–1 Tag)
+### Phase 5 — Themes, community files, translations (0.5–1 day)
 
-- 5 Themes (`As blue as blue can be`, `Blue for boys pink for girls`,
-  `Box Fire!`, `Grey with holes`, `The aliens are coming!`) gegen die neuen
-  Fenster prüfen: Theme-Dateien überschreiben per Dateiname; fehlende neue
-  Fenster fallen auf den Basisskin zurück (ok), dürfen aber nicht auf fehlende
-  Texturen zeigen.
-- Community-Mods aus `community/` bewerten und als optionale Patches
-  dokumentieren: `ixdvc-mods.zip`, Trakt-Basichome, MyMusic-Albuminfo,
-  `ru.xml`, Button-Grafiken.
-- Übersetzungen: 8 Sprachdateien im Skin gegen die neuen Labels ergänzen
-  (mindestens EN/DE; `#(L(...))`-IDs prüfen).
+- Check 5 themes (`As blue as blue can be`, `Blue for boys pink for girls`,
+  `Box Fire!`, `Grey with holes`, `The aliens are coming!`) against the new
+  windows: theme files override by file name; missing new windows fall back to
+  the base skin (fine), but must not point to missing textures.
+- Evaluate community mods from `community/` and document them as optional
+  patches: `ixdvc-mods.zip`, Trakt BasicHome, MyMusic album info,
+  `ru.xml`, button graphics.
+- Translations: extend 8 language files in the skin with the new labels
+  (at least EN/DE; check `#(L(...))` IDs).
 
-**Gate:** Jedes Theme startet im Testclient; Screenshots je Theme.
+**Gate:** every theme starts in the test client; screenshots per theme.
 
-### Phase 6 — Paketierung (0,5 Tag)
+### Phase 6 — Packaging (0.5 day)
 
-**Stand (11.12.2026): erledigt, Paket gebaut.**
-- Pipeline: `tools/build_template.py` → `tools/MpeIndex` (MpeCore regeneriert
-  die `UniqueFileList`) → `tools/package.py`; dokumentiert in
+**Status (11.12.2026): done, package built.**
+- Pipeline: `tools/build_template.py` → `tools/MpeIndex` (MpeCore regenerates
+  `UniqueFileList`) → `tools/package.py`; documented in
   `docs/PACKAGING.md`.
-- Ergebnis: `TITANIUS-1.8.0.0-MP139.mpe1`, 141.868.295 Bytes,
-  SHA-256 `10ef8799…98848`, 2.592 Dateien + Beschreibung = 2.593 ZIP-Einträge.
-- GUID `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` unverändert, Version 1.8.0.0,
-  `PlatformCompatibility = AnyCPU`, Abhängigkeiten 1.4.0.0–1.999.999.999
-  (WarnOnly) plus Skin 1.4.0.0.
-- `SkinSettings.xml` wird mit `NeverOverwrite` ausgeliefert, damit
-  Nutzereinstellungen beim Update erhalten bleiben.
-- Installer-Ausführung noch nicht belegt: `PackageClass.Install` schreibt
-  außerhalb der MPE-Umgebung keine Dateien; der echte Lebenszyklus gehört zu
-  Phase 7 (siehe `docs/PACKAGING.md`, `docs/TESTMATRIX.md`).
+- Result: `TITANIUS-1.8.0.0-MP139.mpe1`, 141,868,295 bytes,
+  SHA-256 `10ef8799…98848`, 2,592 files + description = 2,593 ZIP entries.
+- GUID `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` unchanged, version 1.8.0.0,
+  `PlatformCompatibility = AnyCPU`, dependencies 1.4.0.0–1.999.999.999
+  (WarnOnly) plus skin 1.4.0.0.
+- `SkinSettings.xml` ships with `NeverOverwrite` so that user settings survive
+  an update.
+- Installer execution not yet proven: `PackageClass.Install` writes no files
+  outside the MPE environment; the real lifecycle belongs to
+  phase 7 (see `docs/PACKAGING.md`, `docs/TESTMATRIX.md`).
 
-- Neues MPEI mit MPE Maker/MpeCore bauen: gleiche Extension-GUID,
-  Version **1.8.0.0** (neue Fenster, neues Verhalten), Min-Version 1.39.0.0.
-- Dateien: Skin, Themes, Fonts, `translations`; **keine** MP-Assemblies.
-- `SkinTranslations.dll` (2011): entweder als eigene Dependency behalten
-  (läuft nachweislich) oder für 1.39 neu bauen und mitliefern — Entscheidung
-  dokumentieren. Nicht ungeprüft ins Paket legen.
-- `UniqueFileList`/Index mit MpeCore neu erzeugen und gegen die Dateizahl
-  prüfen (Backdrop-Lehre: 2.574 Dateien im Paket ≠ 2.444 im Index).
-- **Architektur:** ein Paket für x86 und x64. Keine MP-Assemblies, keine
-  architekturspezifischen Dateien; jede mitgelieferte Binärdatei muss AnyCPU
-  sein (`python tools/check_binary_arch.py`). `SkinTranslations.dll` ist
-  geprüft AnyCPU (ILONLY, `32BITREQUIRED` = 0) und läuft im x64-Client; die
-  x86-Gegenprobe gehört in Phase 7.
-- Online-Metadaten (Icon, Screenshots, Beschreibung) aus der 1.7.0.0-Fassung
-  übernehmen.
+- Build the new MPEI with MPE Maker/MpeCore: same extension GUID,
+  version **1.8.0.0** (new windows, new behaviour), min version 1.39.0.0.
+- Files: skin, themes, fonts, `translations`; **no** MP assemblies.
+- `SkinTranslations.dll` (2011): either keep it as a separate dependency
+  (provably works) or rebuild it for 1.39 and ship it — document the decision.
+  Do not put it into the package untested.
+- Regenerate `UniqueFileList`/index with MpeCore and check it against the file
+  count (backdrop lesson: 2,574 files in the package ≠ 2,444 in the index).
+- **Architecture:** one package for x86 and x64. No MP assemblies, no
+  architecture-specific files; every shipped binary must be AnyCPU
+  (`python tools/check_binary_arch.py`). `SkinTranslations.dll` is
+  verified AnyCPU (ILONLY, `32BITREQUIRED` = 0) and runs in the x64 client; the
+  x86 counter-check belongs to phase 7.
+- Take over the online metadata (icon, screenshots, description) from the
+  1.7.0.0 version.
 
-**Gate:** `installable == indexed == tatsächliche Dateizahl`; Installation,
-Update und Deinstallation auf einer sauberen 1.39-Instanz.
+**Gate:** `installable == indexed == actual file count`; installation, update
+and uninstallation on a clean 1.39 instance.
 
-### Phase 7 — Testmatrix und Release (2–3 Tage)
+### Phase 7 — Test matrix and release (2–3 days)
 
-**Stand (11.12.2026): teilweise erledigt, siehe `docs/TESTMATRIX.md`.**
-- Fenster direkt gestartet: BasicHome, MyPictures, Settings, MyVideos,
-  MyMusic, MyMusicPlayingNow sowie mit aktivem TvPlugin TV Home, MyRadio und
-  TV Guide — alle geöffnet, 0 Typfehler (dabei `tvOSD.xml` ID-32-Dublette
-  behoben).
-- Themes: 5/5 laden, `using theme …`, 0 Typfehler.
-- MPEI-Lebenszyklus (Install/Update/Uninstall über `MpeInstaller`) offen.
+**Status (11.12.2026): partly done, see `docs/TESTMATRIX.md`.**
+- Windows started directly: BasicHome, MyPictures, Settings, MyVideos,
+  MyMusic, MyMusicPlayingNow and, with TvPlugin active, TV Home, MyRadio and
+  TV Guide — all opened, 0 type errors (the `tvOSD.xml` ID-32 duplicate was
+  fixed in the process).
+- Themes: 5/5 load, `using theme …`, 0 type errors.
+- MPEI lifecycle (install/update/uninstall via `MpeInstaller`) open.
 
-Jede Zeile wird im isolierten Client geöffnet, Log geprüft, Screenshot abgelegt:
+Every row is opened in the isolated client, the log checked, a screenshot
+saved:
 
-| Bereich | Fenster |
+| Area | Windows |
 |---|---|
-| Start | BasicHome (Seite 1/2), ClassicHome, Exit-Menü |
-| TV | TV Home, TV Guide (7/11 Zeilen), Recorded TV, TV OSD, Mini-EPG |
+| Home | BasicHome (page 1/2), ClassicHome, exit menu |
+| TV | TV Home, TV Guide (7/11 rows), Recorded TV, TV OSD, mini EPG |
 | Radio | MyRadio, Radio Guide, Recorded Radio, Radio OSD |
-| Musik | MyMusic, PlayingNow (+ AlbumInfo), Playlist, Visualisierung |
-| Video | MyVideos, Video OSD (alle Speed-States), Fullscreen |
-| Bilder | MyPictures, Slideshow, EXIF-Info |
-| Dialoge | DialogMenu, DialogPreview, DialogUserRating, DialogNotify, DialogFile, DialogSelect, Keyboard |
-| Settings | Settings-Home, GUI, Skin-Settings mit Vorschau |
-| Plugins | MovingPictures, TVSeries, OnlineVideos, Trakt, WorldWeather(Lite) — soweit installiert |
+| Music | MyMusic, PlayingNow (+ AlbumInfo), playlist, visualization |
+| Video | MyVideos, Video OSD (all speed states), fullscreen |
+| Pictures | MyPictures, slideshow, EXIF info |
+| Dialogs | DialogMenu, DialogPreview, DialogUserRating, DialogNotify, DialogFile, DialogSelect, Keyboard |
+| Settings | Settings home, GUI, skin settings with preview |
+| Plugins | MovingPictures, TVSeries, OnlineVideos, Trakt, WorldWeather(Lite) — as far as installed |
 
-Danach: echte Installation auf **x64 und x86** (beide Clients:
-`runtime-test` und `runtime-test-x86`), MPEI-Lebenszyklus auf beiden,
-Forum-/Release-Notiz.
+Afterwards: real installation on **x64 and x86** (both clients:
+`runtime-test` and `runtime-test-x86`), MPEI lifecycle on both, forum/release
+note.
 
-**Gate:** DoD aus Abschnitt 1 vollständig abgehakt.
+**Gate:** DoD from section 1 fully checked off.
 
-## 4. Aufwand und Reihenfolge
+## 4. Effort and order
 
-| Phase | Aufwand | Nutzen |
+| Phase | Effort | Benefit |
 |---|---|---|
-| 0 Projekt/Baseline | 0,5 T | Reproduzierbarkeit |
-| 1 IDs + Core-Fenster | 1–2 T | verhindert die sichtbarsten Ausfälle |
-| 2 OSD/Overlays | 1 T | Video/Musik-OSD wieder vollständig |
-| 3 1.39-Verhalten | 1 T | Radio, Settings, OSD-Tempo |
-| 4 Referenzen | 1–2 T | keine stillen Grafik-/Font-Ausfälle |
-| 5 Themes/Community | 0,5–1 T | kein Rückschritt |
-| 6 Paket | 0,5 T | installierbar |
-| 7 Test/Release | 2–3 T | belegte Fertigstellung |
+| 0 Project/baseline | 0.5 d | reproducibility |
+| 1 IDs + core windows | 1–2 d | prevents the most visible failures |
+| 2 OSD/overlays | 1 d | video/music OSD complete again |
+| 3 1.39 behaviour | 1 d | radio, settings, OSD speed |
+| 4 References | 1–2 d | no silent graphics/font failures |
+| 5 Themes/community | 0.5–1 d | no regression |
+| 6 Package | 0.5 d | installable |
+| 7 Test/release | 2–3 d | proven completion |
 
-Summe: **8–10 Arbeitstage**. Phase 1+2 liefern bereits einen sichtbar
-funktionierenden 1.39-Skin; Phasen 3–5 machen ihn „vollständig“.
+Total: **8–10 working days**. Phases 1+2 already deliver a visibly working
+1.39 skin; phases 3–5 make it "complete".
 
-## 5. Risiken und offene Entscheidungen
+## 5. Risks and open decisions
 
-1. **Rechte/Nachfolge — entschieden:** Das Projekt liegt als **privates**
-   Repository `gheitmann/Titanius`; keine öffentliche Veröffentlichung als
-   Autoren-Update. Attribution steht in `README.md`/`NOTICE.md`. Eine spätere
-   Weitergabe außerhalb des Repos wird vorher mit dem Autor geklärt.
-2. **Tote Plugins — entschieden:** MyWebradio (5670–5673), Shoutcast (2345),
-   lastFM, Skype4MP **bleiben im Paket**. Sie werden nicht gelöscht, sondern
-   dokumentiert (welche Fenster ohne Plugin leer bleiben) und bei Bedarf
-   später aktualisiert. Kein Feature-Abbau.
-3. **Systemfonts:** Die drei Avalon-TTFs werden systemweit installiert
-   (Verhalten von 2015). Alternative: skin-lokale Fonts prüfen; sonst bleibt
-   ein Windows-Font-Eintrag als Altlast.
-4. **Themes:** 5 Themes müssen mit neuen Fenstern getestet werden; wenn ein
-   Theme bricht, wird es nachgezogen oder aus dem Paket genommen.
-5. **Umfang „vollständig“:** Plugin-Fenster zählen nur, soweit das Plugin
-   installiert ist. Nicht installierbare Plugins werden dokumentiert, nicht
-   nachgebaut.
+1. **Rights/succession — decided:** the project lives as a **private**
+   repository `gheitmann/Titanius`; no public release as an author update.
+   Attribution is in `README.md`/`NOTICE.md`. Any later distribution outside
+   the repo is cleared with the author beforehand.
+2. **Dead plugins — decided:** MyWebradio (5670–5673), Shoutcast (2345),
+   lastFM, Skype4MP **stay in the package**. They are not deleted but
+   documented (which windows stay empty without the plugin) and updated later
+   if needed. No feature reduction.
+3. **System fonts:** the three Avalon TTFs are installed system-wide
+   (behaviour from 2015). Alternative: check skin-local fonts; otherwise a
+   Windows font entry remains as legacy baggage.
+4. **Themes:** 5 themes must be tested with the new windows; if a theme breaks,
+   it is fixed up or removed from the package.
+5. **Scope of "fully":** plugin windows count only as far as the plugin is
+   installed. Plugins that cannot be installed are documented, not rebuilt.
 
-## 6. Sofort nächste Schritte
+## 6. Immediate next steps
 
-1. Phase 1 ansetzen: ID-Fixes (topbar, DialogPreview, Trakt) + die vier
-   fehlenden Kernfenster aus Titan 1.39.
-2. Danach ein Client-Lauf in **x64 und x86**, der genau diese Fenster öffnet —
-   Beleg gegen die Baseline aus `BASELINE.md`.
-3. Tote Plugins nur dokumentieren, nicht entfernen (Entscheidung oben).
+1. Start phase 1: ID fixes (topbar, DialogPreview, Trakt) + the four missing
+   core windows from Titan 1.39.
+2. Then one client run on **x64 and x86** that opens exactly these windows —
+   evidence against the baseline from `BASELINE.md`.
+3. Document dead plugins only, do not remove them (decision above).

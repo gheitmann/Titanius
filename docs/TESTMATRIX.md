@@ -1,39 +1,40 @@
-# Testmatrix TITANIUS 1.8 in MediaPortal 1.39
+# Test matrix TITANIUS 1.8 in MediaPortal 1.39
 
-Durchgeführt am 11.12.2026 im isolierten x64-Client
-(`…\Testmedien\MediaPortal\runtime-test`) mit `tools/run_window.py`: Der Client
-startet direkt in der Ziel-Window-ID, nach 75 s werden Log und Skinname geprüft,
-danach wird die Konfiguration zurückgestellt.
+Run on 11.12.2026 in the isolated x64 client
+(`…\Testmedien\MediaPortal\runtime-test`) with `tools/run_window.py`: the client
+starts directly in the target window ID, after 75 s the log and skin name are
+checked, then the configuration is restored.
 
-## Fenster
+## Windows
 
-| ID | Fenster | Ergebnis | Typfehler |
+| ID | Window | Result | Type errors |
 |---|---|---|---|
-| 35 | BasicHome | geöffnet (Titel „MediaPortal - Basic home“) | 0 |
-| 2 | MyPictures | geöffnet | 0 |
-| 4 | Settings | geöffnet | 0 |
-| 6 | MyVideos | geöffnet | 0 |
-| 501 | MyMusic (Songs) | geöffnet | 0 |
-| 510 | MyMusicPlayingNow | geöffnet | 0 |
-| 1 | TV Home | geöffnet (TvPlugin aktiviert) | 0 |
-| 30 | MyRadio | geöffnet (TvPlugin aktiviert) | 0 |
-| 600 | TV Guide | geöffnet (TvPlugin aktiviert) | 0 |
+| 35 | BasicHome | opened (title „MediaPortal - Basic home“) | 0 |
+| 2 | MyPictures | opened | 0 |
+| 4 | Settings | opened | 0 |
+| 6 | MyVideos | opened | 0 |
+| 501 | MyMusic (Songs) | opened | 0 |
+| 510 | MyMusicPlayingNow | opened | 0 |
+| 1 | TV Home | opened (TvPlugin activated) | 0 |
+| 30 | MyRadio | opened (TvPlugin activated) | 0 |
+| 600 | TV Guide | opened (TvPlugin activated) | 0 |
 
-TV, Radio und TV-Guide wurden im zweiten Durchlauf mit aktivem `TvPlugin`
-getestet: Die Fenster laden und rendern den Skin, auch ohne verbundenen
-TV-Service. Dabei fiel ein echter Typfehler auf: in `tvOSD.xml` lag die ID 32
-doppelt (Textbox „On tv NOW and NEXT“ und Button „Channel Button Down“); die
-Textbox wurde auf 9032 umnummeriert. Danach alle drei Fenster mit 0 Typfehlern.
+TV, Radio and TV Guide were tested in the second run with `TvPlugin` active:
+the windows load and render the skin, even without a connected TV service. One
+genuine type error surfaced in the process: in `tvOSD.xml` the ID 32 appeared
+twice (textbox „On tv NOW and NEXT“ and button „Channel Button Down“); the
+textbox was renumbered to 9032. Afterwards all three windows showed 0 type
+errors.
 
-Offen bleibt nur ein Client mit **laufendem** TV-Service für echte
-TV-Wiedergabe (Umschalten, Aufnahme, Timeshift).
+Only a client with a **running** TV service remains open for real TV playback
+(channel switching, recording, timeshift).
 
 ## Themes
 
-Theme wird über `SkinSettings.xml` (`section theme → name`) gesetzt, dann startet
-der Client neu. Alle fünf Themes laden und rendern, jeweils ohne Typfehler:
+The theme is set via `SkinSettings.xml` (`section theme → name`), then the
+client restarts. All five themes load and render, each without type errors:
 
-| Theme | Logzeile | Typfehler |
+| Theme | Log line | Type errors |
 |---|---|---|
 | As blue as blue can be | `using theme As blue as blue can be` | 0 |
 | Blue for boys pink for girls | `using theme Blue for boys pink for girls` | 0 |
@@ -41,37 +42,38 @@ der Client neu. Alle fünf Themes laden und rendern, jeweils ohne Typfehler:
 | Grey with holes | `using theme Grey with holes` | 0 |
 | The aliens are coming! | `using theme The aliens are coming!` | 0 |
 
-## Paket
+## Package
 
-- 2.592 Dateien, `UniqueFileList` = Gruppenliste, ZIP = 2.593 Einträge.
-- GUID und Skin-Version unverändert, `PlatformCompatibility = AnyCPU`.
-- Der Lifecycle ist headless über `ZipProviderClass.Load(.mpe1)` +
-  `PackageClass.Install()/UnInstall()` nachgewiesen (isolierter Client
-  `_lc/mp`, `tools/MpeLifecycle3.cs`): 1.7 → 2.459 Dateien, Update auf 1.8 →
-  2.548 Dateien (alle 2.548 Skin-Ziele), `DialogUserRating.xml` vorhanden,
-  `SkinSettings.xml` mit Nutzermarke erhalten, 3 Avalon-TTFs und
-  `plugins/process/SkinTranslations.dll` kopiert, Uninstall entfernt die
-  1.8-Dateien wieder (zurück auf 2.459).
-- Wichtig: `PackageClass.Install()` kopiert **nichts**, wenn das Paket per
-  `PackageClass.Load(xml)` geladen wurde — `ZipProvider` bleibt dann ohne
-  Quelle und `CopyFile` schluckt die Ausnahme. Nur der Weg über
-  `ZipProvider.Load(.mpe1)` funktioniert.
-- Der GUI-Wizard (`MpeInstaller.exe`) bricht nach der Versionsabfrage ab,
-  solange ein Registrierungseintrag der GUID existiert; der Eintrag wird bei
-  jedem Versuch neu angelegt (`Installer (x64)\V2\<guid>` + `InstalledExtensions.xml`).
-  Beide Stores wurden bereinigt (Backups `.bak-titanius*`).
+- 2.592 files, `UniqueFileList` = group list, ZIP = 2.593 entries.
+- GUID and skin version unchanged, `PlatformCompatibility = AnyCPU`.
+- The lifecycle is proven headless via `ZipProviderClass.Load(.mpe1)` +
+  `PackageClass.Install()/UnInstall()` (isolated client `_lc/mp`,
+  `tools/MpeLifecycle3.cs`): 1.7 → 2.459 files, update to 1.8 → 2.548 files
+  (all 2.548 skin targets), `DialogUserRating.xml` present, `SkinSettings.xml`
+  preserved with user marker, 3 Avalon TTFs and
+  `plugins/process/SkinTranslations.dll` copied, uninstall removes the
+  1.8 files again (back to 2.459).
+- Important: `PackageClass.Install()` copies **nothing** when the package was
+  loaded via `PackageClass.Load(xml)` — `ZipProvider` then remains without a
+  source and `CopyFile` swallows the exception. Only the path via
+  `ZipProvider.Load(.mpe1)` works.
+- The GUI wizard (`MpeInstaller.exe`) aborts after the version query as long
+  as a registry entry for the GUID exists; the entry is recreated on every
+  attempt (`Installer (x64)\V2\<guid>` + `InstalledExtensions.xml`). Both
+  stores were cleaned up (backups `.bak-titanius*`).
 
-## Grenzen
+## Limits
 
-- Dialoge (Rating, Preview, UserRating) wurden nicht interaktiv geöffnet; sie
-  sind statisch geprüft (IDs, Controls, XML) und im Client ohne Fehler geladen.
-- SkinSettings-Ausdrücke (MP1-5257) sind nicht automatisiert geprüft.
-- Kein Screenshot-Vergleich; Belege sind Logzeilen und Dateizahlen.
+- Dialogs (Rating, Preview, UserRating) were not opened interactively; they are
+  checked statically (IDs, controls, XML) and loaded in the client without
+  errors.
+- SkinSettings expressions (MP1-5257) are not checked automatically.
+- No screenshot comparison; evidence is log lines and file counts.
 
-### Echte Installation (elevated Probe, 11.12.2026)
+### Real installation (elevated probe, 11.12.2026)
 
-`tools/MpeReal.cs` lief mit `Start-Process -Verb RunAs` gegen die reale
-Installation (`ProgramData\...\MediaPortal`, `Program Files\...\MediaPortal`,
+`tools/MpeReal.cs` ran with `Start-Process -Verb RunAs` against the real
+installation (`ProgramData\...\MediaPortal`, `Program Files\...\MediaPortal`,
 `C:\Windows\Fonts`):
 
 ```
@@ -80,41 +82,41 @@ install: files=2548 ratingDialog=True fonts=3 plugin=True registered=2629
 uninstall: files=0 fonts=0 plugin=True
 ```
 
-- 2.548 Skin-Dateien, `DialogUserRating.xml`, 3 Avalon-TTFs und
-  `SkinTranslations.dll` wurden geschrieben; `registered=2629` zeigt die
-  Uninstall-Liste.
-- Nach `UnInstall()` ist der Skin-Ordner vollständig entfernt (0 Dateien),
-  keine Fonts mehr; die vorhandene `plugins\process\SkinTranslations.dll`
-  (Datum 13.10.) wurde gesichert und wiederhergestellt, nicht gelöscht.
-- Keine Reste in `thumbs`/`cache`, GUID nicht mehr in `InstalledExtensions.xml`.
+- 2.548 skin files, `DialogUserRating.xml`, 3 Avalon TTFs and
+  `SkinTranslations.dll` were written; `registered=2629` shows the uninstall
+  list.
+- After `UnInstall()` the skin folder is completely removed (0 files), no fonts
+  left; the existing `plugins\process\SkinTranslations.dll` (dated 13.10.) was
+  backed up and restored, not deleted.
+- No leftovers in `thumbs`/`cache`, GUID no longer in `InstalledExtensions.xml`.
 
-### GUI-Installation über den Wizard (11.12.2026, 1.8.0.2)
+### GUI installation via the wizard (11.12.2026, 1.8.0.2)
 
-Der Wizard lief erst, nachdem die fehlenden `<Sections>` (Welcome Screen,
-Install Section, Setup Complete) aus 1.7 wieder im Paket waren — ohne Sections
-hatte er keine Seite und schloss sich sofort.
+The wizard only ran after the missing `<Sections>` (Welcome Screen, Install
+Section, Setup Complete) from 1.7 were back in the package — without sections
+it had no page and closed immediately.
 
 ```
 skin\TITANIUS            2548 Dateien
 DialogUserRating.xml     vorhanden
 SkinSettings.xml         vorhanden
 themes                   vorhanden
-Avalon-Fonts            3
+Avalon-Fonts             3
 SkinTranslations.dll     geschrieben (Zeitstempel 11.12.)
 InstalledExtensions       TITANIUS 1.8 (MP 1.39) 1.8.0.2
 ```
 
-Zusätzlich: `Force to uninstall on update = no` (sonst versucht der Wizard die
-Vorversion zu deinstallieren und bricht bei leerer Uninstall-Liste ab) und
-`DoUpdateInStartUp = false` in `InstallerSettings.xml` (der Auto-Update-Check
-fragt den Katalog per http ab und scheitert an 308).
+Additionally: `Force to uninstall on update = no` (otherwise the wizard tries
+to uninstall the previous version and aborts on an empty uninstall list) and
+`DoUpdateInStartUp = false` in `InstallerSettings.xml` (the auto-update check
+queries the catalog via http and fails with 308).
 
-### Laufzeitmatrix mit dem installierten Stand (11.12.2026)
+### Runtime matrix against the installed build (11.12.2026)
 
-Client: `runtime-test` (x64, MediaPortal 1.39), Skin aus der echten
-Installation synchronisiert (2.548 Dateien).
+Client: `runtime-test` (x64, MediaPortal 1.39), skin synced from the real
+installation (2.548 files).
 
-| Fenster | Skin geladen | Typfehler | missing control ids |
+| Window | Skin loaded | Type errors | missing control ids |
 |---|---|---|---|
 | 1 Home | TITANIUS | 0 | 0 |
 | 2 Pictures | TITANIUS | 0 | 60 |
@@ -122,50 +124,50 @@ Installation synchronisiert (2.548 Dateien).
 | 6 Videos | TITANIUS | 0 | 56 |
 | 501 Music Songs | TITANIUS | 0 | 68 |
 | 510 Now Playing | TITANIUS | 0 | 60 |
-| 4587 DialogPreview (neue ID) | TITANIUS | 0 | 60 |
+| 4587 DialogPreview (new ID) | TITANIUS | 0 | 60 |
 | 30 Radio | not_found | 0 | 62 |
 | 600 TV Guide | not_found | 0 | 62 |
 | 3 / 5 | not_found | 0 | – |
 
-- 30 und 600 sind **keine** Skin-Fehler: derselbe Client meldet mit dem
-  mitgelieferten Titan dieselben `not_found`-Zeilen (Live-TV/Radio im
-  Testclient nicht erreichbar).
-- 3 und 5 existieren in keinem der beiden Skins.
-- Die 56–68 `missing control id`-Warnungen sind Engine-Erwartungen für
-  Overlays (Video/Music/Keyboard); Titan erzeugt im selben Lauf 54–60.
+- 30 and 600 are **not** skin errors: the same client reports the same
+  `not_found` lines with the bundled Titan (live TV/Radio not reachable in the
+  test client).
+- 3 and 5 exist in neither of the two skins.
+- The 56–68 `missing control id` warnings are engine expectations for
+  overlays (video/music/keyboard); Titan produces 54–60 in the same run.
 
 ### Themes
 
-`tools/run_themes.py` schreibt das Theme in `SkinSettings.xml` (Section
-`theme`, gelesen über `SKSettings`, **nicht** `MediaPortal.xml`):
+`tools/run_themes.py` writes the theme into `SkinSettings.xml` (section
+`theme`, read via `SKSettings`, **not** `MediaPortal.xml`):
 
-| Theme | geladen | Typfehler |
+| Theme | loaded | Type errors |
 |---|---|---|
-| As blue as blue can be | ja | 0 |
-| Blue for boys pink for girls | ja | 0 |
-| Box Fire! | ja | 0 |
-| Grey with holes | ja | 0 |
-| The aliens are coming! | ja | 0 |
+| As blue as blue can be | yes | 0 |
+| Blue for boys pink for girls | yes | 0 |
+| Box Fire! | yes | 0 |
+| Grey with holes | yes | 0 |
+| The aliens are coming! | yes | 0 |
 
-### Fenster-ID-Abdeckung
+### Window ID coverage
 
-Titanius definiert **263** Fenster-IDs, Titan 167. Nur in Titan vorhanden sind
-6 Plugin-Fenster (Shoutcast 2345, myweather 2600, tvgemist 6799,
-PowerControl 7983, MP1StudioSettings 8917, Pandora 82341) — Plugins sind nicht
-Teil des Skins.
+Titanius defines **263** window IDs, Titan 167. Present only in Titan are
+6 plugin windows (Shoutcast 2345, myweather 2600, tvgemist 6799,
+PowerControl 7983, MP1StudioSettings 8917, Pandora 82341) — plugins are not
+part of the skin.
 
-### Deinstallation (11.12.2026)
+### Uninstallation (11.12.2026)
 
-Der Wizard-Uninstall über MPE braucht Adminrechte; ohne Elevation wurde
-manuell aufgeräumt:
+The wizard uninstall via MPE requires admin rights; without elevation the
+cleanup was done manually:
 
-| Element | Ergebnis |
+| Element | Result |
 |---|---|
-| `skin\TITANIUS` | entfernt (2.548 Dateien) |
-| `Installer (x64)\V2\57c02e19-…` | entfernt (UninstallInfo 834 KB, BackUp-Baum) |
-| `InstalledExtensions.xml` / `KnownExtensions.xml` | GUID-Einträge entfernt (Backups `.bak-titanius7-*`) |
-| `plugins\process\SkinTranslations.dll` | unverändert: SHA-256 identisch mit dem Backup vor der Installation (`ea1123a8…`) |
-| Avalon-Fonts | entfernt: `AvalonType.ttf`, `AvalonTypeBold_0.ttf`, `AvalonTypeLight_0.ttf` (elevated, keine Registry-Einträge mehr) |
+| `skin\TITANIUS` | removed (2.548 files) |
+| `Installer (x64)\V2\57c02e19-…` | removed (UninstallInfo 834 KB, BackUp tree) |
+| `InstalledExtensions.xml` / `KnownExtensions.xml` | GUID entries removed (backups `.bak-titanius7-*`) |
+| `plugins\process\SkinTranslations.dll` | unchanged: SHA-256 identical to the backup before installation (`ea1123a8…`) |
+| Avalon fonts | removed: `AvalonType.ttf`, `AvalonTypeBold_0.ttf`, `AvalonTypeLight_0.ttf` (elevated, no registry entries left) |
 
-Der MPE-eigene Uninstall-Weg (`UnInstallInfoCollection.Load()`) wurde
-vorbereitet (`tools/MpeUninstall.cs`), scheiterte aber an der Rechteabfrage.
+MPE's own uninstall path (`UnInstallInfoCollection.Load()`) was prepared
+(`tools/MpeUninstall.cs`), but failed at the elevation prompt.

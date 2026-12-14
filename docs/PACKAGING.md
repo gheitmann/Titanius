@@ -1,74 +1,73 @@
-# MPEI bauen (TITANIUS 1.8 für MP 1.39)
+# Building the MPEI (TITANIUS 1.8 for MP 1.39)
 
-Drei Schritte, alle Werkzeuge liegen im Repo:
+Three steps, all tools live in the repo:
 
 ```powershell
-# 1. Paketbeschreibung aus dem Skin-Baum erzeugen
+# 1. Generate the package description from the skin tree
 python tools\build_template.py
 
-# 2. UniqueFileList mit MpeCore regenerieren (x86!)
-#    einmalig kompilieren:
+# 2. Regenerate the UniqueFileList with MpeCore (x86!)
+#    compile once:
 csc /platform:x86 /r:<MP>\MpeCore.dll /out:tools\MpeIndex.exe tools\MpeIndex.cs
 tools\MpeIndex.exe packaging\template.xml packaging\indexed.xml
 
-# 3. Paket zippen und prüfen
+# 3. Zip the package and verify
 python tools\package.py
 ```
 
-Ergebnis: `dist/TITANIUS-1.8.0.0-MP139.mpe1` plus `.sha256`.
+Result: `dist/TITANIUS-1.8.0.0-MP139.mpe1` plus `.sha256`.
 
-## Warum Schritt 2 Pflicht ist
+## Why step 2 is mandatory
 
-Das MPEI enthält zwei Dateilisten: die Gruppen (`Groups`) und die
-serialisierte `UniqueFileList`. Ohne Regenerierung durch MpeCore enthält das
-Paket zwar alle Dateien, der native Installer verarbeitet aber nur die alte
-Liste. `package.py` bricht ab, wenn beide Listen nicht gleich lang sind.
+The MPEI contains two file lists: the groups (`Groups`) and the serialized
+`UniqueFileList`. Without regeneration by MpeCore, the package does contain
+all files, but the native installer only processes the old list. `package.py`
+aborts if both lists are not the same length.
 
-## Prüfungen (Build-Gate)
+## Checks (build gate)
 
-| Prüfung | erwartet |
+| Check | expected |
 |---|---|
-| Einträge in `Groups` | 2.584 |
-| Einträge in `UniqueFileList` | 2.584 |
-| ZIP-Einträge | 2.585 (Dateien + `MediaPortalExtension.xml`) |
+| Entries in `Groups` | 2.584 |
+| Entries in `UniqueFileList` | 2.584 |
+| ZIP entries | 2.585 (files + `MediaPortalExtension.xml`) |
 | Name / GUID | `TITANIUS 1.8 (MP 1.39)` / `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` |
 | Version | 1.8.0.0 |
-| Abhängigkeiten | MediaPortal/Installer `1.4.0.0–1.999.999.999` (WarnOnly), Skin `1.4.0.0` exakt |
-| Architektur | `PlatformCompatibility = AnyCPU`, keine MP-Assemblies |
+| Dependencies | MediaPortal/Installer `1.4.0.0–1.999.999.999` (WarnOnly), Skin `1.4.0.0` exact |
+| Architecture | `PlatformCompatibility = AnyCPU`, no MP assemblies |
 
-## Installationsprobe
+## Installation test
 
-`tools/MpeInstall.cs` lädt ein Paket und ruft `PackageClass.Install(<ordner>)`.
-Versuch am 11.12.2026 in einer Wegwerf-Kopie von `runtime-test-x86`:
+`tools/MpeInstall.cs` loads a package and calls `PackageClass.Install(<folder>)`.
+Attempt on 11.12.2026 in a throwaway copy of `runtime-test-x86`:
 
-- Laden aus dem entpackten Paket funktioniert, `Install` meldet Erfolg.
-- **Es werden jedoch keine Dateien geschrieben.** Auch mit umgebogenen
-  Pfaden (`MpeInstaller.PathProviders["MediaPortalPaths"].Paths` auf eine
-  Wegwerf-Kopie), gesetzter `GeneralInfo.Location` (XML-Ordner oder `.mpe1`)
-  und explizit angehakten Gruppen (`GroupItem.Checked = true`) bleibt der
-  Zielbaum leer. `PackageClass.Install` ist damit **kein** headless
-  Installationstest; die Methode verhält sich nur im Zusammenspiel mit dem
-  MPE-Installer-Wizard erwartungsgemäß.
-- Ein früherer Abgleich „2.545 byte-gleich“ verglich nur die bereits
-  synchronisierte Skin-Kopie mit sich selbst und war **kein**
-  Installationsbeleg.
-- Der Lifecycle ist headless nachgewiesen (`tools/MpeLifecycle3.cs`): Paket
-  **muss** über `ZipProviderClass.Load(.mpe1)` geöffnet werden; nur dann hat
-  `PackageClass.ZipProvider` eine Quelle und `CopyFile` kopiert. Mit
-  `PackageClass.Load(xml)` läuft `Install()` fehlerfrei durch, kopiert aber
-  nichts (Ausnahme wird in `CopyFile` geschluckt).
-- `MpeInstaller.exe` fordert Administratorrechte; ein mittel-integerer Prozess
-  kann keine Klicks senden (UIPI). Der GUI-Wizard legt vor dem Kopieren einen
-  Eintrag in `Installer (x64)\V2` an und bricht danach ab, solange dieser
-  Eintrag existiert — vor einem neuen Versuch beide Stores bereinigen.
+- Loading from the unpacked package works, `Install` reports success.
+- **However, no files are written.** Even with redirected paths
+  (`MpeInstaller.PathProviders["MediaPortalPaths"].Paths` pointed at a
+  throwaway copy), a set `GeneralInfo.Location` (XML folder or `.mpe1`)
+  and explicitly checked groups (`GroupItem.Checked = true`), the target tree
+  stays empty. `PackageClass.Install` is therefore **not** a headless
+  installation test; the method only behaves as expected in interaction with
+  the MPE installer wizard.
+- An earlier comparison "2.545 byte-identical" compared only the already
+  synchronized skin copy with itself and was **not** installation evidence.
+- The lifecycle is proven headless (`tools/MpeLifecycle3.cs`): the package
+  **must** be opened via `ZipProviderClass.Load(.mpe1)`; only then does
+  `PackageClass.ZipProvider` have a source and `CopyFile` copies. With
+  `PackageClass.Load(xml)`, `Install()` runs without errors but copies
+  nothing (exception is swallowed in `CopyFile`).
+- `MpeInstaller.exe` requires administrator rights; a medium-integrity process
+  cannot send clicks (UIPI). The GUI wizard creates an entry in
+  `Installer (x64)\V2` before copying and then aborts as long as this entry
+  exists — clean both stores before a new attempt.
 
-Damit gilt für das Paket: Struktur, Listen, Version, GUID, Abhängigkeiten und
-der komplette Install/Update/Uninstall-Lauf sind belegt (headless, isolierter
-Client). Nur der GUI-Wizard-Durchlauf fehlt noch.
+Therefore, for the package: structure, lists, version, GUID, dependencies and
+the complete install/update/uninstall run are proven (headless, isolated
+client). Only the GUI wizard run is still missing.
 
-## Bekannte Grenzen
+## Known limits
 
-- Das MPEI ist 141 MB; GitHub lehnt Dateien über 100 MB ab, daher ist `dist/`
-  nicht eingecheckt. Verteilung erfolgt über Release-Assets oder direkt.
-- `SkinTranslations.dll` stammt von 2011, ist AnyCPU und läuft in x86 und x64;
-  sie bleibt als optionale Beigabe im Paket.
+- The MPEI is 141 MB; GitHub rejects files over 100 MB, therefore `dist/` is
+  not checked in. Distribution happens via release assets or directly.
+- `SkinTranslations.dll` dates from 2011, is AnyCPU and runs on x86 and x64;
+  it remains in the package as an optional add-on.
