@@ -1,91 +1,91 @@
-# TITANIUS — Quelleninventar (Stand 11.12.2026)
+# TITANIUS — source inventory (as of 11.12.2026)
 
-Ziel dieser Datei: alle verfügbaren Quellen für den Skin TITANIUS (MediaPortal 1)
-nachweisen, mit Prüfsumme, Umfang und Verwendungszweck. Grundlage für den Port
-auf MediaPortal 1.39.
+Purpose of this file: document all available sources for the TITANIUS skin
+(MediaPortal 1), with checksum, scope and intended use. Basis for the port
+to MediaPortal 1.39.
 
-## 1. Primärquelle: das vollständige Skin-Paket
+## 1. Primary source: the complete skin package
 
 | | |
 |---|---|
-| Datei | `TITANIUS.mpe1`, Version **1.7.0.0** (18.07.2015) |
-| Bezug | `https://www.team-mediaportal.com/index.php?option=com_customtree&task=att_download&link_id=307&cf_id=24` |
-| Größe | 139.068.420 Bytes (132,63 MB) |
+| File | `TITANIUS.mpe1`, version **1.7.0.0** (18.07.2015) |
+| Origin | `https://www.team-mediaportal.com/index.php?option=com_customtree&task=att_download&link_id=307&cf_id=24` |
+| Size | 139.068.420 bytes (132,63 MB) |
 | SHA-256 | `adfd6a1866d0dbd2ea0ca5daecc2de044e66c53e46307759380400e113dee8fc` |
-| Extension-GUID | `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` (muss bei einem Update erhalten bleiben) |
-| Inhalt | 2.504 Dateien: 525 XML, 1.870 PNG, 66 JPG, 14 DB, 12 WAV, 3 TTF, 1 BMP, 1 DLL |
-| Ablage | `_incoming/TITANIUS-1.7.0.0.mpe1`, entpackt nach `source/`, rekonstruiert nach `tree/` |
+| Extension GUID | `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` (must be preserved on an update) |
+| Contents | 2.504 files: 525 XML, 1.870 PNG, 66 JPG, 14 DB, 12 WAV, 3 TTF, 1 BMP, 1 DLL |
+| Storage | `_incoming/TITANIUS-1.7.0.0.mpe1`, extracted to `source/`, reconstructed to `tree/` |
 
-Das MPE1 ist ein ZIP. Die Dateien liegen GUID-prefixed unter
-`Installer{CopyFile}/`; `MediaPortalExtension.xml` (2,7 MB) bildet jede Datei auf
-ihr Ziel ab (`%Skin%\TITANIUS\…`, `%Fonts%\…`, `%Config%\thumbs\…`,
-`%Base%\plugins\process\…`). `tools/` enthält kein Rekonstruktionsskript; die
-Zuordnung wurde einmalig mit `xml.etree` aufgebaut (`tree/` = 2.504 Dateien).
+The MPE1 is a ZIP. The files sit GUID-prefixed under
+`Installer{CopyFile}/`; `MediaPortalExtension.xml` (2,7 MB) maps every file to
+its destination (`%Skin%\TITANIUS\…`, `%Fonts%\…`, `%Config%\thumbs\…`,
+`%Base%\plugins\process\…`). `tools/` contains no reconstruction script; the
+mapping was built once with `xml.etree` (`tree/` = 2.504 files).
 
-Rekonstruierte Struktur:
+Reconstructed structure:
 
 ```
 tree/
-  skin/TITANIUS/            525 XML, Media/, Sounds/, Translations/ (8 Sprachen), Themes/ (5)
+  skin/TITANIUS/            525 XML, Media/, Sounds/, Translations/ (8 languages), Themes/ (5)
   fonts/                    AvalonType.ttf, AvalonTypeBold_0.ttf, AvalonTypeLight_0.ttf
-  data/thumbs/              Skin FanArt (11), LogoManager-Design, CDArt, OnlineVideos-Sprachflags
+  data/thumbs/              skin fan art (11), LogoManager design, CDArt, OnlineVideos language flags
   base/plugins/process/     SkinTranslations.dll (2011, 12.800 B)
 ```
 
-**Wichtig:** Es gibt kein öffentliches Quellcode-Repository. Die GitHub-Suche
-(`titanius in:name`) liefert nur fremde Projekte (`titanius-launcher` u. a.),
-kein MediaPortal-Skin-Repo. Das MPE1 ist damit die einzige vollständige Quelle;
-alle Forum-Dateien sind Ergänzungen/Fragmente.
+**Important:** There is no public source code repository. The GitHub search
+(`titanius in:name`) yields only third-party projects (`titanius-launcher` and
+others), no MediaPortal skin repo. The MPE1 is therefore the only complete
+source; all forum files are supplements/fragments.
 
-## 2. Forum (Hinweis des Nutzers)
+## 2. Forum (user's hint)
 
-| Quelle | Inhalt | Verwendung |
+| Source | Content | Use |
 |---|---|---|
-| Thread **123990** „TITANIUS 1.7.0.0 … fresh new look“ (73 Seiten) | Ankündigung, Changelog, Screenshots, Testteam, 2014–2017 | Historie, Feature-Umfang, bekannte Bugs |
-| Unterforum **674** | Bug-Thread 124712, Mods 124718, Sprachen 124694, Tutorial 124695, Donate 128229 | Support-Struktur |
-| Thread **124718** „MODS and THEMES“ | `ixdvc-mods.zip` (Themes/ixdvc-Mods + Fonts), `BasicHome.Trakt.xml`, `Trakt.SkinSettings.xml`, `MyMusicPlayingNow.albuminfo.xml`, `MyMusicPlayingNow.xml`, `trakt.png` | Community-Mods, optionale Patches → `community/` |
-| Thread **124694** „in YOUR language“ | `ru.xml` | Übersetzung → `community/` |
-| Thread **124695** Tutorial | `RadiusFillCorners.zip` (Button-Grafiken) | Grafik-Quelle |
-| Thread **141674** „Skin Properties MediaPortal 1“ | Property-Listen, Stand **1.39**, ZIP/PDF | Property-Referenz beim Port |
-| Wiki „Skin-Changes“ | Änderungen ohne Skin-Versionssprung | Kompatibilitätsregeln |
-| Wiki „Skin Logic Expressions“ | Ausdruckssyntax | MP1-5257-Prüfung |
+| Thread **123990** "TITANIUS 1.7.0.0 … fresh new look" (73 pages) | Announcement, changelog, screenshots, test team, 2014–2017 | History, feature scope, known bugs |
+| Subforum **674** | Bug thread 124712, mods 124718, languages 124694, tutorial 124695, donate 128229 | Support structure |
+| Thread **124718** "MODS and THEMES" | `ixdvc-mods.zip` (Themes/ixdvc-Mods + Fonts), `BasicHome.Trakt.xml`, `Trakt.SkinSettings.xml`, `MyMusicPlayingNow.albuminfo.xml`, `MyMusicPlayingNow.xml`, `trakt.png` | Community mods, optional patches → `community/` |
+| Thread **124694** "in YOUR language" | `ru.xml` | Translation → `community/` |
+| Thread **124695** tutorial | `RadiusFillCorners.zip` (button graphics) | Graphics source |
+| Thread **141674** "Skin Properties MediaPortal 1" | Property lists, as of **1.39**, ZIP/PDF | Property reference during the port |
+| Wiki "Skin Changes" | Changes without a skin version bump | Compatibility rules |
+| Wiki "Skin Logic Expressions" | Expression syntax | MP1-5257 check |
 
-Heruntergeladen nach `community/` (6 Dateien, Prüfsummen im Git-Commit).
+Downloaded to `community/` (6 files, checksums in the git commit).
 
-## 3. Elternskin und 1.39-Referenzen
+## 3. Parent skin and 1.39 references
 
-TITANIUS basiert auf **Titan**. Titan wird im MediaPortal-1-Repository
-versioniert, d. h. die komplette Skin-Quelle liegt offen:
+TITANIUS is based on **Titan**. Titan is versioned in the MediaPortal 1
+repository, i.e. the complete skin source is openly available:
 
-- `mediaportal/MediaPortal.Base/skin/Titan` bei Tag **Release_1.6.0** → Basisstand
-  zur Titanius-Entwicklung (1.161 Dateien).
-- derselbe Pfad bei Tag **Release_1.39.0** → Zielstand (1.877 Dateien,
-  Änderungsstand 13.10.2026).
-- `mediaportal/MediaPortal.Base/skin/DefaultWideHD` bei **Release_1.39.0** →
-  gepflegte 1.39-Referenz (452 XML), laut Skin-Properties-Thread die
-  verbindliche Vergleichsbasis.
+- `mediaportal/MediaPortal.Base/skin/Titan` at tag **Release_1.6.0** → base state
+  for Titanius development (1.161 files).
+- the same path at tag **Release_1.39.0** → target state (1.877 files,
+  last changed 13.10.2026).
+- `mediaportal/MediaPortal.Base/skin/DefaultWideHD` at **Release_1.39.0** →
+  maintained 1.39 reference (452 XML), according to the skin properties thread the
+  authoritative comparison basis.
 
-Delta Titan 1.12.0 → 1.39.0: 92 Root-XML-Dateien neu (316 XML inklusive der
-Unterordner `BasicHome.*`), 91 Root-XML geändert, 29 Dateien entfernt.
-Lokal installiert (1.39, 13.10.2026): `C:\ProgramData\Team MediaPortal\MediaPortal\skin\Titan`
-und `…\DefaultWideHD` — identisch zum Repo-Stand und ohne Download nutzbar.
+Delta Titan 1.12.0 → 1.39.0: 92 root XML files new (316 XML including the
+`BasicHome.*` subfolders), 91 root XML changed, 29 files removed.
+Locally installed (1.39, 13.10.2026): `C:\ProgramData\Team MediaPortal\MediaPortal\skin\Titan`
+and `…\DefaultWideHD` — identical to the repo state and usable without a download.
 
-## 4. Werkzeuge und Erfahrung aus der Backdrop-Session
+## 4. Tools and experience from the Backdrop session
 
-- `tools/check_skin_references.py` (Backdrop) — prüft Texturen, `mask`,
-  Fonts, Imports und die 198 Window-IDs gegen MP 1.39.
-- `Source/Artwork/mp139-window-ids.json` — gepinnte 1.39-Window-IDs
-  (aus DefaultWideHD abgeleitet).
-- Isolierter Runtime-Client `C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test`
-  (x64, eigenes `MediaPortalDirs.xml`, eigenes Log) — dort wurde die
-  Baselinemessung gefahren (siehe `BASELINE.md`).
-- MPEI-Regel aus Backdrop: `UniqueFileList` nach dem Bauen mit MpeCore neu
-  erzeugen, sonst installiert der Native-Installer neue Dateien nicht.
-- Topbar-Fix aus Backdrop: 3004 → 3005 (3004 ist das Volume-Overlay).
+- `tools/check_skin_references.py` (Backdrop) — checks textures, `mask`,
+  fonts, imports and the 198 window IDs against MP 1.39.
+- `Source/Artwork/mp139-window-ids.json` — pinned 1.39 window IDs
+  (derived from DefaultWideHD).
+- Isolated runtime client `C:\Users\49152\Documents\Codex\Testmedien\MediaPortal\runtime-test`
+  (x64, own `MediaPortalDirs.xml`, own log) — the baseline measurement was run
+  there (see `BASELINE.md`).
+- MPEI rule from Backdrop: regenerate `UniqueFileList` with MpeCore after
+  building, otherwise the native installer does not install new files.
+- Topbar fix from Backdrop: 3004 → 3005 (3004 is the volume overlay).
 
-## 5. Nicht verwendbare Quellen
+## 5. Unusable sources
 
-- „TITANIUS Essential“ (Thread 124196) — MPDisplay++-Skin, anderes Produkt.
-- „Titanium Extended“ (MP2) — anderer Skin-Engine, keine Codebasis.
-- `SkinTranslations.dll` von 2011 — läuft laut Testlauf in 1.39 noch, ist aber
-  eine unbelegte Altlast (siehe Plan, Phase 6).
+- "TITANIUS Essential" (thread 124196) — MPDisplay++ skin, a different product.
+- "Titanium Extended" (MP2) — different skin engine, no code base.
+- `SkinTranslations.dll` from 2011 — still runs in 1.39 according to the test run, but is
+  an undocumented legacy burden (see plan, phase 6).
