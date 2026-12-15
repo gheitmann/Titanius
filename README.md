@@ -1,102 +1,101 @@
-# TITANIUS für MediaPortal 1.39
+# TITANIUS for MediaPortal 1.39
 
-Inoffizieller Kompatibilitäts-Port des Community-Skins **TITANIUS** auf
-MediaPortal 1.39 (x86 und x64). Kein Autoren-Update: der Skin stammt von
-**powermarcel10**, letzte Fassung 1.7.0.0 vom 18.07.2015. Dieses Repository
-führt ihn als eigenen Zweig weiter und nennt die Quelle bei jeder Änderung.
+Unofficial compatibility port of the community skin **TITANIUS** to MediaPortal
+1.39 (x86 and x64). Not an author update: the skin is by **powermarcel10**, last
+version 1.7.0.0 from 18 July 2015. This repository continues it as its own branch
+and names the source for every change.
 
-## Stand
+## Status
 
-- Upstream-Quelle vollständig importiert (`tree/`, Tag `v1.7.0.0-upstream`).
-- **Phase 1 erledigt:** Topbar 3004→3005, DialogPreview 2012→4587, vier
-  Trakt-IDs korrigiert; `DialogUserRating`, `PictureExifInfo`, `myNotifier`
-  (+Facade/Hiddenmenu/Include), `settings_Extras` und die
-  `common.default.background`-Includes ergänzt. Statisch: 0 ID-Mismatches,
-  7 verbleibende Titan-Dateien sind Plugins/Legacy und dokumentiert.
-- **Phase 2 teilweise erledigt:** doppelte Control-ID 1 in
-  `myMusicPlayingNow.hiddenmenu.xml` und Pause-Icon-ID behoben — 0 Typfehler
-  im Client. Die fehlenden Overlay-IDs sind auch im Referenzskin Titan offen
-  und bleiben optionale Politur.
-- **Phase 3 teilweise erledigt:** Radio-Hiddenmenu ist mit Titan 1.39
-  strukturgleich (kein Port nötig); OSD-Speed-Anzeigen 2x–32x in Video- und
-  TV-OSD ergänzt; Aufnahme-Thumbnails mit `keepaspectratio`/`centered`/`zoom`;
-  12 leere Font-Angaben ersetzt. Offen: SkinSettings-Ausdrücke (MP1-5257).
-- **Phase 4 teilweise erledigt:** 21 Fontnamen definiert, `titan.version.xml`
-  ergänzt, defekte `common.overlays.xml`-Importe entfernt, 42 fehlende
-  Texturen auf vorhandene Titanius-Assets umgebogen. Offen: nur noch
-  40 plugin-provided Assets in der Baseline, keine eigenen Lücken.
-- **Phase 5 erledigt:** alle fünf Themes laden (`using theme …`), 0 Typfehler.
-- **Phase 6 erledigt:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` gebaut
-  (2.592 Dateien, 141,9 MB, SHA-256 `10ef8799…98848`), GUID und Skin-Version
-  unverändert, AnyCPU, MP-1.39-Abhängigkeit gesetzt, `SkinSettings.xml` mit
-  `NeverOverwrite`. Pipeline und Prüfungen in `docs/PACKAGING.md`.
-- **Phase 7 teilweise:** Fenster BasicHome, MyPictures, Settings, MyVideos,
-  MyMusic, PlayingNow sowie mit aktivem TvPlugin TV Home, MyRadio und TV Guide
-  geöffnet, jeweils 0 Typfehler; echte TV-Wiedergabe braucht einen Client mit
-  laufendem TV-Service. Installer-Lebenszyklus offen (`docs/TESTMATRIX.md`).
-- Statischer Befund und Runtime-Baseline: `docs/`, `report/`.
-- Port-Plan: `docs/PLAN-1.39.md`.
+- Upstream source imported in full (`tree/`, tag `v1.7.0.0-upstream`).
+- **Phase 1 done:** topbar 3004 to 3005, DialogPreview 2012 to 4587, four Trakt
+  IDs corrected; `DialogUserRating`, `PictureExifInfo`, `myNotifier`
+  (+facade/hiddenmenu/include), `settings_Extras` and the
+  `common.default.background` includes added. Static result: 0 ID mismatches,
+  7 remaining Titan files are plugins/legacy and documented.
+- **Phase 2 partly done:** duplicate control ID 1 in
+  `myMusicPlayingNow.hiddenmenu.xml` and the pause icon ID fixed - 0 type errors
+  in the client. The missing overlay IDs are also open in the reference skin
+  Titan and remain optional polish.
+- **Phase 3 partly done:** the radio hidden menu is structurally identical to
+  Titan 1.39 (no port needed); OSD speed indicators 2x-32x added to video and TV
+  OSD; recording thumbnails with `keepaspectratio`/`centered`/`zoom`; 12 empty
+  font entries replaced. Open: SkinSettings expressions (MP1-5257).
+- **Phase 4 partly done:** 21 font names defined, `titan.version.xml` added,
+  broken `common.overlays.xml` imports removed, 42 missing textures remapped to
+  existing Titanius assets. Open: only 40 plugin-provided assets in the baseline,
+  no gaps of our own.
+- **Phase 5 done:** all five themes load (`using theme ...`), 0 type errors.
+- **Phase 6 done:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` built (2,592 files,
+  141.9 MB, SHA-256 `10ef8799...98848`), GUID and skin version unchanged,
+  AnyCPU, MediaPortal 1.39 dependency set, `SkinSettings.xml` with
+  `NeverOverwrite`. Pipeline and checks in `docs/PACKAGING.md`.
+- **Phase 7 partly done:** windows BasicHome, MyPictures, Settings, MyVideos,
+  MyMusic, PlayingNow and, with TvPlugin active, TV Home, MyRadio and TV Guide
+  opened, 0 type errors each; real TV playback needs a client with a running TV
+  service. Installer lifecycle still open (`docs/TESTMATRIX.md`).
+- Static findings and runtime baseline: `docs/`, `report/`.
+- Port plan: `docs/PLAN-1.39.md`.
 
-## Quelle
+## Source
 
 | | |
 |---|---|
-| Paket | `TITANIUS.mpe1` 1.7.0.0 (18.07.2015) |
-| Größe | 139.068.420 Bytes |
+| Package | `TITANIUS.mpe1` 1.7.0.0 (18 July 2015) |
+| Size | 139,068,420 bytes |
 | SHA-256 | `adfd6a1866d0dbd2ea0ca5daecc2de044e66c53e46307759380400e113dee8fc` |
-| Extension-GUID | `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` |
-| Ablage | Forum/Extensions-Repository; das MPE1 selbst wird wegen der GitHub-Dateigrenze (100 MB) nicht eingecheckt |
-| Herkunft | `https://www.team-mediaportal.com/de/erweiterungen/skins/widescreen/titanius` |
+| Extension GUID | `57c02e19-815d-4dd1-93f2-fc90d61b5eaf` |
+| Location | Forum/extensions repository; the MPE1 itself is not committed because of the GitHub file size limit (100 MB) |
+| Origin | `https://www.team-mediaportal.com/de/erweiterungen/skins/widescreen/titanius` |
 
-Bestand: 2.504 Dateien — 525 XML, 1.870 PNG, 5 Themes, 8 Sprachdateien,
+Contents: 2,504 files - 525 XML, 1,870 PNG, 5 themes, 8 language files,
 3 TTF, `SkinTranslations.dll`.
 
-## Kompatibilität x86 / x64
+## x86 / x64 compatibility
 
-Der Skin selbst ist architekturneutral: nur XML, PNG/JPG, WAV, TTF und DB.
-Die einzige Binärdatei ist `base/plugins/process/SkinTranslations.dll`:
+The skin itself is architecture neutral: only XML, PNG/JPG, WAV, TTF and DB.
+The only binary is `base/plugins/process/SkinTranslations.dll`:
 
-- PE32, Machine `0x014c`, **CorFlags `ILONLY = 1`, `32BITREQUIRED = 0`**
-  → effektiv **AnyCPU**, lädt im 32- und im 64-Bit-Client.
-- Im x64-Testclient belegt: `SkinTranslationsPlugin: Starting plugin` …
+- PE32, machine `0x014c`, **CorFlags `ILONLY = 1`, `32BITREQUIRED = 0`**
+  -> effectively **AnyCPU**, loads in the 32-bit and the 64-bit client.
+- Proven in the x64 test client: `SkinTranslationsPlugin: Starting plugin` ...
   `Translating skin`.
-- x86-Gegenprobe erledigt: derselbe Skin startet im 32-Bit-Client, die
-  `SkinTranslations.dll` lädt ohne `BadImageFormatException`
+- x86 cross-check done: the same skin starts in the 32-bit client, the
+  `SkinTranslations.dll` loads without `BadImageFormatException`
   (`docs/logs/baseline-2026-12-11-x86.log`).
 
-Das MPEI-Paket bleibt **ein** Paket für beide Architekturen (MPE löst
-`%Base%`, `%Skin%`, `%Fonts%` je Installation auf). Es werden keine
-MP-Assemblies und keine architekturspezifischen Dateien mitgeliefert.
-Prüfwerkzeug: `python tools/check_binary_arch.py`.
+The MPEI package stays **one** package for both architectures (MPE resolves
+`%Base%`, `%Skin%`, `%Fonts%` per installation). No MediaPortal assemblies and
+no architecture-specific files are shipped. Check tool:
+`python tools/check_binary_arch.py`.
 
-## Struktur
+## Structure
 
 ```
-tree/skin/TITANIUS/     Skin-Quelle (525 XML, Media, Sounds, Translations, 5 Themes)
-tree/fonts/             Avalon-Type-TTFs
-tree/data/thumbs/       FanArt, LogoManager, CDArt, OnlineVideos-Sprachflags
+tree/skin/TITANIUS/     skin source (525 XML, media, sounds, translations, 5 themes)
+tree/fonts/             Avalon-type TTFs
+tree/data/thumbs/       fanart, LogoManager, CDArt, OnlineVideos language flags
 tree/base/plugins/      SkinTranslations.dll (AnyCPU, 2011)
-community/              Forum-Beiträge: Mods, Themes, ru.xml, Button-Grafiken
-docs/                   SOURCES, BASELINE, PLAN-1.39, Baseline-Log
-packaging/              MediaPortalExtension.xml der 1.7.0.0
-report/                 skin-report.json (statischer Befund)
+community/              forum posts: mods, themes, ru.xml, button graphics
+docs/                   SOURCES, BASELINE, PLAN-1.39, baseline log
+packaging/              MediaPortalExtension.xml of 1.7.0.0
+report/                 skin-report.json (static findings)
 tools/                  skin_report.py, check_binary_arch.py, mp139-window-ids.json
 ```
 
-## Prüfen
+## Checking
 
 ```powershell
-python tools\skin_report.py          # Texturen, Fonts, Imports, Window-IDs
-python tools\check_binary_arch.py    # Binärdateien auf x86/x64-Tauglichkeit
+python tools\skin_report.py          # textures, fonts, imports, window IDs
+python tools\check_binary_arch.py    # binaries for x86/x64 suitability
 ```
 
-Der Report schreibt `report/skin-report.json`. Referenzskin-Pfad über
-`MP_SKIN_DIR` überschreibbar (Standard:
+The report writes `report/skin-report.json`. The reference skin path can be
+overridden with `MP_SKIN_DIR` (default:
 `C:\ProgramData\Team MediaPortal\MediaPortal\skin`).
 
-## Rechte
+## Rights
 
-TITANIUS, alle Grafiken und Texte: **powermarcel10**. Dieses Repository ist
-privat, dient der technischen Weiterentwicklung und veröffentlicht keine
-fremden Binärpakete. Bei einer Weitergabe außerhalb dieses Repos ist die
-Zustimmung des Autors einzuholen.
+TITANIUS, all graphics and texts: **powermarcel10**. This repository is private,
+serves the technical continuation and does not publish third-party binary
+packages. Redistribution outside this repository requires the author's consent.
