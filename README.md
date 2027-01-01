@@ -34,14 +34,17 @@ and names the source for every change.
   existing Titanius assets. Open: only 40 plugin-provided assets in the baseline,
   no gaps of our own.
 - **Phase 5 done:** all five themes load (`using theme ...`), 0 type errors.
-- **Phase 6 done:** MPEI `TITANIUS-1.8.0.0-MP139.mpe1` built (2,592 files,
-  141.9 MB, SHA-256 `10ef8799...98848`), GUID and skin version unchanged,
-  AnyCPU, MediaPortal 1.39 dependency set, `SkinSettings.xml` with
-  `NeverOverwrite`. Pipeline and checks in `docs/PACKAGING.md`.
+- **Phase 6 done:** current MPEI `TITANIUS-1.8.0.2-MP139.mpe1` built
+  (2,592 files, 141,869,328 bytes, SHA-256
+  `19becdbf97050eaafc2a50dab4974819ec6e7e259b2779bc8588ba84b5c2bb0c`),
+  GUID and skin version unchanged, AnyCPU, MediaPortal 1.39 dependency set,
+  `SkinSettings.xml` with `NeverOverwrite`. 1.8.0.1 disables forced uninstall
+  on update; 1.8.0.2 restores the installer wizard sections. Pipeline and
+  checks in `docs/PACKAGING.md`.
 - **Phase 7 partly done:** windows BasicHome, MyPictures, Settings, MyVideos,
   MyMusic, PlayingNow and, with TvPlugin active, TV Home, MyRadio and TV Guide
   opened, 0 type errors each; real TV playback needs a client with a running TV
-  service. Installer lifecycle still open (`docs/TESTMATRIX.md`).
+  service. Installer lifecycle verified for 1.8.0.2 (`docs/TESTMATRIX.md`).
 - Static findings and runtime baseline: `docs/`, `report/`.
 - Port plan: `docs/PLAN-1.39.md`.
 
