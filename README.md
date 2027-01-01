@@ -1,5 +1,13 @@
 # TITANIUS for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/titanius
+- Original author(s): powermarcel10
+- Licence: No licence file was found in the original package; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial compatibility port of the community skin **TITANIUS** to MediaPortal
 1.39 (x86 and x64). Not an author update: the skin is by **powermarcel10**, last
 version 1.7.0.0 from 18 July 2015. This repository continues it as its own branch
